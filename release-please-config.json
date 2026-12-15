@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "packages": {
+    ".": {
+      "release-type": "java",
+      "changelog-path": "CHANGELOG.md",
+      "skip-snapshot": true,
+      "versioning": "always-bump-minor",
+      "extra-files": ["gradle.properties"]
+    }
+  }
+}

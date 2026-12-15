@@ -1,0 +1,6444 @@
+{
+  "id": "0xf46e858",
+  "kind": "TranslationUnitDecl",
+  "loc": {},
+  "range": {
+    "begin": {},
+    "end": {}
+  },
+  "inner": [
+    {
+      "id": "0xf46f458",
+      "kind": "TypedefDecl",
+      "loc": {},
+      "range": {
+        "begin": {},
+        "end": {}
+      },
+      "isImplicit": true,
+      "name": "__int128_t",
+      "type": {
+        "qualType": "__int128"
+      },
+      "inner": [
+        {
+          "id": "0xf46ee20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "__int128"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf46f4c8",
+      "kind": "TypedefDecl",
+      "loc": {},
+      "range": {
+        "begin": {},
+        "end": {}
+      },
+      "isImplicit": true,
+      "name": "__uint128_t",
+      "type": {
+        "qualType": "unsigned __int128"
+      },
+      "inner": [
+        {
+          "id": "0xf46ee40",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned __int128"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf46f7d8",
+      "kind": "TypedefDecl",
+      "loc": {},
+      "range": {
+        "begin": {},
+        "end": {}
+      },
+      "isImplicit": true,
+      "name": "__NSConstantString",
+      "type": {
+        "qualType": "struct __NSConstantString_tag"
+      },
+      "inner": [
+        {
+          "id": "0xf46f7a0",
+          "kind": "RecordType",
+          "type": {
+            "qualType": "struct __NSConstantString_tag"
+          },
+          "decl": {
+            "id": "0xf46f520",
+            "kind": "RecordDecl",
+            "name": "__NSConstantString_tag"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf46f0d8",
+      "kind": "TypedefDecl",
+      "loc": {},
+      "range": {
+        "begin": {},
+        "end": {}
+      },
+      "isImplicit": true,
+      "name": "__builtin_ms_va_list",
+      "type": {
+        "qualType": "char *"
+      },
+      "inner": [
+        {
+          "id": "0xf46f090",
+          "kind": "PointerType",
+          "type": {
+            "qualType": "char *"
+          },
+          "inner": [
+            {
+              "id": "0xf46e900",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "char"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf46f3e8",
+      "kind": "TypedefDecl",
+      "loc": {},
+      "range": {
+        "begin": {},
+        "end": {}
+      },
+      "isImplicit": true,
+      "name": "__builtin_va_list",
+      "type": {
+        "qualType": "struct __va_list_tag[1]"
+      },
+      "inner": [
+        {
+          "id": "0xf46f390",
+          "kind": "ConstantArrayType",
+          "type": {
+            "qualType": "struct __va_list_tag[1]"
+          },
+          "size": 1,
+          "inner": [
+            {
+              "id": "0xf46f350",
+              "kind": "RecordType",
+              "type": {
+                "qualType": "struct __va_list_tag"
+              },
+              "decl": {
+                "id": "0xf46f130",
+                "kind": "RecordDecl",
+                "name": "__va_list_tag"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5570",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 38920,
+        "file": "/tmp/nix-shell.XHpmzb/tmp.6Cf1f42vV9/sample_c.i",
+        "line": 965,
+        "presumedFile": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/bits/types.h",
+        "presumedLine": 31,
+        "col": 23,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 38898,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 38920,
+          "col": 23,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__u_char",
+      "type": {
+        "qualType": "unsigned char"
+      },
+      "inner": [
+        {
+          "id": "0xf46e9c0",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned char"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d55e0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 38957,
+        "line": 966,
+        "presumedLine": 32,
+        "col": 28,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 38930,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 38957,
+          "col": 28,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__u_short",
+      "type": {
+        "qualType": "unsigned short"
+      },
+      "inner": [
+        {
+          "id": "0xf46e9e0",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned short"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5650",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 38989,
+        "line": 967,
+        "presumedLine": 33,
+        "col": 22,
+        "tokLen": 7,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 38968,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 38989,
+          "col": 22,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__u_int",
+      "type": {
+        "qualType": "unsigned int"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea00",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d56c0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39024,
+        "line": 968,
+        "presumedLine": 34,
+        "col": 27,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 38998,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39024,
+          "col": 27,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__u_long",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5730",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39131,
+        "line": 971,
+        "presumedLine": 37,
+        "col": 21,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39111,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39131,
+          "col": 21,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__int8_t",
+      "type": {
+        "qualType": "signed char"
+      },
+      "inner": [
+        {
+          "id": "0xf46e920",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "signed char"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d57a0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39163,
+        "line": 972,
+        "presumedLine": 38,
+        "col": 23,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39141,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39163,
+          "col": 23,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__uint8_t",
+      "type": {
+        "qualType": "unsigned char"
+      },
+      "inner": [
+        {
+          "id": "0xf46e9c0",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned char"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5810",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39199,
+        "line": 973,
+        "presumedLine": 39,
+        "col": 26,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39174,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39199,
+          "col": 26,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__int16_t",
+      "type": {
+        "qualType": "short"
+      },
+      "inner": [
+        {
+          "id": "0xf46e940",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "short"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5880",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39237,
+        "line": 974,
+        "presumedLine": 40,
+        "col": 28,
+        "tokLen": 10,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39210,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39237,
+          "col": 28,
+          "tokLen": 10,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__uint16_t",
+      "type": {
+        "qualType": "unsigned short"
+      },
+      "inner": [
+        {
+          "id": "0xf46e9e0",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned short"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d58f0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39268,
+        "line": 975,
+        "presumedLine": 41,
+        "col": 20,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39249,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39268,
+          "col": 20,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__int32_t",
+      "type": {
+        "qualType": "int"
+      },
+      "inner": [
+        {
+          "id": "0xf46e960",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5960",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39300,
+        "line": 976,
+        "presumedLine": 42,
+        "col": 22,
+        "tokLen": 10,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39279,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39300,
+          "col": 22,
+          "tokLen": 10,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__uint32_t",
+      "type": {
+        "qualType": "unsigned int"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea00",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d59d0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39337,
+        "line": 978,
+        "presumedLine": 44,
+        "col": 25,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39313,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39337,
+          "col": 25,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__int64_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5a40",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39374,
+        "line": 979,
+        "presumedLine": 45,
+        "col": 27,
+        "tokLen": 10,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39348,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39374,
+          "col": 27,
+          "tokLen": 10,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__uint64_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5ad8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39459,
+        "line": 986,
+        "presumedLine": 52,
+        "col": 18,
+        "tokLen": 14,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39442,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39459,
+          "col": 18,
+          "tokLen": 14,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__int_least8_t",
+      "type": {
+        "desugaredQualType": "signed char",
+        "qualType": "__int8_t",
+        "typeAliasDeclId": "0xf4d5730"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5aa0",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__int8_t"
+          },
+          "decl": {
+            "id": "0xf4d5730",
+            "kind": "TypedefDecl",
+            "name": "__int8_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e920",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "signed char"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5b68",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39493,
+        "line": 987,
+        "presumedLine": 53,
+        "col": 19,
+        "tokLen": 15,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39475,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39493,
+          "col": 19,
+          "tokLen": 15,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__uint_least8_t",
+      "type": {
+        "desugaredQualType": "unsigned char",
+        "qualType": "__uint8_t",
+        "typeAliasDeclId": "0xf4d57a0"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5b30",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__uint8_t"
+          },
+          "decl": {
+            "id": "0xf4d57a0",
+            "kind": "TypedefDecl",
+            "name": "__uint8_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e9c0",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "unsigned char"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5bf8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39528,
+        "line": 988,
+        "presumedLine": 54,
+        "col": 19,
+        "tokLen": 15,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39510,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39528,
+          "col": 19,
+          "tokLen": 15,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__int_least16_t",
+      "type": {
+        "desugaredQualType": "short",
+        "qualType": "__int16_t",
+        "typeAliasDeclId": "0xf4d5810"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5bc0",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__int16_t"
+          },
+          "decl": {
+            "id": "0xf4d5810",
+            "kind": "TypedefDecl",
+            "name": "__int16_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e940",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "short"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5c88",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39564,
+        "line": 989,
+        "presumedLine": 55,
+        "col": 20,
+        "tokLen": 16,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39545,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39564,
+          "col": 20,
+          "tokLen": 16,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__uint_least16_t",
+      "type": {
+        "desugaredQualType": "unsigned short",
+        "qualType": "__uint16_t",
+        "typeAliasDeclId": "0xf4d5880"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5c50",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__uint16_t"
+          },
+          "decl": {
+            "id": "0xf4d5880",
+            "kind": "TypedefDecl",
+            "name": "__uint16_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e9e0",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "unsigned short"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5d18",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39600,
+        "line": 990,
+        "presumedLine": 56,
+        "col": 19,
+        "tokLen": 15,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39582,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39600,
+          "col": 19,
+          "tokLen": 15,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__int_least32_t",
+      "type": {
+        "desugaredQualType": "int",
+        "qualType": "__int32_t",
+        "typeAliasDeclId": "0xf4d58f0"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5ce0",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__int32_t"
+          },
+          "decl": {
+            "id": "0xf4d58f0",
+            "kind": "TypedefDecl",
+            "name": "__int32_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e960",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "int"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5da8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39636,
+        "line": 991,
+        "presumedLine": 57,
+        "col": 20,
+        "tokLen": 16,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39617,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39636,
+          "col": 20,
+          "tokLen": 16,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__uint_least32_t",
+      "type": {
+        "desugaredQualType": "unsigned int",
+        "qualType": "__uint32_t",
+        "typeAliasDeclId": "0xf4d5960"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5d70",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__uint32_t"
+          },
+          "decl": {
+            "id": "0xf4d5960",
+            "kind": "TypedefDecl",
+            "name": "__uint32_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46ea00",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "unsigned int"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5e38",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39672,
+        "line": 992,
+        "presumedLine": 58,
+        "col": 19,
+        "tokLen": 15,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39654,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39672,
+          "col": 19,
+          "tokLen": 15,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__int_least64_t",
+      "type": {
+        "desugaredQualType": "long",
+        "qualType": "__int64_t",
+        "typeAliasDeclId": "0xf4d59d0"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5e00",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__int64_t"
+          },
+          "decl": {
+            "id": "0xf4d59d0",
+            "kind": "TypedefDecl",
+            "name": "__int64_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e980",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "long"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5ec8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39708,
+        "line": 993,
+        "presumedLine": 59,
+        "col": 20,
+        "tokLen": 16,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39689,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39708,
+          "col": 20,
+          "tokLen": 16,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__uint_least64_t",
+      "type": {
+        "desugaredQualType": "unsigned long",
+        "qualType": "__uint64_t",
+        "typeAliasDeclId": "0xf4d5a40"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5e90",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__uint64_t"
+          },
+          "decl": {
+            "id": "0xf4d5a40",
+            "kind": "TypedefDecl",
+            "name": "__uint64_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46ea20",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "unsigned long"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5f38",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39776,
+        "line": 997,
+        "presumedLine": 63,
+        "col": 18,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39759,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39776,
+          "col": 18,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__quad_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d5fa8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39812,
+        "line": 998,
+        "presumedLine": 64,
+        "col": 27,
+        "tokLen": 10,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39786,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39812,
+          "col": 27,
+          "tokLen": 10,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__u_quad_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6018",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39878,
+        "line": 1006,
+        "presumedLine": 72,
+        "col": 18,
+        "tokLen": 10,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39861,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39878,
+          "col": 18,
+          "tokLen": 10,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__intmax_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6088",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 39916,
+        "line": 1007,
+        "presumedLine": 73,
+        "col": 27,
+        "tokLen": 11,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 39890,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 39916,
+          "col": 27,
+          "tokLen": 11,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__uintmax_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d60f8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 44926,
+        "line": 1116,
+        "presumedLine": 145,
+        "col": 27,
+        "tokLen": 7,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 44900,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 44926,
+          "col": 27,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__dev_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6168",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 44987,
+        "line": 1117,
+        "presumedLine": 146,
+        "col": 22,
+        "tokLen": 7,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 44966,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 44987,
+          "col": 22,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__uid_t",
+      "type": {
+        "qualType": "unsigned int"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea00",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d61d8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45054,
+        "line": 1118,
+        "presumedLine": 147,
+        "col": 22,
+        "tokLen": 7,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45033,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45054,
+          "col": 22,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__gid_t",
+      "type": {
+        "qualType": "unsigned int"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea00",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6248",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45127,
+        "line": 1119,
+        "presumedLine": 148,
+        "col": 27,
+        "tokLen": 7,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45101,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45127,
+          "col": 27,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__ino_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d62b8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45198,
+        "line": 1120,
+        "presumedLine": 149,
+        "col": 27,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45172,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45198,
+          "col": 27,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__ino64_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6328",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45270,
+        "line": 1121,
+        "presumedLine": 150,
+        "col": 22,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45249,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45270,
+          "col": 22,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__mode_t",
+      "type": {
+        "qualType": "unsigned int"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea00",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6398",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45346,
+        "line": 1122,
+        "presumedLine": 151,
+        "col": 27,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45320,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45346,
+          "col": 27,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__nlink_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6408",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45407,
+        "line": 1123,
+        "presumedLine": 152,
+        "col": 18,
+        "tokLen": 7,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45390,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45407,
+          "col": 18,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__off_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6478",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45472,
+        "line": 1124,
+        "presumedLine": 153,
+        "col": 18,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45455,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45472,
+          "col": 18,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "__off64_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d64e8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45540,
+        "line": 1125,
+        "presumedLine": 154,
+        "col": 13,
+        "tokLen": 7,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45528,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45540,
+          "col": 13,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__pid_t",
+      "type": {
+        "qualType": "int"
+      },
+      "inner": [
+        {
+          "id": "0xf46e960",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6580",
+      "kind": "RecordDecl",
+      "loc": {
+        "offset": 45597,
+        "line": 1126,
+        "presumedLine": 155,
+        "col": 9,
+        "tokLen": 6,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45597,
+          "col": 9,
+          "tokLen": 6,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45620,
+          "col": 32,
+          "tokLen": 1,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "tagUsed": "struct",
+      "completeDefinition": true,
+      "inner": [
+        {
+          "id": "0xf4d6698",
+          "kind": "FieldDecl",
+          "loc": {
+            "offset": 45610,
+            "col": 22,
+            "tokLen": 5,
+            "includedFrom": {
+              "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+            }
+          },
+          "range": {
+            "begin": {
+              "offset": 45606,
+              "col": 18,
+              "tokLen": 3,
+              "includedFrom": {
+                "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+              }
+            },
+            "end": {
+              "offset": 45617,
+              "col": 29,
+              "tokLen": 1,
+              "includedFrom": {
+                "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+              }
+            }
+          },
+          "name": "__val",
+          "type": {
+            "qualType": "int[2]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6758",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45622,
+        "col": 34,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45589,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45622,
+          "col": 34,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__fsid_t",
+      "type": {
+        "qualType": "struct __fsid_t"
+      },
+      "inner": [
+        {
+          "id": "0xf4d6720",
+          "kind": "RecordType",
+          "type": {
+            "qualType": "struct __fsid_t"
+          },
+          "decl": {
+            "id": "0xf4d6580",
+            "kind": "RecordDecl",
+            "name": ""
+          },
+          "isTagOwned": true
+        }
+      ]
+    },
+    {
+      "id": "0xf4d67e0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45681,
+        "line": 1127,
+        "presumedLine": 156,
+        "col": 18,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45664,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45681,
+          "col": 18,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__clock_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6850",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45751,
+        "line": 1128,
+        "presumedLine": 157,
+        "col": 27,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45725,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45751,
+          "col": 27,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__rlim_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d68c0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45825,
+        "line": 1129,
+        "presumedLine": 158,
+        "col": 27,
+        "tokLen": 10,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45799,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45825,
+          "col": 27,
+          "tokLen": 10,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__rlim64_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6930",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45902,
+        "line": 1130,
+        "presumedLine": 159,
+        "col": 22,
+        "tokLen": 6,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45881,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45902,
+          "col": 22,
+          "tokLen": 6,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__id_t",
+      "type": {
+        "qualType": "unsigned int"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea00",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d69a0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 45956,
+        "line": 1131,
+        "presumedLine": 160,
+        "col": 18,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45939,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 45956,
+          "col": 18,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__time_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6a10",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46019,
+        "line": 1132,
+        "presumedLine": 161,
+        "col": 22,
+        "tokLen": 12,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 45998,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46019,
+          "col": 22,
+          "tokLen": 12,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__useconds_t",
+      "type": {
+        "qualType": "unsigned int"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea00",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6a80",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46080,
+        "line": 1133,
+        "presumedLine": 162,
+        "col": 18,
+        "tokLen": 13,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46063,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46080,
+          "col": 18,
+          "tokLen": 13,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__suseconds_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6af0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46149,
+        "line": 1134,
+        "presumedLine": 163,
+        "col": 18,
+        "tokLen": 15,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46132,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46149,
+          "col": 18,
+          "tokLen": 15,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__suseconds64_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6b60",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46179,
+        "line": 1136,
+        "presumedLine": 165,
+        "col": 13,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46167,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46179,
+          "col": 13,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__daddr_t",
+      "type": {
+        "qualType": "int"
+      },
+      "inner": [
+        {
+          "id": "0xf46e960",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6bd0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46237,
+        "line": 1137,
+        "presumedLine": 166,
+        "col": 13,
+        "tokLen": 7,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46225,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46237,
+          "col": 13,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__key_t",
+      "type": {
+        "qualType": "int"
+      },
+      "inner": [
+        {
+          "id": "0xf46e960",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6c40",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46337,
+        "line": 1140,
+        "presumedLine": 169,
+        "col": 13,
+        "tokLen": 11,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46325,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46337,
+          "col": 13,
+          "tokLen": 11,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__clockid_t",
+      "type": {
+        "qualType": "int"
+      },
+      "inner": [
+        {
+          "id": "0xf46e960",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6cb0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46410,
+        "line": 1143,
+        "presumedLine": 172,
+        "col": 16,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46395,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46410,
+          "col": 16,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__timer_t",
+      "type": {
+        "qualType": "void *"
+      },
+      "inner": [
+        {
+          "id": "0xf46f000",
+          "kind": "PointerType",
+          "type": {
+            "qualType": "void *"
+          },
+          "inner": [
+            {
+              "id": "0xf46e8c0",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "void"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6d20",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46476,
+        "line": 1146,
+        "presumedLine": 175,
+        "col": 18,
+        "tokLen": 11,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46459,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46476,
+          "col": 18,
+          "tokLen": 11,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__blksize_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6d90",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46604,
+        "line": 1151,
+        "presumedLine": 180,
+        "col": 18,
+        "tokLen": 10,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46587,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46604,
+          "col": 18,
+          "tokLen": 10,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__blkcnt_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6e00",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46633,
+        "line": 1152,
+        "presumedLine": 181,
+        "col": 18,
+        "tokLen": 12,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46616,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46633,
+          "col": 18,
+          "tokLen": 12,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__blkcnt64_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6e70",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46715,
+        "line": 1155,
+        "presumedLine": 184,
+        "col": 27,
+        "tokLen": 12,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46689,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46715,
+          "col": 27,
+          "tokLen": 12,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__fsblkcnt_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6ee0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46755,
+        "line": 1156,
+        "presumedLine": 185,
+        "col": 27,
+        "tokLen": 14,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46729,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46755,
+          "col": 27,
+          "tokLen": 14,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__fsblkcnt64_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6f50",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46838,
+        "line": 1159,
+        "presumedLine": 188,
+        "col": 27,
+        "tokLen": 12,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46812,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46838,
+          "col": 27,
+          "tokLen": 12,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__fsfilcnt_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d6fc0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46878,
+        "line": 1160,
+        "presumedLine": 189,
+        "col": 27,
+        "tokLen": 14,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46852,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46878,
+          "col": 27,
+          "tokLen": 14,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__fsfilcnt64_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d7030",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46961,
+        "line": 1163,
+        "presumedLine": 192,
+        "col": 18,
+        "tokLen": 10,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46944,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46961,
+          "col": 18,
+          "tokLen": 10,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__fsword_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d70a0",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 46991,
+        "line": 1165,
+        "presumedLine": 194,
+        "col": 18,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 46974,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 46991,
+          "col": 18,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__ssize_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d7110",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 47105,
+        "line": 1168,
+        "presumedLine": 197,
+        "col": 18,
+        "tokLen": 17,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 47088,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 47105,
+          "col": 18,
+          "tokLen": 17,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__syscall_slong_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d7180",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 47198,
+        "line": 1170,
+        "presumedLine": 199,
+        "col": 27,
+        "tokLen": 17,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 47172,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 47198,
+          "col": 27,
+          "tokLen": 17,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__syscall_ulong_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d7218",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 47343,
+        "line": 1174,
+        "presumedLine": 203,
+        "col": 19,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 47325,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 47343,
+          "col": 19,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__loff_t",
+      "type": {
+        "desugaredQualType": "long",
+        "qualType": "__off64_t",
+        "typeAliasDeclId": "0xf4d6478"
+      },
+      "inner": [
+        {
+          "id": "0xf4d71e0",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__off64_t"
+          },
+          "decl": {
+            "id": "0xf4d6478",
+            "kind": "TypedefDecl",
+            "name": "__off64_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e980",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "long"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d7288",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 47412,
+        "line": 1175,
+        "presumedLine": 204,
+        "col": 15,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 47398,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 47412,
+          "col": 15,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__caddr_t",
+      "type": {
+        "qualType": "char *"
+      },
+      "inner": [
+        {
+          "id": "0xf46f090",
+          "kind": "PointerType",
+          "type": {
+            "qualType": "char *"
+          },
+          "inner": [
+            {
+              "id": "0xf46e900",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "char"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d72f8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 47508,
+        "line": 1178,
+        "presumedLine": 207,
+        "col": 18,
+        "tokLen": 10,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 47491,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 47508,
+          "col": 18,
+          "tokLen": 10,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__intptr_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d7368",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 47583,
+        "line": 1181,
+        "presumedLine": 210,
+        "col": 22,
+        "tokLen": 11,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 47562,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 47583,
+          "col": 22,
+          "tokLen": 11,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__socklen_t",
+      "type": {
+        "qualType": "unsigned int"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea00",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d73d8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 47797,
+        "line": 1186,
+        "presumedLine": 215,
+        "col": 13,
+        "tokLen": 14,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 47785,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 47797,
+          "col": 13,
+          "tokLen": 14,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "__sig_atomic_t",
+      "type": {
+        "qualType": "int"
+      },
+      "inner": [
+        {
+          "id": "0xf46e960",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "int"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4d7448",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 51169,
+        "line": 1262,
+        "presumedFile": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/bits/stdint-intn.h",
+        "presumedLine": 24,
+        "col": 18,
+        "tokLen": 6,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 51152,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 51169,
+          "col": 18,
+          "tokLen": 6,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "int8_t",
+      "type": {
+        "desugaredQualType": "signed char",
+        "qualType": "__int8_t",
+        "typeAliasDeclId": "0xf4d5730"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5aa0",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__int8_t"
+          },
+          "decl": {
+            "id": "0xf4d5730",
+            "kind": "TypedefDecl",
+            "name": "__int8_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e920",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "signed char"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d74b8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 51195,
+        "line": 1263,
+        "presumedLine": 25,
+        "col": 19,
+        "tokLen": 7,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 51177,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 51195,
+          "col": 19,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "int16_t",
+      "type": {
+        "desugaredQualType": "short",
+        "qualType": "__int16_t",
+        "typeAliasDeclId": "0xf4d5810"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5bc0",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__int16_t"
+          },
+          "decl": {
+            "id": "0xf4d5810",
+            "kind": "TypedefDecl",
+            "name": "__int16_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e940",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "short"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d7528",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 51222,
+        "line": 1264,
+        "presumedLine": 26,
+        "col": 19,
+        "tokLen": 7,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 51204,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 51222,
+          "col": 19,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "isReferenced": true,
+      "name": "int32_t",
+      "type": {
+        "desugaredQualType": "int",
+        "qualType": "__int32_t",
+        "typeAliasDeclId": "0xf4d58f0"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5ce0",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__int32_t"
+          },
+          "decl": {
+            "id": "0xf4d58f0",
+            "kind": "TypedefDecl",
+            "name": "__int32_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e960",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "int"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d9d08",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 51249,
+        "line": 1265,
+        "presumedLine": 27,
+        "col": 19,
+        "tokLen": 7,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 51231,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 51249,
+          "col": 19,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "int64_t",
+      "type": {
+        "desugaredQualType": "long",
+        "qualType": "__int64_t",
+        "typeAliasDeclId": "0xf4d59d0"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5e00",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__int64_t"
+          },
+          "decl": {
+            "id": "0xf4d59d0",
+            "kind": "TypedefDecl",
+            "name": "__int64_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e980",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "long"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d9d78",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 52304,
+        "line": 1293,
+        "presumedFile": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/bits/stdint-uintn.h",
+        "presumedLine": 24,
+        "col": 19,
+        "tokLen": 7,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 52286,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 52304,
+          "col": 19,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "uint8_t",
+      "type": {
+        "desugaredQualType": "unsigned char",
+        "qualType": "__uint8_t",
+        "typeAliasDeclId": "0xf4d57a0"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5b30",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__uint8_t"
+          },
+          "decl": {
+            "id": "0xf4d57a0",
+            "kind": "TypedefDecl",
+            "name": "__uint8_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e9c0",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "unsigned char"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d9de8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 52332,
+        "line": 1294,
+        "presumedLine": 25,
+        "col": 20,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 52313,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 52332,
+          "col": 20,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "uint16_t",
+      "type": {
+        "desugaredQualType": "unsigned short",
+        "qualType": "__uint16_t",
+        "typeAliasDeclId": "0xf4d5880"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5c50",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__uint16_t"
+          },
+          "decl": {
+            "id": "0xf4d5880",
+            "kind": "TypedefDecl",
+            "name": "__uint16_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e9e0",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "unsigned short"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d9e58",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 52361,
+        "line": 1295,
+        "presumedLine": 26,
+        "col": 20,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 52342,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 52361,
+          "col": 20,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "uint32_t",
+      "type": {
+        "desugaredQualType": "unsigned int",
+        "qualType": "__uint32_t",
+        "typeAliasDeclId": "0xf4d5960"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5d70",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__uint32_t"
+          },
+          "decl": {
+            "id": "0xf4d5960",
+            "kind": "TypedefDecl",
+            "name": "__uint32_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46ea00",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "unsigned int"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d9ec8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 52390,
+        "line": 1296,
+        "presumedLine": 27,
+        "col": 20,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 52371,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 52390,
+          "col": 20,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "uint64_t",
+      "type": {
+        "desugaredQualType": "unsigned long",
+        "qualType": "__uint64_t",
+        "typeAliasDeclId": "0xf4d5a40"
+      },
+      "inner": [
+        {
+          "id": "0xf4d5e90",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__uint64_t"
+          },
+          "decl": {
+            "id": "0xf4d5a40",
+            "kind": "TypedefDecl",
+            "name": "__uint64_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46ea20",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "unsigned long"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d9f58",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 53491,
+        "line": 1326,
+        "presumedFile": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/bits/stdint-least.h",
+        "presumedLine": 25,
+        "col": 24,
+        "tokLen": 12,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 53468,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 53491,
+          "col": 24,
+          "tokLen": 12,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "int_least8_t",
+      "type": {
+        "desugaredQualType": "signed char",
+        "qualType": "__int_least8_t",
+        "typeAliasDeclId": "0xf4d5ad8"
+      },
+      "inner": [
+        {
+          "id": "0xf4d9f20",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__int_least8_t"
+          },
+          "decl": {
+            "id": "0xf4d5ad8",
+            "kind": "TypedefDecl",
+            "name": "__int_least8_t"
+          },
+          "inner": [
+            {
+              "id": "0xf4d5aa0",
+              "kind": "TypedefType",
+              "type": {
+                "qualType": "__int8_t"
+              },
+              "decl": {
+                "id": "0xf4d5730",
+                "kind": "TypedefDecl",
+                "name": "__int8_t"
+              },
+              "inner": [
+                {
+                  "id": "0xf46e920",
+                  "kind": "BuiltinType",
+                  "type": {
+                    "qualType": "signed char"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4d9fe8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 53529,
+        "line": 1327,
+        "presumedLine": 26,
+        "col": 25,
+        "tokLen": 13,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 53505,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 53529,
+          "col": 25,
+          "tokLen": 13,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "int_least16_t",
+      "type": {
+        "desugaredQualType": "short",
+        "qualType": "__int_least16_t",
+        "typeAliasDeclId": "0xf4d5bf8"
+      },
+      "inner": [
+        {
+          "id": "0xf4d9fb0",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__int_least16_t"
+          },
+          "decl": {
+            "id": "0xf4d5bf8",
+            "kind": "TypedefDecl",
+            "name": "__int_least16_t"
+          },
+          "inner": [
+            {
+              "id": "0xf4d5bc0",
+              "kind": "TypedefType",
+              "type": {
+                "qualType": "__int16_t"
+              },
+              "decl": {
+                "id": "0xf4d5810",
+                "kind": "TypedefDecl",
+                "name": "__int16_t"
+              },
+              "inner": [
+                {
+                  "id": "0xf46e940",
+                  "kind": "BuiltinType",
+                  "type": {
+                    "qualType": "short"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4da078",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 53568,
+        "line": 1328,
+        "presumedLine": 27,
+        "col": 25,
+        "tokLen": 13,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 53544,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 53568,
+          "col": 25,
+          "tokLen": 13,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "int_least32_t",
+      "type": {
+        "desugaredQualType": "int",
+        "qualType": "__int_least32_t",
+        "typeAliasDeclId": "0xf4d5d18"
+      },
+      "inner": [
+        {
+          "id": "0xf4da040",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__int_least32_t"
+          },
+          "decl": {
+            "id": "0xf4d5d18",
+            "kind": "TypedefDecl",
+            "name": "__int_least32_t"
+          },
+          "inner": [
+            {
+              "id": "0xf4d5ce0",
+              "kind": "TypedefType",
+              "type": {
+                "qualType": "__int32_t"
+              },
+              "decl": {
+                "id": "0xf4d58f0",
+                "kind": "TypedefDecl",
+                "name": "__int32_t"
+              },
+              "inner": [
+                {
+                  "id": "0xf46e960",
+                  "kind": "BuiltinType",
+                  "type": {
+                    "qualType": "int"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4da108",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 53607,
+        "line": 1329,
+        "presumedLine": 28,
+        "col": 25,
+        "tokLen": 13,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 53583,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 53607,
+          "col": 25,
+          "tokLen": 13,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "int_least64_t",
+      "type": {
+        "desugaredQualType": "long",
+        "qualType": "__int_least64_t",
+        "typeAliasDeclId": "0xf4d5e38"
+      },
+      "inner": [
+        {
+          "id": "0xf4da0d0",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__int_least64_t"
+          },
+          "decl": {
+            "id": "0xf4d5e38",
+            "kind": "TypedefDecl",
+            "name": "__int_least64_t"
+          },
+          "inner": [
+            {
+              "id": "0xf4d5e00",
+              "kind": "TypedefType",
+              "type": {
+                "qualType": "__int64_t"
+              },
+              "decl": {
+                "id": "0xf4d59d0",
+                "kind": "TypedefDecl",
+                "name": "__int64_t"
+              },
+              "inner": [
+                {
+                  "id": "0xf46e980",
+                  "kind": "BuiltinType",
+                  "type": {
+                    "qualType": "long"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4da198",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 53664,
+        "line": 1332,
+        "presumedLine": 31,
+        "col": 25,
+        "tokLen": 13,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 53640,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 53664,
+          "col": 25,
+          "tokLen": 13,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "uint_least8_t",
+      "type": {
+        "desugaredQualType": "unsigned char",
+        "qualType": "__uint_least8_t",
+        "typeAliasDeclId": "0xf4d5b68"
+      },
+      "inner": [
+        {
+          "id": "0xf4da160",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__uint_least8_t"
+          },
+          "decl": {
+            "id": "0xf4d5b68",
+            "kind": "TypedefDecl",
+            "name": "__uint_least8_t"
+          },
+          "inner": [
+            {
+              "id": "0xf4d5b30",
+              "kind": "TypedefType",
+              "type": {
+                "qualType": "__uint8_t"
+              },
+              "decl": {
+                "id": "0xf4d57a0",
+                "kind": "TypedefDecl",
+                "name": "__uint8_t"
+              },
+              "inner": [
+                {
+                  "id": "0xf46e9c0",
+                  "kind": "BuiltinType",
+                  "type": {
+                    "qualType": "unsigned char"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4da228",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 53704,
+        "line": 1333,
+        "presumedLine": 32,
+        "col": 26,
+        "tokLen": 14,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 53679,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 53704,
+          "col": 26,
+          "tokLen": 14,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "uint_least16_t",
+      "type": {
+        "desugaredQualType": "unsigned short",
+        "qualType": "__uint_least16_t",
+        "typeAliasDeclId": "0xf4d5c88"
+      },
+      "inner": [
+        {
+          "id": "0xf4da1f0",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__uint_least16_t"
+          },
+          "decl": {
+            "id": "0xf4d5c88",
+            "kind": "TypedefDecl",
+            "name": "__uint_least16_t"
+          },
+          "inner": [
+            {
+              "id": "0xf4d5c50",
+              "kind": "TypedefType",
+              "type": {
+                "qualType": "__uint16_t"
+              },
+              "decl": {
+                "id": "0xf4d5880",
+                "kind": "TypedefDecl",
+                "name": "__uint16_t"
+              },
+              "inner": [
+                {
+                  "id": "0xf46e9e0",
+                  "kind": "BuiltinType",
+                  "type": {
+                    "qualType": "unsigned short"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4da2b8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 53745,
+        "line": 1334,
+        "presumedLine": 33,
+        "col": 26,
+        "tokLen": 14,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 53720,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 53745,
+          "col": 26,
+          "tokLen": 14,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "uint_least32_t",
+      "type": {
+        "desugaredQualType": "unsigned int",
+        "qualType": "__uint_least32_t",
+        "typeAliasDeclId": "0xf4d5da8"
+      },
+      "inner": [
+        {
+          "id": "0xf4da280",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__uint_least32_t"
+          },
+          "decl": {
+            "id": "0xf4d5da8",
+            "kind": "TypedefDecl",
+            "name": "__uint_least32_t"
+          },
+          "inner": [
+            {
+              "id": "0xf4d5d70",
+              "kind": "TypedefType",
+              "type": {
+                "qualType": "__uint32_t"
+              },
+              "decl": {
+                "id": "0xf4d5960",
+                "kind": "TypedefDecl",
+                "name": "__uint32_t"
+              },
+              "inner": [
+                {
+                  "id": "0xf46ea00",
+                  "kind": "BuiltinType",
+                  "type": {
+                    "qualType": "unsigned int"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4da348",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 53786,
+        "line": 1335,
+        "presumedLine": 34,
+        "col": 26,
+        "tokLen": 14,
+        "includedFrom": {
+          "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 53761,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 53786,
+          "col": 26,
+          "tokLen": 14,
+          "includedFrom": {
+            "file": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h"
+          }
+        }
+      },
+      "name": "uint_least64_t",
+      "type": {
+        "desugaredQualType": "unsigned long",
+        "qualType": "__uint_least64_t",
+        "typeAliasDeclId": "0xf4d5ec8"
+      },
+      "inner": [
+        {
+          "id": "0xf4da310",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__uint_least64_t"
+          },
+          "decl": {
+            "id": "0xf4d5ec8",
+            "kind": "TypedefDecl",
+            "name": "__uint_least64_t"
+          },
+          "inner": [
+            {
+              "id": "0xf4d5e90",
+              "kind": "TypedefType",
+              "type": {
+                "qualType": "__uint64_t"
+              },
+              "decl": {
+                "id": "0xf4d5a40",
+                "kind": "TypedefDecl",
+                "name": "__uint64_t"
+              },
+              "inner": [
+                {
+                  "id": "0xf46ea20",
+                  "kind": "BuiltinType",
+                  "type": {
+                    "qualType": "unsigned long"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4da3b8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 53949,
+        "line": 1342,
+        "presumedFile": "/nix/store/7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev/include/stdint.h",
+        "presumedLine": 51,
+        "col": 21,
+        "tokLen": 11,
+        "includedFrom": {
+          "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 53929,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 53949,
+          "col": 21,
+          "tokLen": 11,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        }
+      },
+      "name": "int_fast8_t",
+      "type": {
+        "qualType": "signed char"
+      },
+      "inner": [
+        {
+          "id": "0xf46e920",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "signed char"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4da428",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 53980,
+        "line": 1344,
+        "presumedLine": 53,
+        "col": 18,
+        "tokLen": 12,
+        "includedFrom": {
+          "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 53963,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 53980,
+          "col": 18,
+          "tokLen": 12,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        }
+      },
+      "name": "int_fast16_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4da498",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 54011,
+        "line": 1345,
+        "presumedLine": 54,
+        "col": 18,
+        "tokLen": 12,
+        "includedFrom": {
+          "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 53994,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 54011,
+          "col": 18,
+          "tokLen": 12,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        }
+      },
+      "name": "int_fast32_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4da508",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 54042,
+        "line": 1346,
+        "presumedLine": 55,
+        "col": 18,
+        "tokLen": 12,
+        "includedFrom": {
+          "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 54025,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 54042,
+          "col": 18,
+          "tokLen": 12,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        }
+      },
+      "name": "int_fast64_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4da578",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 54102,
+        "line": 1355,
+        "presumedLine": 64,
+        "col": 23,
+        "tokLen": 12,
+        "includedFrom": {
+          "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 54080,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 54102,
+          "col": 23,
+          "tokLen": 12,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        }
+      },
+      "name": "uint_fast8_t",
+      "type": {
+        "qualType": "unsigned char"
+      },
+      "inner": [
+        {
+          "id": "0xf46e9c0",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned char"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4da5e8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 54143,
+        "line": 1357,
+        "presumedLine": 66,
+        "col": 27,
+        "tokLen": 13,
+        "includedFrom": {
+          "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 54117,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 54143,
+          "col": 27,
+          "tokLen": 13,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        }
+      },
+      "name": "uint_fast16_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4da658",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 54184,
+        "line": 1358,
+        "presumedLine": 67,
+        "col": 27,
+        "tokLen": 13,
+        "includedFrom": {
+          "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 54158,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 54184,
+          "col": 27,
+          "tokLen": 13,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        }
+      },
+      "name": "uint_fast32_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4da6c8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 54225,
+        "line": 1359,
+        "presumedLine": 68,
+        "col": 27,
+        "tokLen": 13,
+        "includedFrom": {
+          "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 54199,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 54225,
+          "col": 27,
+          "tokLen": 13,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        }
+      },
+      "name": "uint_fast64_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4da738",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 54383,
+        "line": 1364,
+        "presumedLine": 80,
+        "col": 18,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 54366,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 54383,
+          "col": 18,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        }
+      },
+      "name": "intptr_t",
+      "type": {
+        "qualType": "long"
+      },
+      "inner": [
+        {
+          "id": "0xf46e980",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4da7a8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 54421,
+        "line": 1367,
+        "presumedLine": 83,
+        "col": 27,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 54395,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 54421,
+          "col": 27,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        }
+      },
+      "name": "uintptr_t",
+      "type": {
+        "qualType": "unsigned long"
+      },
+      "inner": [
+        {
+          "id": "0xf46ea20",
+          "kind": "BuiltinType",
+          "type": {
+            "qualType": "unsigned long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xf4da838",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 54570,
+        "line": 1370,
+        "presumedLine": 94,
+        "col": 20,
+        "tokLen": 8,
+        "includedFrom": {
+          "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 54551,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 54570,
+          "col": 20,
+          "tokLen": 8,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        }
+      },
+      "name": "intmax_t",
+      "type": {
+        "desugaredQualType": "long",
+        "qualType": "__intmax_t",
+        "typeAliasDeclId": "0xf4d6018"
+      },
+      "inner": [
+        {
+          "id": "0xf4da800",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__intmax_t"
+          },
+          "decl": {
+            "id": "0xf4d6018",
+            "kind": "TypedefDecl",
+            "name": "__intmax_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46e980",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "long"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4da8c8",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 54600,
+        "line": 1371,
+        "presumedLine": 95,
+        "col": 21,
+        "tokLen": 9,
+        "includedFrom": {
+          "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+        }
+      },
+      "range": {
+        "begin": {
+          "offset": 54580,
+          "col": 1,
+          "tokLen": 7,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        },
+        "end": {
+          "offset": 54600,
+          "col": 21,
+          "tokLen": 9,
+          "includedFrom": {
+            "file": "/nix/store/xjw7i4cqzp4rzknskgxwypzx41yc88rv-zig-0.17.1/lib/zig/include/stdint.h"
+          }
+        }
+      },
+      "name": "uintmax_t",
+      "type": {
+        "desugaredQualType": "unsigned long",
+        "qualType": "__uintmax_t",
+        "typeAliasDeclId": "0xf4d6088"
+      },
+      "inner": [
+        {
+          "id": "0xf4da890",
+          "kind": "TypedefType",
+          "type": {
+            "qualType": "__uintmax_t"
+          },
+          "decl": {
+            "id": "0xf4d6088",
+            "kind": "TypedefDecl",
+            "name": "__uintmax_t"
+          },
+          "inner": [
+            {
+              "id": "0xf46ea20",
+              "kind": "BuiltinType",
+              "type": {
+                "qualType": "unsigned long"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4da948",
+      "kind": "RecordDecl",
+      "loc": {
+        "offset": 56718,
+        "line": 1458,
+        "presumedFile": "/tmp/nix-shell.XHpmzb/tmp.6Cf1f42vV9/sample_c.h",
+        "presumedLine": 4,
+        "col": 16,
+        "tokLen": 5
+      },
+      "range": {
+        "begin": {
+          "offset": 56711,
+          "col": 9,
+          "tokLen": 6
+        },
+        "end": {
+          "offset": 56813,
+          "line": 1465,
+          "presumedLine": 11,
+          "col": 1,
+          "tokLen": 1
+        }
+      },
+      "name": "Point",
+      "tagUsed": "struct",
+      "completeDefinition": true,
+      "inner": [
+        {
+          "id": "0xf4dcd90",
+          "kind": "FullComment",
+          "loc": {
+            "offset": 56687,
+            "line": 1457,
+            "presumedLine": 3,
+            "col": 4,
+            "tokLen": 0
+          },
+          "range": {
+            "begin": {
+              "offset": 56687,
+              "col": 4,
+              "tokLen": 0
+            },
+            "end": {
+              "offset": 56699,
+              "col": 16,
+              "tokLen": 0
+            }
+          },
+          "inner": [
+            {
+              "id": "0xf4dcd60",
+              "kind": "ParagraphComment",
+              "loc": {
+                "offset": 56687,
+                "col": 4,
+                "tokLen": 0
+              },
+              "range": {
+                "begin": {
+                  "offset": 56687,
+                  "col": 4,
+                  "tokLen": 0
+                },
+                "end": {
+                  "offset": 56699,
+                  "col": 16,
+                  "tokLen": 0
+                }
+              },
+              "inner": [
+                {
+                  "id": "0xf4dcd30",
+                  "kind": "TextComment",
+                  "loc": {
+                    "offset": 56687,
+                    "col": 4,
+                    "tokLen": 0
+                  },
+                  "range": {
+                    "begin": {
+                      "offset": 56687,
+                      "col": 4,
+                      "tokLen": 0
+                    },
+                    "end": {
+                      "offset": 56699,
+                      "col": 16,
+                      "tokLen": 0
+                    }
+                  },
+                  "text": " Outer point "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0xf4daa08",
+          "kind": "FieldDecl",
+          "loc": {
+            "offset": 56738,
+            "line": 1459,
+            "presumedLine": 5,
+            "col": 13,
+            "tokLen": 1
+          },
+          "range": {
+            "begin": {
+              "offset": 56730,
+              "col": 5,
+              "tokLen": 7
+            },
+            "end": {
+              "offset": 56738,
+              "col": 13,
+              "tokLen": 1
+            }
+          },
+          "name": "x",
+          "type": {
+            "desugaredQualType": "int",
+            "qualType": "int32_t",
+            "typeAliasDeclId": "0xf4d7528"
+          }
+        },
+        {
+          "id": "0xf4daa70",
+          "kind": "FieldDecl",
+          "loc": {
+            "offset": 56753,
+            "line": 1460,
+            "presumedLine": 6,
+            "col": 13,
+            "tokLen": 1
+          },
+          "range": {
+            "begin": {
+              "offset": 56745,
+              "col": 5,
+              "tokLen": 7
+            },
+            "end": {
+              "offset": 56753,
+              "col": 13,
+              "tokLen": 1
+            }
+          },
+          "name": "y",
+          "type": {
+            "desugaredQualType": "int",
+            "qualType": "int32_t",
+            "typeAliasDeclId": "0xf4d7528"
+          }
+        },
+        {
+          "id": "0xf4daac0",
+          "kind": "RecordDecl",
+          "loc": {
+            "offset": 56760,
+            "line": 1461,
+            "presumedLine": 7,
+            "col": 5,
+            "tokLen": 5
+          },
+          "range": {
+            "begin": {
+              "offset": 56760,
+              "col": 5,
+              "tokLen": 5
+            },
+            "end": {
+              "offset": 56810,
+              "line": 1464,
+              "presumedLine": 10,
+              "col": 5,
+              "tokLen": 1
+            }
+          },
+          "tagUsed": "union",
+          "completeDefinition": true,
+          "inner": [
+            {
+              "id": "0xf4dab58",
+              "kind": "FieldDecl",
+              "loc": {
+                "offset": 56784,
+                "line": 1462,
+                "presumedLine": 8,
+                "col": 17,
+                "tokLen": 3
+              },
+              "range": {
+                "begin": {
+                  "offset": 56776,
+                  "col": 9,
+                  "tokLen": 7
+                },
+                "end": {
+                  "offset": 56784,
+                  "col": 17,
+                  "tokLen": 3
+                }
+              },
+              "name": "raw",
+              "type": {
+                "desugaredQualType": "int",
+                "qualType": "int32_t",
+                "typeAliasDeclId": "0xf4d7528"
+              }
+            },
+            {
+              "id": "0xf4dabc0",
+              "kind": "FieldDecl",
+              "loc": {
+                "offset": 56803,
+                "line": 1463,
+                "presumedLine": 9,
+                "col": 15,
+                "tokLen": 1
+              },
+              "range": {
+                "begin": {
+                  "offset": 56797,
+                  "col": 9,
+                  "tokLen": 5
+                },
+                "end": {
+                  "offset": 56803,
+                  "col": 15,
+                  "tokLen": 1
+                }
+              },
+              "name": "f",
+              "type": {
+                "qualType": "float"
+              }
+            }
+          ]
+        },
+        {
+          "id": "0xf4dac78",
+          "kind": "FieldDecl",
+          "loc": {
+            "offset": 56760,
+            "line": 1461,
+            "presumedLine": 7,
+            "col": 5,
+            "tokLen": 5
+          },
+          "range": {
+            "begin": {
+              "offset": 56760,
+              "col": 5,
+              "tokLen": 5
+            },
+            "end": {
+              "offset": 56760,
+              "col": 5,
+              "tokLen": 5
+            }
+          },
+          "isImplicit": true,
+          "type": {
+            "qualType": "union Point::(anonymous at /tmp/nix-shell.XHpmzb/tmp.6Cf1f42vV9/sample_c.h:7:5)"
+          }
+        },
+        {
+          "id": "0xf4dc320",
+          "kind": "IndirectFieldDecl",
+          "loc": {
+            "offset": 56784,
+            "line": 1462,
+            "presumedLine": 8,
+            "col": 17,
+            "tokLen": 3
+          },
+          "range": {
+            "begin": {
+              "offset": 56784,
+              "col": 17,
+              "tokLen": 3
+            },
+            "end": {
+              "offset": 56784,
+              "col": 17,
+              "tokLen": 3
+            }
+          },
+          "isImplicit": true,
+          "name": "raw"
+        },
+        {
+          "id": "0xf4dc378",
+          "kind": "IndirectFieldDecl",
+          "loc": {
+            "offset": 56803,
+            "line": 1463,
+            "presumedLine": 9,
+            "col": 15,
+            "tokLen": 1
+          },
+          "range": {
+            "begin": {
+              "offset": 56803,
+              "col": 15,
+              "tokLen": 1
+            },
+            "end": {
+              "offset": 56803,
+              "col": 15,
+              "tokLen": 1
+            }
+          },
+          "isImplicit": true,
+          "name": "f"
+        }
+      ]
+    },
+    {
+      "id": "0xf4dc428",
+      "kind": "TypedefDecl",
+      "loc": {
+        "offset": 56815,
+        "line": 1465,
+        "presumedLine": 11,
+        "col": 3,
+        "tokLen": 5
+      },
+      "range": {
+        "begin": {
+          "offset": 56703,
+          "line": 1458,
+          "presumedLine": 4,
+          "col": 1,
+          "tokLen": 7
+        },
+        "end": {
+          "offset": 56815,
+          "line": 1465,
+          "presumedLine": 11,
+          "col": 3,
+          "tokLen": 5
+        }
+      },
+      "name": "Point",
+      "type": {
+        "qualType": "struct Point"
+      },
+      "inner": [
+        {
+          "id": "0xf4dc3f0",
+          "kind": "RecordType",
+          "type": {
+            "qualType": "struct Point"
+          },
+          "decl": {
+            "id": "0xf4da948",
+            "kind": "RecordDecl",
+            "name": "Point"
+          },
+          "isTagOwned": true
+        },
+        {
+          "id": "0xf4dce60",
+          "kind": "FullComment",
+          "loc": {
+            "offset": 56687,
+            "line": 1457,
+            "presumedLine": 3,
+            "col": 4,
+            "tokLen": 0
+          },
+          "range": {
+            "begin": {
+              "offset": 56687,
+              "col": 4,
+              "tokLen": 0
+            },
+            "end": {
+              "offset": 56699,
+              "col": 16,
+              "tokLen": 0
+            }
+          },
+          "inner": [
+            {
+              "id": "0xf4dce30",
+              "kind": "ParagraphComment",
+              "loc": {
+                "offset": 56687,
+                "col": 4,
+                "tokLen": 0
+              },
+              "range": {
+                "begin": {
+                  "offset": 56687,
+                  "col": 4,
+                  "tokLen": 0
+                },
+                "end": {
+                  "offset": 56699,
+                  "col": 16,
+                  "tokLen": 0
+                }
+              },
+              "inner": [
+                {
+                  "id": "0xf4dce00",
+                  "kind": "TextComment",
+                  "loc": {
+                    "offset": 56687,
+                    "col": 4,
+                    "tokLen": 0
+                  },
+                  "range": {
+                    "begin": {
+                      "offset": 56687,
+                      "col": 4,
+                      "tokLen": 0
+                    },
+                    "end": {
+                      "offset": 56699,
+                      "col": 16,
+                      "tokLen": 0
+                    }
+                  },
+                  "text": " Outer point "
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4dc498",
+      "kind": "EnumDecl",
+      "loc": {
+        "offset": 56828,
+        "line": 1467,
+        "presumedLine": 13,
+        "col": 6,
+        "tokLen": 4
+      },
+      "range": {
+        "begin": {
+          "offset": 56823,
+          "col": 1,
+          "tokLen": 4
+        },
+        "end": {
+          "offset": 56897,
+          "line": 1471,
+          "presumedLine": 17,
+          "col": 1,
+          "tokLen": 1
+        }
+      },
+      "name": "Flag",
+      "inner": [
+        {
+          "id": "0xf4dc580",
+          "kind": "EnumConstantDecl",
+          "loc": {
+            "offset": 56839,
+            "line": 1468,
+            "presumedLine": 14,
+            "col": 5,
+            "tokLen": 9
+          },
+          "range": {
+            "begin": {
+              "offset": 56839,
+              "col": 5,
+              "tokLen": 9
+            },
+            "end": {
+              "offset": 56851,
+              "col": 17,
+              "tokLen": 1
+            }
+          },
+          "name": "FLAG_NONE",
+          "type": {
+            "qualType": "int"
+          },
+          "inner": [
+            {
+              "id": "0xf4dc560",
+              "kind": "ConstantExpr",
+              "range": {
+                "begin": {
+                  "offset": 56851,
+                  "col": 17,
+                  "tokLen": 1
+                },
+                "end": {
+                  "offset": 56851,
+                  "col": 17,
+                  "tokLen": 1
+                }
+              },
+              "type": {
+                "qualType": "int"
+              },
+              "valueCategory": "prvalue",
+              "value": "0",
+              "inner": [
+                {
+                  "id": "0xf4dc540",
+                  "kind": "IntegerLiteral",
+                  "range": {
+                    "begin": {
+                      "offset": 56851,
+                      "col": 17,
+                      "tokLen": 1
+                    },
+                    "end": {
+                      "offset": 56851,
+                      "col": 17,
+                      "tokLen": 1
+                    }
+                  },
+                  "type": {
+                    "qualType": "int"
+                  },
+                  "valueCategory": "prvalue",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0xf4dc630",
+          "kind": "EnumConstantDecl",
+          "loc": {
+            "offset": 56858,
+            "line": 1469,
+            "presumedLine": 15,
+            "col": 5,
+            "tokLen": 8
+          },
+          "range": {
+            "begin": {
+              "offset": 56858,
+              "col": 5,
+              "tokLen": 8
+            },
+            "end": {
+              "offset": 56870,
+              "col": 17,
+              "tokLen": 1
+            }
+          },
+          "name": "FLAG_NEG",
+          "type": {
+            "qualType": "int"
+          },
+          "inner": [
+            {
+              "id": "0xf4dc610",
+              "kind": "ConstantExpr",
+              "range": {
+                "begin": {
+                  "offset": 56869,
+                  "col": 16,
+                  "tokLen": 1
+                },
+                "end": {
+                  "offset": 56870,
+                  "col": 17,
+                  "tokLen": 1
+                }
+              },
+              "type": {
+                "qualType": "int"
+              },
+              "valueCategory": "prvalue",
+              "value": "-1",
+              "inner": [
+                {
+                  "id": "0xf4dc5f8",
+                  "kind": "UnaryOperator",
+                  "range": {
+                    "begin": {
+                      "offset": 56869,
+                      "col": 16,
+                      "tokLen": 1
+                    },
+                    "end": {
+                      "offset": 56870,
+                      "col": 17,
+                      "tokLen": 1
+                    }
+                  },
+                  "type": {
+                    "qualType": "int"
+                  },
+                  "valueCategory": "prvalue",
+                  "isPostfix": false,
+                  "opcode": "-",
+                  "inner": [
+                    {
+                      "id": "0xf4dc5d8",
+                      "kind": "IntegerLiteral",
+                      "range": {
+                        "begin": {
+                          "offset": 56870,
+                          "col": 17,
+                          "tokLen": 1
+                        },
+                        "end": {
+                          "offset": 56870,
+                          "col": 17,
+                          "tokLen": 1
+                        }
+                      },
+                      "type": {
+                        "qualType": "int"
+                      },
+                      "valueCategory": "prvalue",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0xf4dc728",
+          "kind": "EnumConstantDecl",
+          "loc": {
+            "offset": 56877,
+            "line": 1470,
+            "presumedLine": 16,
+            "col": 5,
+            "tokLen": 8
+          },
+          "range": {
+            "begin": {
+              "offset": 56877,
+              "col": 5,
+              "tokLen": 8
+            },
+            "end": {
+              "offset": 56895,
+              "col": 23,
+              "tokLen": 1
+            }
+          },
+          "name": "FLAG_BIT",
+          "type": {
+            "qualType": "int"
+          },
+          "inner": [
+            {
+              "id": "0xf4dc708",
+              "kind": "ConstantExpr",
+              "range": {
+                "begin": {
+                  "offset": 56888,
+                  "col": 16,
+                  "tokLen": 1
+                },
+                "end": {
+                  "offset": 56895,
+                  "col": 23,
+                  "tokLen": 1
+                }
+              },
+              "type": {
+                "qualType": "int"
+              },
+              "valueCategory": "prvalue",
+              "value": "8",
+              "inner": [
+                {
+                  "id": "0xf4dc6e8",
+                  "kind": "ParenExpr",
+                  "range": {
+                    "begin": {
+                      "offset": 56888,
+                      "col": 16,
+                      "tokLen": 1
+                    },
+                    "end": {
+                      "offset": 56895,
+                      "col": 23,
+                      "tokLen": 1
+                    }
+                  },
+                  "type": {
+                    "qualType": "int"
+                  },
+                  "valueCategory": "prvalue",
+                  "inner": [
+                    {
+                      "id": "0xf4dc6c8",
+                      "kind": "BinaryOperator",
+                      "range": {
+                        "begin": {
+                          "offset": 56889,
+                          "col": 17,
+                          "tokLen": 1
+                        },
+                        "end": {
+                          "offset": 56894,
+                          "col": 22,
+                          "tokLen": 1
+                        }
+                      },
+                      "type": {
+                        "qualType": "int"
+                      },
+                      "valueCategory": "prvalue",
+                      "opcode": "<<",
+                      "inner": [
+                        {
+                          "id": "0xf4dc688",
+                          "kind": "IntegerLiteral",
+                          "range": {
+                            "begin": {
+                              "offset": 56889,
+                              "col": 17,
+                              "tokLen": 1
+                            },
+                            "end": {
+                              "offset": 56889,
+                              "col": 17,
+                              "tokLen": 1
+                            }
+                          },
+                          "type": {
+                            "qualType": "int"
+                          },
+                          "valueCategory": "prvalue",
+                          "value": "1"
+                        },
+                        {
+                          "id": "0xf4dc6a8",
+                          "kind": "IntegerLiteral",
+                          "range": {
+                            "begin": {
+                              "offset": 56894,
+                              "col": 22,
+                              "tokLen": 1
+                            },
+                            "end": {
+                              "offset": 56894,
+                              "col": 22,
+                              "tokLen": 1
+                            }
+                          },
+                          "type": {
+                            "qualType": "int"
+                          },
+                          "valueCategory": "prvalue",
+                          "value": "3"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0xf4dc948",
+      "kind": "FunctionDecl",
+      "loc": {
+        "offset": 56949,
+        "line": 1477,
+        "presumedLine": 23,
+        "col": 5,
+        "tokLen": 10
+      },
+      "range": {
+        "begin": {
+          "offset": 56945,
+          "col": 1,
+          "tokLen": 3
+        },
+        "end": {
+          "offset": 57059,
+          "line": 1483,
+          "presumedLine": 29,
+          "col": 1,
+          "tokLen": 1
+        }
+      },
+      "name": "add_values",
+      "mangledName": "add_values",
+      "type": {
+        "qualType": "int (int, int)"
+      },
+      "inner": [
+        {
+          "id": "0xf4dc7e0",
+          "kind": "ParmVarDecl",
+          "loc": {
+            "offset": 56964,
+            "line": 1477,
+            "presumedLine": 23,
+            "col": 20,
+            "tokLen": 1
+          },
+          "range": {
+            "begin": {
+              "offset": 56960,
+              "col": 16,
+              "tokLen": 3
+            },
+            "end": {
+              "offset": 56964,
+              "col": 20,
+              "tokLen": 1
+            }
+          },
+          "isUsed": true,
+          "name": "a",
+          "type": {
+            "qualType": "int"
+          }
+        },
+        {
+          "id": "0xf4dc860",
+          "kind": "ParmVarDecl",
+          "loc": {
+            "offset": 56971,
+            "col": 27,
+            "tokLen": 1
+          },
+          "range": {
+            "begin": {
+              "offset": 56967,
+              "col": 23,
+              "tokLen": 3
+            },
+            "end": {
+              "offset": 56971,
+              "col": 27,
+              "tokLen": 1
+            }
+          },
+          "isUsed": true,
+          "name": "b",
+          "type": {
+            "qualType": "int"
+          }
+        },
+        {
+          "id": "0xf4dccc8",
+          "kind": "CompoundStmt",
+          "range": {
+            "begin": {
+              "offset": 56974,
+              "col": 30,
+              "tokLen": 1
+            },
+            "end": {
+              "offset": 57059,
+              "line": 1483,
+              "presumedLine": 29,
+              "col": 1,
+              "tokLen": 1
+            }
+          },
+          "inner": [
+            {
+              "id": "0xf4dcb58",
+              "kind": "DeclStmt",
+              "range": {
+                "begin": {
+                  "offset": 56980,
+                  "line": 1478,
+                  "presumedLine": 24,
+                  "col": 5,
+                  "tokLen": 3
+                },
+                "end": {
+                  "offset": 56995,
+                  "col": 20,
+                  "tokLen": 1
+                }
+              },
+              "inner": [
+                {
+                  "id": "0xf4dca60",
+                  "kind": "VarDecl",
+                  "loc": {
+                    "offset": 56984,
+                    "col": 9,
+                    "tokLen": 3
+                  },
+                  "range": {
+                    "begin": {
+                      "offset": 56980,
+                      "col": 5,
+                      "tokLen": 3
+                    },
+                    "end": {
+                      "offset": 56994,
+                      "col": 19,
+                      "tokLen": 1
+                    }
+                  },
+                  "isUsed": true,
+                  "name": "sum",
+                  "type": {
+                    "qualType": "int"
+                  },
+                  "init": "c",
+                  "inner": [
+                    {
+                      "id": "0xf4dcb38",
+                      "kind": "BinaryOperator",
+                      "range": {
+                        "begin": {
+                          "offset": 56990,
+                          "col": 15,
+                          "tokLen": 1
+                        },
+                        "end": {
+                          "offset": 56994,
+                          "col": 19,
+                          "tokLen": 1
+                        }
+                      },
+                      "type": {
+                        "qualType": "int"
+                      },
+                      "valueCategory": "prvalue",
+                      "opcode": "+",
+                      "inner": [
+                        {
+                          "id": "0xf4dcb08",
+                          "kind": "ImplicitCastExpr",
+                          "range": {
+                            "begin": {
+                              "offset": 56990,
+                              "col": 15,
+                              "tokLen": 1
+                            },
+                            "end": {
+                              "offset": 56990,
+                              "col": 15,
+                              "tokLen": 1
+                            }
+                          },
+                          "type": {
+                            "qualType": "int"
+                          },
+                          "valueCategory": "prvalue",
+                          "castKind": "LValueToRValue",
+                          "inner": [
+                            {
+                              "id": "0xf4dcac8",
+                              "kind": "DeclRefExpr",
+                              "range": {
+                                "begin": {
+                                  "offset": 56990,
+                                  "col": 15,
+                                  "tokLen": 1
+                                },
+                                "end": {
+                                  "offset": 56990,
+                                  "col": 15,
+                                  "tokLen": 1
+                                }
+                              },
+                              "type": {
+                                "qualType": "int"
+                              },
+                              "valueCategory": "lvalue",
+                              "referencedDecl": {
+                                "id": "0xf4dc7e0",
+                                "kind": "ParmVarDecl",
+                                "name": "a",
+                                "type": {
+                                  "qualType": "int"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "0xf4dcb20",
+                          "kind": "ImplicitCastExpr",
+                          "range": {
+                            "begin": {
+                              "offset": 56994,
+                              "col": 19,
+                              "tokLen": 1
+                            },
+                            "end": {
+                              "offset": 56994,
+                              "col": 19,
+                              "tokLen": 1
+                            }
+                          },
+                          "type": {
+                            "qualType": "int"
+                          },
+                          "valueCategory": "prvalue",
+                          "castKind": "LValueToRValue",
+                          "inner": [
+                            {
+                              "id": "0xf4dcae8",
+                              "kind": "DeclRefExpr",
+                              "range": {
+                                "begin": {
+                                  "offset": 56994,
+                                  "col": 19,
+                                  "tokLen": 1
+                                },
+                                "end": {
+                                  "offset": 56994,
+                                  "col": 19,
+                                  "tokLen": 1
+                                }
+                              },
+                              "type": {
+                                "qualType": "int"
+                              },
+                              "valueCategory": "lvalue",
+                              "referencedDecl": {
+                                "id": "0xf4dc860",
+                                "kind": "ParmVarDecl",
+                                "name": "b",
+                                "type": {
+                                  "qualType": "int"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "0xf4dcc60",
+              "kind": "IfStmt",
+              "range": {
+                "begin": {
+                  "offset": 57001,
+                  "line": 1479,
+                  "presumedLine": 25,
+                  "col": 5,
+                  "tokLen": 2
+                },
+                "end": {
+                  "offset": 57041,
+                  "line": 1481,
+                  "presumedLine": 27,
+                  "col": 5,
+                  "tokLen": 1
+                }
+              },
+              "inner": [
+                {
+                  "id": "0xf4dcbc8",
+                  "kind": "BinaryOperator",
+                  "range": {
+                    "begin": {
+                      "offset": 57005,
+                      "line": 1479,
+                      "presumedLine": 25,
+                      "col": 9,
+                      "tokLen": 3
+                    },
+                    "end": {
+                      "offset": 57011,
+                      "col": 15,
+                      "tokLen": 1
+                    }
+                  },
+                  "type": {
+                    "qualType": "int"
+                  },
+                  "valueCategory": "prvalue",
+                  "opcode": "<",
+                  "inner": [
+                    {
+                      "id": "0xf4dcbb0",
+                      "kind": "ImplicitCastExpr",
+                      "range": {
+                        "begin": {
+                          "offset": 57005,
+                          "col": 9,
+                          "tokLen": 3
+                        },
+                        "end": {
+                          "offset": 57005,
+                          "col": 9,
+                          "tokLen": 3
+                        }
+                      },
+                      "type": {
+                        "qualType": "int"
+                      },
+                      "valueCategory": "prvalue",
+                      "castKind": "LValueToRValue",
+                      "inner": [
+                        {
+                          "id": "0xf4dcb70",
+                          "kind": "DeclRefExpr",
+                          "range": {
+                            "begin": {
+                              "offset": 57005,
+                              "col": 9,
+                              "tokLen": 3
+                            },
+                            "end": {
+                              "offset": 57005,
+                              "col": 9,
+                              "tokLen": 3
+                            }
+                          },
+                          "type": {
+                            "qualType": "int"
+                          },
+                          "valueCategory": "lvalue",
+                          "referencedDecl": {
+                            "id": "0xf4dca60",
+                            "kind": "VarDecl",
+                            "name": "sum",
+                            "type": {
+                              "qualType": "int"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "0xf4dcb90",
+                      "kind": "IntegerLiteral",
+                      "range": {
+                        "begin": {
+                          "offset": 57011,
+                          "col": 15,
+                          "tokLen": 1
+                        },
+                        "end": {
+                          "offset": 57011,
+                          "col": 15,
+                          "tokLen": 1
+                        }
+                      },
+                      "type": {
+                        "qualType": "int"
+                      },
+                      "valueCategory": "prvalue",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "id": "0xf4dcc48",
+                  "kind": "CompoundStmt",
+                  "range": {
+                    "begin": {
+                      "offset": 57014,
+                      "col": 18,
+                      "tokLen": 1
+                    },
+                    "end": {
+                      "offset": 57041,
+                      "line": 1481,
+                      "presumedLine": 27,
+                      "col": 5,
+                      "tokLen": 1
+                    }
+                  },
+                  "inner": [
+                    {
+                      "id": "0xf4dcc38",
+                      "kind": "ReturnStmt",
+                      "range": {
+                        "begin": {
+                          "offset": 57024,
+                          "line": 1480,
+                          "presumedLine": 26,
+                          "col": 9,
+                          "tokLen": 6
+                        },
+                        "end": {
+                          "offset": 57032,
+                          "col": 17,
+                          "tokLen": 3
+                        }
+                      },
+                      "inner": [
+                        {
+                          "id": "0xf4dcc20",
+                          "kind": "UnaryOperator",
+                          "range": {
+                            "begin": {
+                              "offset": 57031,
+                              "col": 16,
+                              "tokLen": 1
+                            },
+                            "end": {
+                              "offset": 57032,
+                              "col": 17,
+                              "tokLen": 3
+                            }
+                          },
+                          "type": {
+                            "qualType": "int"
+                          },
+                          "valueCategory": "prvalue",
+                          "isPostfix": false,
+                          "opcode": "-",
+                          "inner": [
+                            {
+                              "id": "0xf4dcc08",
+                              "kind": "ImplicitCastExpr",
+                              "range": {
+                                "begin": {
+                                  "offset": 57032,
+                                  "col": 17,
+                                  "tokLen": 3
+                                },
+                                "end": {
+                                  "offset": 57032,
+                                  "col": 17,
+                                  "tokLen": 3
+                                }
+                              },
+                              "type": {
+                                "qualType": "int"
+                              },
+                              "valueCategory": "prvalue",
+                              "castKind": "LValueToRValue",
+                              "inner": [
+                                {
+                                  "id": "0xf4dcbe8",
+                                  "kind": "DeclRefExpr",
+                                  "range": {
+                                    "begin": {
+                                      "offset": 57032,
+                                      "col": 17,
+                                      "tokLen": 3
+                                    },
+                                    "end": {
+                                      "offset": 57032,
+                                      "col": 17,
+                                      "tokLen": 3
+                                    }
+                                  },
+                                  "type": {
+                                    "qualType": "int"
+                                  },
+                                  "valueCategory": "lvalue",
+                                  "referencedDecl": {
+                                    "id": "0xf4dca60",
+                                    "kind": "VarDecl",
+                                    "name": "sum",
+                                    "type": {
+                                      "qualType": "int"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "0xf4dccb8",
+              "kind": "ReturnStmt",
+              "range": {
+                "begin": {
+                  "offset": 57047,
+                  "line": 1482,
+                  "presumedLine": 28,
+                  "col": 5,
+                  "tokLen": 6
+                },
+                "end": {
+                  "offset": 57054,
+                  "col": 12,
+                  "tokLen": 3
+                }
+              },
+              "inner": [
+                {
+                  "id": "0xf4dcca0",
+                  "kind": "ImplicitCastExpr",
+                  "range": {
+                    "begin": {
+                      "offset": 57054,
+                      "col": 12,
+                      "tokLen": 3
+                    },
+                    "end": {
+                      "offset": 57054,
+                      "col": 12,
+                      "tokLen": 3
+                    }
+                  },
+                  "type": {
+                    "qualType": "int"
+                  },
+                  "valueCategory": "prvalue",
+                  "castKind": "LValueToRValue",
+                  "inner": [
+                    {
+                      "id": "0xf4dcc80",
+                      "kind": "DeclRefExpr",
+                      "range": {
+                        "begin": {
+                          "offset": 57054,
+                          "col": 12,
+                          "tokLen": 3
+                        },
+                        "end": {
+                          "offset": 57054,
+                          "col": 12,
+                          "tokLen": 3
+                        }
+                      },
+                      "type": {
+                        "qualType": "int"
+                      },
+                      "valueCategory": "lvalue",
+                      "referencedDecl": {
+                        "id": "0xf4dca60",
+                        "kind": "VarDecl",
+                        "name": "sum",
+                        "type": {
+                          "qualType": "int"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0xf4dd040",
+          "kind": "FullComment",
+          "loc": {
+            "offset": 56907,
+            "line": 1474,
+            "presumedLine": 20,
+            "col": 3,
+            "tokLen": 0
+          },
+          "range": {
+            "begin": {
+              "offset": 56907,
+              "col": 3,
+              "tokLen": 0
+            },
+            "end": {
+              "offset": 56939,
+              "line": 1475,
+              "presumedLine": 21,
+              "col": 17,
+              "tokLen": 1
+            }
+          },
+          "inner": [
+            {
+              "id": "0xf4dcf40",
+              "kind": "ParagraphComment",
+              "loc": {
+                "offset": 56907,
+                "line": 1474,
+                "presumedLine": 20,
+                "col": 3,
+                "tokLen": 0
+              },
+              "range": {
+                "begin": {
+                  "offset": 56907,
+                  "col": 3,
+                  "tokLen": 0
+                },
+                "end": {
+                  "offset": 56925,
+                  "line": 1475,
+                  "presumedLine": 21,
+                  "col": 3,
+                  "tokLen": 0
+                }
+              },
+              "inner": [
+                {
+                  "id": "0xf4dced0",
+                  "kind": "TextComment",
+                  "loc": {
+                    "offset": 56907,
+                    "line": 1474,
+                    "presumedLine": 20,
+                    "col": 3,
+                    "tokLen": 0
+                  },
+                  "range": {
+                    "begin": {
+                      "offset": 56907,
+                      "col": 3,
+                      "tokLen": 0
+                    },
+                    "end": {
+                      "offset": 56921,
+                      "col": 17,
+                      "tokLen": 1
+                    }
+                  },
+                  "text": " Adds two ints."
+                },
+                {
+                  "id": "0xf4dcf00",
+                  "kind": "TextComment",
+                  "loc": {
+                    "offset": 56925,
+                    "line": 1475,
+                    "presumedLine": 21,
+                    "col": 3,
+                    "tokLen": 0
+                  },
+                  "range": {
+                    "begin": {
+                      "offset": 56925,
+                      "col": 3,
+                      "tokLen": 0
+                    },
+                    "end": {
+                      "offset": 56925,
+                      "col": 3,
+                      "tokLen": 0
+                    }
+                  },
+                  "text": " "
+                }
+              ]
+            },
+            {
+              "id": "0xf4dcf70",
+              "kind": "ParamCommandComment",
+              "loc": {
+                "offset": 56927,
+                "col": 5,
+                "tokLen": 5
+              },
+              "range": {
+                "begin": {
+                  "offset": 56926,
+                  "col": 4,
+                  "tokLen": 1
+                },
+                "end": {
+                  "offset": 56939,
+                  "col": 17,
+                  "tokLen": 1
+                }
+              },
+              "direction": "in",
+              "param": "a",
+              "paramIdx": 0,
+              "inner": [
+                {
+                  "id": "0xf4dd000",
+                  "kind": "ParagraphComment",
+                  "loc": {
+                    "offset": 56934,
+                    "col": 12,
+                    "tokLen": 0
+                  },
+                  "range": {
+                    "begin": {
+                      "offset": 56934,
+                      "col": 12,
+                      "tokLen": 0
+                    },
+                    "end": {
+                      "offset": 56939,
+                      "col": 17,
+                      "tokLen": 1
+                    }
+                  },
+                  "inner": [
+                    {
+                      "id": "0xf4dcfd0",
+                      "kind": "TextComment",
+                      "loc": {
+                        "offset": 56934,
+                        "col": 12,
+                        "tokLen": 0
+                      },
+                      "range": {
+                        "begin": {
+                          "offset": 56934,
+                          "col": 12,
+                          "tokLen": 0
+                        },
+                        "end": {
+                          "offset": 56939,
+                          "col": 17,
+                          "tokLen": 1
+                        }
+                      },
+                      "text": " first"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

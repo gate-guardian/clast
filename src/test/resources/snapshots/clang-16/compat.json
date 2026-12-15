@@ -1,0 +1,28 @@
+{
+  "id": "0x1",
+  "kind": "TranslationUnitDecl",
+  "loc": {},
+  "inner": [
+    {
+      "id": "0x10",
+      "kind": "EnumDecl",
+      "loc": { "file": "/tmp/clang16/api.hpp", "line": 4, "col": 1 },
+      "name": "Mode",
+      "scopedEnumTag": "class",
+      "fixedUnderlyingType": { "qualType": "unsigned short" },
+      "inner": [
+        { "id": "0x11", "kind": "EnumConstantDecl", "name": "Fast", "type": { "qualType": "Mode" } }
+      ]
+    },
+    {
+      "id": "0x20",
+      "kind": "ConceptDecl",
+      "loc": { "line": 8, "col": 1 },
+      "name": "Integral",
+      "constraintKind": "requires",
+      "inner": [
+        { "id": "0x21", "kind": "TemplateTypeParmDecl", "name": "T", "tagUsed": "typename" }
+      ]
+    }
+  ]
+}

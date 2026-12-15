@@ -1,0 +1,5367 @@
+{
+  "schemaVersion": 2,
+  "clangVersion": "22.1.8",
+  "llvmTag": "llvmorg-22.1.8",
+  "sourceChecksums": {
+    "clang/include/clang/Basic/Attr.td": "ea29a0c7bd13ca202c9c1b6cb3a11c83cf5f6786ea7873a72b95d3d5a7499047",
+    "clang/include/clang/Basic/CommentNodes.td": "8730aecc45ba098d11812725181eeef4b05c2231cb6aec818acad80fc86a91fd",
+    "clang/include/clang/Basic/DeclNodes.td": "63c4a5d8d86ad1e7f6892b5828001798b6205fc316f6b453f3775c887e9d0438",
+    "clang/include/clang/Basic/StmtNodes.td": "8fa270dac50a3232f45f6a5ae45649925e34b0ba01b2a445c37abd07e33b103a",
+    "clang/include/clang/Basic/TypeNodes.td": "65a4c69f0dde6d23abc5e8923c8b1c49d1093cb6950471f15af37ebfec245f47",
+    "clang/lib/AST/JSONNodeDumper.cpp": "7152c85a9873e4b2583418f5d238010b4d25c4879167619b04ef9ba68d3f2e2e"
+  },
+  "categories": {
+    "decl": [
+      {
+        "tdName": "TranslationUnit",
+        "kind": "TranslationUnitDecl"
+      },
+      {
+        "tdName": "PragmaComment",
+        "kind": "PragmaCommentDecl"
+      },
+      {
+        "tdName": "PragmaDetectMismatch",
+        "kind": "PragmaDetectMismatchDecl"
+      },
+      {
+        "tdName": "ExternCContext",
+        "kind": "ExternCContextDecl"
+      },
+      {
+        "tdName": "Named",
+        "kind": "NamedDecl",
+        "abstract": true
+      },
+      {
+        "tdName": "NamespaceBase",
+        "kind": "NamespaceBaseDecl",
+        "parent": "NamedDecl",
+        "abstract": true
+      },
+      {
+        "tdName": "Namespace",
+        "kind": "NamespaceDecl",
+        "parent": "NamespaceBaseDecl"
+      },
+      {
+        "tdName": "NamespaceAlias",
+        "kind": "NamespaceAliasDecl",
+        "parent": "NamespaceBaseDecl"
+      },
+      {
+        "tdName": "UsingDirective",
+        "kind": "UsingDirectiveDecl",
+        "parent": "NamedDecl"
+      },
+      {
+        "tdName": "Label",
+        "kind": "LabelDecl",
+        "parent": "NamedDecl"
+      },
+      {
+        "tdName": "Type",
+        "kind": "TypeDecl",
+        "parent": "NamedDecl",
+        "abstract": true
+      },
+      {
+        "tdName": "TypedefName",
+        "kind": "TypedefNameDecl",
+        "parent": "TypeDecl",
+        "abstract": true
+      },
+      {
+        "tdName": "Typedef",
+        "kind": "TypedefDecl",
+        "parent": "TypedefNameDecl"
+      },
+      {
+        "tdName": "TypeAlias",
+        "kind": "TypeAliasDecl",
+        "parent": "TypedefNameDecl"
+      },
+      {
+        "tdName": "ObjCTypeParam",
+        "kind": "ObjCTypeParamDecl",
+        "parent": "TypedefNameDecl"
+      },
+      {
+        "tdName": "UnresolvedUsingTypename",
+        "kind": "UnresolvedUsingTypenameDecl",
+        "parent": "TypeDecl"
+      },
+      {
+        "tdName": "Tag",
+        "kind": "TagDecl",
+        "parent": "TypeDecl",
+        "abstract": true
+      },
+      {
+        "tdName": "Enum",
+        "kind": "EnumDecl",
+        "parent": "TagDecl"
+      },
+      {
+        "tdName": "Record",
+        "kind": "RecordDecl",
+        "parent": "TagDecl"
+      },
+      {
+        "tdName": "CXXRecord",
+        "kind": "CXXRecordDecl",
+        "parent": "RecordDecl"
+      },
+      {
+        "tdName": "ClassTemplateSpecialization",
+        "kind": "ClassTemplateSpecializationDecl",
+        "parent": "CXXRecordDecl"
+      },
+      {
+        "tdName": "ClassTemplatePartialSpecialization",
+        "kind": "ClassTemplatePartialSpecializationDecl",
+        "parent": "ClassTemplateSpecializationDecl"
+      },
+      {
+        "tdName": "TemplateTypeParm",
+        "kind": "TemplateTypeParmDecl",
+        "parent": "TypeDecl"
+      },
+      {
+        "tdName": "Value",
+        "kind": "ValueDecl",
+        "parent": "NamedDecl",
+        "abstract": true
+      },
+      {
+        "tdName": "EnumConstant",
+        "kind": "EnumConstantDecl",
+        "parent": "ValueDecl"
+      },
+      {
+        "tdName": "UnresolvedUsingValue",
+        "kind": "UnresolvedUsingValueDecl",
+        "parent": "ValueDecl"
+      },
+      {
+        "tdName": "IndirectField",
+        "kind": "IndirectFieldDecl",
+        "parent": "ValueDecl"
+      },
+      {
+        "tdName": "Binding",
+        "kind": "BindingDecl",
+        "parent": "ValueDecl"
+      },
+      {
+        "tdName": "OMPDeclareReduction",
+        "kind": "OMPDeclareReductionDecl",
+        "parent": "ValueDecl"
+      },
+      {
+        "tdName": "OMPDeclareMapper",
+        "kind": "OMPDeclareMapperDecl",
+        "parent": "ValueDecl"
+      },
+      {
+        "tdName": "MSGuid",
+        "kind": "MSGuidDecl",
+        "parent": "ValueDecl"
+      },
+      {
+        "tdName": "UnnamedGlobalConstant",
+        "kind": "UnnamedGlobalConstantDecl",
+        "parent": "ValueDecl"
+      },
+      {
+        "tdName": "TemplateParamObject",
+        "kind": "TemplateParamObjectDecl",
+        "parent": "ValueDecl"
+      },
+      {
+        "tdName": "Declarator",
+        "kind": "DeclaratorDecl",
+        "parent": "ValueDecl",
+        "abstract": true
+      },
+      {
+        "tdName": "Field",
+        "kind": "FieldDecl",
+        "parent": "DeclaratorDecl"
+      },
+      {
+        "tdName": "ObjCIvar",
+        "kind": "ObjCIvarDecl",
+        "parent": "FieldDecl"
+      },
+      {
+        "tdName": "ObjCAtDefsField",
+        "kind": "ObjCAtDefsFieldDecl",
+        "parent": "FieldDecl"
+      },
+      {
+        "tdName": "MSProperty",
+        "kind": "MSPropertyDecl",
+        "parent": "DeclaratorDecl"
+      },
+      {
+        "tdName": "Function",
+        "kind": "FunctionDecl",
+        "parent": "DeclaratorDecl"
+      },
+      {
+        "tdName": "CXXDeductionGuide",
+        "kind": "CXXDeductionGuideDecl",
+        "parent": "FunctionDecl"
+      },
+      {
+        "tdName": "CXXMethod",
+        "kind": "CXXMethodDecl",
+        "parent": "FunctionDecl"
+      },
+      {
+        "tdName": "CXXConstructor",
+        "kind": "CXXConstructorDecl",
+        "parent": "CXXMethodDecl"
+      },
+      {
+        "tdName": "CXXDestructor",
+        "kind": "CXXDestructorDecl",
+        "parent": "CXXMethodDecl"
+      },
+      {
+        "tdName": "CXXConversion",
+        "kind": "CXXConversionDecl",
+        "parent": "CXXMethodDecl"
+      },
+      {
+        "tdName": "Var",
+        "kind": "VarDecl",
+        "parent": "DeclaratorDecl"
+      },
+      {
+        "tdName": "VarTemplateSpecialization",
+        "kind": "VarTemplateSpecializationDecl",
+        "parent": "VarDecl"
+      },
+      {
+        "tdName": "VarTemplatePartialSpecialization",
+        "kind": "VarTemplatePartialSpecializationDecl",
+        "parent": "VarTemplateSpecializationDecl"
+      },
+      {
+        "tdName": "ImplicitParam",
+        "kind": "ImplicitParamDecl",
+        "parent": "VarDecl"
+      },
+      {
+        "tdName": "ParmVar",
+        "kind": "ParmVarDecl",
+        "parent": "VarDecl"
+      },
+      {
+        "tdName": "Decomposition",
+        "kind": "DecompositionDecl",
+        "parent": "VarDecl"
+      },
+      {
+        "tdName": "OMPCapturedExpr",
+        "kind": "OMPCapturedExprDecl",
+        "parent": "VarDecl"
+      },
+      {
+        "tdName": "NonTypeTemplateParm",
+        "kind": "NonTypeTemplateParmDecl",
+        "parent": "DeclaratorDecl"
+      },
+      {
+        "tdName": "Template",
+        "kind": "TemplateDecl",
+        "parent": "NamedDecl",
+        "abstract": true
+      },
+      {
+        "tdName": "RedeclarableTemplate",
+        "kind": "RedeclarableTemplateDecl",
+        "parent": "TemplateDecl",
+        "abstract": true
+      },
+      {
+        "tdName": "FunctionTemplate",
+        "kind": "FunctionTemplateDecl",
+        "parent": "RedeclarableTemplateDecl"
+      },
+      {
+        "tdName": "ClassTemplate",
+        "kind": "ClassTemplateDecl",
+        "parent": "RedeclarableTemplateDecl"
+      },
+      {
+        "tdName": "VarTemplate",
+        "kind": "VarTemplateDecl",
+        "parent": "RedeclarableTemplateDecl"
+      },
+      {
+        "tdName": "TypeAliasTemplate",
+        "kind": "TypeAliasTemplateDecl",
+        "parent": "RedeclarableTemplateDecl"
+      },
+      {
+        "tdName": "TemplateTemplateParm",
+        "kind": "TemplateTemplateParmDecl",
+        "parent": "TemplateDecl"
+      },
+      {
+        "tdName": "BuiltinTemplate",
+        "kind": "BuiltinTemplateDecl",
+        "parent": "TemplateDecl"
+      },
+      {
+        "tdName": "Concept",
+        "kind": "ConceptDecl",
+        "parent": "TemplateDecl"
+      },
+      {
+        "tdName": "BaseUsing",
+        "kind": "BaseUsingDecl",
+        "parent": "NamedDecl",
+        "abstract": true
+      },
+      {
+        "tdName": "Using",
+        "kind": "UsingDecl",
+        "parent": "BaseUsingDecl"
+      },
+      {
+        "tdName": "UsingEnum",
+        "kind": "UsingEnumDecl",
+        "parent": "BaseUsingDecl"
+      },
+      {
+        "tdName": "UsingPack",
+        "kind": "UsingPackDecl",
+        "parent": "NamedDecl"
+      },
+      {
+        "tdName": "UsingShadow",
+        "kind": "UsingShadowDecl",
+        "parent": "NamedDecl"
+      },
+      {
+        "tdName": "ConstructorUsingShadow",
+        "kind": "ConstructorUsingShadowDecl",
+        "parent": "UsingShadowDecl"
+      },
+      {
+        "tdName": "UnresolvedUsingIfExists",
+        "kind": "UnresolvedUsingIfExistsDecl",
+        "parent": "NamedDecl"
+      },
+      {
+        "tdName": "ObjCMethod",
+        "kind": "ObjCMethodDecl",
+        "parent": "NamedDecl"
+      },
+      {
+        "tdName": "ObjCContainer",
+        "kind": "ObjCContainerDecl",
+        "parent": "NamedDecl",
+        "abstract": true
+      },
+      {
+        "tdName": "ObjCCategory",
+        "kind": "ObjCCategoryDecl",
+        "parent": "ObjCContainerDecl"
+      },
+      {
+        "tdName": "ObjCProtocol",
+        "kind": "ObjCProtocolDecl",
+        "parent": "ObjCContainerDecl"
+      },
+      {
+        "tdName": "ObjCInterface",
+        "kind": "ObjCInterfaceDecl",
+        "parent": "ObjCContainerDecl"
+      },
+      {
+        "tdName": "ObjCImpl",
+        "kind": "ObjCImplDecl",
+        "parent": "ObjCContainerDecl",
+        "abstract": true
+      },
+      {
+        "tdName": "ObjCCategoryImpl",
+        "kind": "ObjCCategoryImplDecl",
+        "parent": "ObjCImplDecl"
+      },
+      {
+        "tdName": "ObjCImplementation",
+        "kind": "ObjCImplementationDecl",
+        "parent": "ObjCImplDecl"
+      },
+      {
+        "tdName": "ObjCProperty",
+        "kind": "ObjCPropertyDecl",
+        "parent": "NamedDecl"
+      },
+      {
+        "tdName": "ObjCCompatibleAlias",
+        "kind": "ObjCCompatibleAliasDecl",
+        "parent": "NamedDecl"
+      },
+      {
+        "tdName": "ImplicitConceptSpecialization",
+        "kind": "ImplicitConceptSpecializationDecl"
+      },
+      {
+        "tdName": "LinkageSpec",
+        "kind": "LinkageSpecDecl"
+      },
+      {
+        "tdName": "Export",
+        "kind": "ExportDecl"
+      },
+      {
+        "tdName": "ObjCPropertyImpl",
+        "kind": "ObjCPropertyImplDecl"
+      },
+      {
+        "tdName": "FileScopeAsm",
+        "kind": "FileScopeAsmDecl"
+      },
+      {
+        "tdName": "TopLevelStmt",
+        "kind": "TopLevelStmtDecl"
+      },
+      {
+        "tdName": "AccessSpec",
+        "kind": "AccessSpecDecl"
+      },
+      {
+        "tdName": "Friend",
+        "kind": "FriendDecl"
+      },
+      {
+        "tdName": "FriendTemplate",
+        "kind": "FriendTemplateDecl"
+      },
+      {
+        "tdName": "StaticAssert",
+        "kind": "StaticAssertDecl"
+      },
+      {
+        "tdName": "Block",
+        "kind": "BlockDecl"
+      },
+      {
+        "tdName": "OutlinedFunction",
+        "kind": "OutlinedFunctionDecl"
+      },
+      {
+        "tdName": "Captured",
+        "kind": "CapturedDecl"
+      },
+      {
+        "tdName": "Import",
+        "kind": "ImportDecl"
+      },
+      {
+        "tdName": "OMPThreadPrivate",
+        "kind": "OMPThreadPrivateDecl"
+      },
+      {
+        "tdName": "OMPGroupPrivate",
+        "kind": "OMPGroupPrivateDecl"
+      },
+      {
+        "tdName": "OMPAllocate",
+        "kind": "OMPAllocateDecl"
+      },
+      {
+        "tdName": "OMPRequires",
+        "kind": "OMPRequiresDecl"
+      },
+      {
+        "tdName": "Empty",
+        "kind": "EmptyDecl"
+      },
+      {
+        "tdName": "RequiresExprBody",
+        "kind": "RequiresExprBodyDecl"
+      },
+      {
+        "tdName": "LifetimeExtendedTemporary",
+        "kind": "LifetimeExtendedTemporaryDecl"
+      },
+      {
+        "tdName": "HLSLBuffer",
+        "kind": "HLSLBufferDecl",
+        "parent": "NamedDecl"
+      },
+      {
+        "tdName": "HLSLRootSignature",
+        "kind": "HLSLRootSignatureDecl",
+        "parent": "NamedDecl"
+      },
+      {
+        "tdName": "OpenACCDeclare",
+        "kind": "OpenACCDeclareDecl"
+      },
+      {
+        "tdName": "OpenACCRoutine",
+        "kind": "OpenACCRoutineDecl"
+      }
+    ],
+    "stmt": [
+      {
+        "tdName": "NullStmt",
+        "kind": "NullStmt"
+      },
+      {
+        "tdName": "CompoundStmt",
+        "kind": "CompoundStmt"
+      },
+      {
+        "tdName": "IfStmt",
+        "kind": "IfStmt"
+      },
+      {
+        "tdName": "SwitchStmt",
+        "kind": "SwitchStmt"
+      },
+      {
+        "tdName": "WhileStmt",
+        "kind": "WhileStmt"
+      },
+      {
+        "tdName": "DoStmt",
+        "kind": "DoStmt"
+      },
+      {
+        "tdName": "ForStmt",
+        "kind": "ForStmt"
+      },
+      {
+        "tdName": "GotoStmt",
+        "kind": "GotoStmt"
+      },
+      {
+        "tdName": "IndirectGotoStmt",
+        "kind": "IndirectGotoStmt"
+      },
+      {
+        "tdName": "ReturnStmt",
+        "kind": "ReturnStmt"
+      },
+      {
+        "tdName": "DeferStmt",
+        "kind": "DeferStmt"
+      },
+      {
+        "tdName": "DeclStmt",
+        "kind": "DeclStmt"
+      },
+      {
+        "tdName": "SwitchCase",
+        "kind": "SwitchCase",
+        "abstract": true
+      },
+      {
+        "tdName": "CaseStmt",
+        "kind": "CaseStmt",
+        "parent": "SwitchCase"
+      },
+      {
+        "tdName": "DefaultStmt",
+        "kind": "DefaultStmt",
+        "parent": "SwitchCase"
+      },
+      {
+        "tdName": "CapturedStmt",
+        "kind": "CapturedStmt"
+      },
+      {
+        "tdName": "SYCLKernelCallStmt",
+        "kind": "SYCLKernelCallStmt"
+      },
+      {
+        "tdName": "LoopControlStmt",
+        "kind": "LoopControlStmt",
+        "abstract": true
+      },
+      {
+        "tdName": "ContinueStmt",
+        "kind": "ContinueStmt",
+        "parent": "LoopControlStmt"
+      },
+      {
+        "tdName": "BreakStmt",
+        "kind": "BreakStmt",
+        "parent": "LoopControlStmt"
+      },
+      {
+        "tdName": "ValueStmt",
+        "kind": "ValueStmt",
+        "abstract": true
+      },
+      {
+        "tdName": "LabelStmt",
+        "kind": "LabelStmt",
+        "parent": "ValueStmt"
+      },
+      {
+        "tdName": "AttributedStmt",
+        "kind": "AttributedStmt",
+        "parent": "ValueStmt"
+      },
+      {
+        "tdName": "AsmStmt",
+        "kind": "AsmStmt",
+        "abstract": true
+      },
+      {
+        "tdName": "GCCAsmStmt",
+        "kind": "GCCAsmStmt",
+        "parent": "AsmStmt"
+      },
+      {
+        "tdName": "MSAsmStmt",
+        "kind": "MSAsmStmt",
+        "parent": "AsmStmt"
+      },
+      {
+        "tdName": "ObjCAtTryStmt",
+        "kind": "ObjCAtTryStmt"
+      },
+      {
+        "tdName": "ObjCAtCatchStmt",
+        "kind": "ObjCAtCatchStmt"
+      },
+      {
+        "tdName": "ObjCAtFinallyStmt",
+        "kind": "ObjCAtFinallyStmt"
+      },
+      {
+        "tdName": "ObjCAtThrowStmt",
+        "kind": "ObjCAtThrowStmt"
+      },
+      {
+        "tdName": "ObjCAtSynchronizedStmt",
+        "kind": "ObjCAtSynchronizedStmt"
+      },
+      {
+        "tdName": "ObjCForCollectionStmt",
+        "kind": "ObjCForCollectionStmt"
+      },
+      {
+        "tdName": "ObjCAutoreleasePoolStmt",
+        "kind": "ObjCAutoreleasePoolStmt"
+      },
+      {
+        "tdName": "CXXCatchStmt",
+        "kind": "CXXCatchStmt"
+      },
+      {
+        "tdName": "CXXTryStmt",
+        "kind": "CXXTryStmt"
+      },
+      {
+        "tdName": "CXXForRangeStmt",
+        "kind": "CXXForRangeStmt"
+      },
+      {
+        "tdName": "CoroutineBodyStmt",
+        "kind": "CoroutineBodyStmt"
+      },
+      {
+        "tdName": "CoreturnStmt",
+        "kind": "CoreturnStmt"
+      },
+      {
+        "tdName": "SEHTryStmt",
+        "kind": "SEHTryStmt"
+      },
+      {
+        "tdName": "SEHExceptStmt",
+        "kind": "SEHExceptStmt"
+      },
+      {
+        "tdName": "SEHFinallyStmt",
+        "kind": "SEHFinallyStmt"
+      },
+      {
+        "tdName": "SEHLeaveStmt",
+        "kind": "SEHLeaveStmt"
+      },
+      {
+        "tdName": "MSDependentExistsStmt",
+        "kind": "MSDependentExistsStmt"
+      },
+      {
+        "tdName": "OMPCanonicalLoop",
+        "kind": "OMPCanonicalLoop"
+      },
+      {
+        "tdName": "OMPExecutableDirective",
+        "kind": "OMPExecutableDirective",
+        "abstract": true
+      },
+      {
+        "tdName": "OMPMetaDirective",
+        "kind": "OMPMetaDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPLoopBasedDirective",
+        "kind": "OMPLoopBasedDirective",
+        "parent": "OMPExecutableDirective",
+        "abstract": true
+      },
+      {
+        "tdName": "OMPLoopDirective",
+        "kind": "OMPLoopDirective",
+        "parent": "OMPLoopBasedDirective",
+        "abstract": true
+      },
+      {
+        "tdName": "OMPParallelDirective",
+        "kind": "OMPParallelDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPSimdDirective",
+        "kind": "OMPSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPCanonicalLoopNestTransformationDirective",
+        "kind": "OMPCanonicalLoopNestTransformationDirective",
+        "parent": "OMPLoopBasedDirective",
+        "abstract": true
+      },
+      {
+        "tdName": "OMPTileDirective",
+        "kind": "OMPTileDirective",
+        "parent": "OMPCanonicalLoopNestTransformationDirective"
+      },
+      {
+        "tdName": "OMPStripeDirective",
+        "kind": "OMPStripeDirective",
+        "parent": "OMPCanonicalLoopNestTransformationDirective"
+      },
+      {
+        "tdName": "OMPUnrollDirective",
+        "kind": "OMPUnrollDirective",
+        "parent": "OMPCanonicalLoopNestTransformationDirective"
+      },
+      {
+        "tdName": "OMPReverseDirective",
+        "kind": "OMPReverseDirective",
+        "parent": "OMPCanonicalLoopNestTransformationDirective"
+      },
+      {
+        "tdName": "OMPInterchangeDirective",
+        "kind": "OMPInterchangeDirective",
+        "parent": "OMPCanonicalLoopNestTransformationDirective"
+      },
+      {
+        "tdName": "OMPCanonicalLoopSequenceTransformationDirective",
+        "kind": "OMPCanonicalLoopSequenceTransformationDirective",
+        "parent": "OMPExecutableDirective",
+        "abstract": true
+      },
+      {
+        "tdName": "OMPFuseDirective",
+        "kind": "OMPFuseDirective",
+        "parent": "OMPCanonicalLoopSequenceTransformationDirective"
+      },
+      {
+        "tdName": "OMPForDirective",
+        "kind": "OMPForDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPForSimdDirective",
+        "kind": "OMPForSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPSectionsDirective",
+        "kind": "OMPSectionsDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPSectionDirective",
+        "kind": "OMPSectionDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPSingleDirective",
+        "kind": "OMPSingleDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPMasterDirective",
+        "kind": "OMPMasterDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPCriticalDirective",
+        "kind": "OMPCriticalDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPParallelForDirective",
+        "kind": "OMPParallelForDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPParallelForSimdDirective",
+        "kind": "OMPParallelForSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPParallelMasterDirective",
+        "kind": "OMPParallelMasterDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPParallelSectionsDirective",
+        "kind": "OMPParallelSectionsDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTaskDirective",
+        "kind": "OMPTaskDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTaskyieldDirective",
+        "kind": "OMPTaskyieldDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPBarrierDirective",
+        "kind": "OMPBarrierDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTaskwaitDirective",
+        "kind": "OMPTaskwaitDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTaskgroupDirective",
+        "kind": "OMPTaskgroupDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPFlushDirective",
+        "kind": "OMPFlushDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPDepobjDirective",
+        "kind": "OMPDepobjDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPScanDirective",
+        "kind": "OMPScanDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPOrderedDirective",
+        "kind": "OMPOrderedDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPAtomicDirective",
+        "kind": "OMPAtomicDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTargetDirective",
+        "kind": "OMPTargetDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTargetDataDirective",
+        "kind": "OMPTargetDataDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTargetEnterDataDirective",
+        "kind": "OMPTargetEnterDataDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTargetExitDataDirective",
+        "kind": "OMPTargetExitDataDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTargetParallelDirective",
+        "kind": "OMPTargetParallelDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTargetParallelForDirective",
+        "kind": "OMPTargetParallelForDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTargetUpdateDirective",
+        "kind": "OMPTargetUpdateDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTeamsDirective",
+        "kind": "OMPTeamsDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPCancellationPointDirective",
+        "kind": "OMPCancellationPointDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPCancelDirective",
+        "kind": "OMPCancelDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPScopeDirective",
+        "kind": "OMPScopeDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTaskLoopDirective",
+        "kind": "OMPTaskLoopDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTaskLoopSimdDirective",
+        "kind": "OMPTaskLoopSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPMasterTaskLoopDirective",
+        "kind": "OMPMasterTaskLoopDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPMasterTaskLoopSimdDirective",
+        "kind": "OMPMasterTaskLoopSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPParallelMasterTaskLoopDirective",
+        "kind": "OMPParallelMasterTaskLoopDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPParallelMasterTaskLoopSimdDirective",
+        "kind": "OMPParallelMasterTaskLoopSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPMaskedTaskLoopDirective",
+        "kind": "OMPMaskedTaskLoopDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPMaskedTaskLoopSimdDirective",
+        "kind": "OMPMaskedTaskLoopSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPParallelMaskedTaskLoopDirective",
+        "kind": "OMPParallelMaskedTaskLoopDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPParallelMaskedTaskLoopSimdDirective",
+        "kind": "OMPParallelMaskedTaskLoopSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPDistributeDirective",
+        "kind": "OMPDistributeDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPDistributeParallelForDirective",
+        "kind": "OMPDistributeParallelForDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPDistributeParallelForSimdDirective",
+        "kind": "OMPDistributeParallelForSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPDistributeSimdDirective",
+        "kind": "OMPDistributeSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTargetParallelForSimdDirective",
+        "kind": "OMPTargetParallelForSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTargetSimdDirective",
+        "kind": "OMPTargetSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTeamsDistributeDirective",
+        "kind": "OMPTeamsDistributeDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTeamsDistributeSimdDirective",
+        "kind": "OMPTeamsDistributeSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTeamsDistributeParallelForSimdDirective",
+        "kind": "OMPTeamsDistributeParallelForSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTeamsDistributeParallelForDirective",
+        "kind": "OMPTeamsDistributeParallelForDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTargetTeamsDirective",
+        "kind": "OMPTargetTeamsDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPTargetTeamsDistributeDirective",
+        "kind": "OMPTargetTeamsDistributeDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTargetTeamsDistributeParallelForDirective",
+        "kind": "OMPTargetTeamsDistributeParallelForDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTargetTeamsDistributeParallelForSimdDirective",
+        "kind": "OMPTargetTeamsDistributeParallelForSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTargetTeamsDistributeSimdDirective",
+        "kind": "OMPTargetTeamsDistributeSimdDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPInteropDirective",
+        "kind": "OMPInteropDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPDispatchDirective",
+        "kind": "OMPDispatchDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPMaskedDirective",
+        "kind": "OMPMaskedDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPParallelMaskedDirective",
+        "kind": "OMPParallelMaskedDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPGenericLoopDirective",
+        "kind": "OMPGenericLoopDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTeamsGenericLoopDirective",
+        "kind": "OMPTeamsGenericLoopDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTargetTeamsGenericLoopDirective",
+        "kind": "OMPTargetTeamsGenericLoopDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPParallelGenericLoopDirective",
+        "kind": "OMPParallelGenericLoopDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPTargetParallelGenericLoopDirective",
+        "kind": "OMPTargetParallelGenericLoopDirective",
+        "parent": "OMPLoopDirective"
+      },
+      {
+        "tdName": "OMPAssumeDirective",
+        "kind": "OMPAssumeDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OMPErrorDirective",
+        "kind": "OMPErrorDirective",
+        "parent": "OMPExecutableDirective"
+      },
+      {
+        "tdName": "OpenACCConstructStmt",
+        "kind": "OpenACCConstructStmt",
+        "abstract": true
+      },
+      {
+        "tdName": "OpenACCAssociatedStmtConstruct",
+        "kind": "OpenACCAssociatedStmtConstruct",
+        "parent": "OpenACCConstructStmt",
+        "abstract": true
+      },
+      {
+        "tdName": "OpenACCComputeConstruct",
+        "kind": "OpenACCComputeConstruct",
+        "parent": "OpenACCAssociatedStmtConstruct"
+      },
+      {
+        "tdName": "OpenACCLoopConstruct",
+        "kind": "OpenACCLoopConstruct",
+        "parent": "OpenACCAssociatedStmtConstruct"
+      },
+      {
+        "tdName": "OpenACCCombinedConstruct",
+        "kind": "OpenACCCombinedConstruct",
+        "parent": "OpenACCAssociatedStmtConstruct"
+      },
+      {
+        "tdName": "OpenACCDataConstruct",
+        "kind": "OpenACCDataConstruct",
+        "parent": "OpenACCAssociatedStmtConstruct"
+      },
+      {
+        "tdName": "OpenACCEnterDataConstruct",
+        "kind": "OpenACCEnterDataConstruct",
+        "parent": "OpenACCConstructStmt"
+      },
+      {
+        "tdName": "OpenACCExitDataConstruct",
+        "kind": "OpenACCExitDataConstruct",
+        "parent": "OpenACCConstructStmt"
+      },
+      {
+        "tdName": "OpenACCHostDataConstruct",
+        "kind": "OpenACCHostDataConstruct",
+        "parent": "OpenACCAssociatedStmtConstruct"
+      },
+      {
+        "tdName": "OpenACCWaitConstruct",
+        "kind": "OpenACCWaitConstruct",
+        "parent": "OpenACCConstructStmt"
+      },
+      {
+        "tdName": "OpenACCInitConstruct",
+        "kind": "OpenACCInitConstruct",
+        "parent": "OpenACCConstructStmt"
+      },
+      {
+        "tdName": "OpenACCShutdownConstruct",
+        "kind": "OpenACCShutdownConstruct",
+        "parent": "OpenACCConstructStmt"
+      },
+      {
+        "tdName": "OpenACCSetConstruct",
+        "kind": "OpenACCSetConstruct",
+        "parent": "OpenACCConstructStmt"
+      },
+      {
+        "tdName": "OpenACCUpdateConstruct",
+        "kind": "OpenACCUpdateConstruct",
+        "parent": "OpenACCConstructStmt"
+      },
+      {
+        "tdName": "OpenACCAtomicConstruct",
+        "kind": "OpenACCAtomicConstruct",
+        "parent": "OpenACCAssociatedStmtConstruct"
+      },
+      {
+        "tdName": "OpenACCCacheConstruct",
+        "kind": "OpenACCCacheConstruct",
+        "parent": "OpenACCConstructStmt"
+      }
+    ],
+    "expr": [
+      {
+        "tdName": "PredefinedExpr",
+        "kind": "PredefinedExpr"
+      },
+      {
+        "tdName": "SYCLUniqueStableNameExpr",
+        "kind": "SYCLUniqueStableNameExpr"
+      },
+      {
+        "tdName": "DeclRefExpr",
+        "kind": "DeclRefExpr"
+      },
+      {
+        "tdName": "IntegerLiteral",
+        "kind": "IntegerLiteral"
+      },
+      {
+        "tdName": "FixedPointLiteral",
+        "kind": "FixedPointLiteral"
+      },
+      {
+        "tdName": "FloatingLiteral",
+        "kind": "FloatingLiteral"
+      },
+      {
+        "tdName": "ImaginaryLiteral",
+        "kind": "ImaginaryLiteral"
+      },
+      {
+        "tdName": "StringLiteral",
+        "kind": "StringLiteral"
+      },
+      {
+        "tdName": "CharacterLiteral",
+        "kind": "CharacterLiteral"
+      },
+      {
+        "tdName": "ParenExpr",
+        "kind": "ParenExpr"
+      },
+      {
+        "tdName": "UnaryOperator",
+        "kind": "UnaryOperator"
+      },
+      {
+        "tdName": "OffsetOfExpr",
+        "kind": "OffsetOfExpr"
+      },
+      {
+        "tdName": "UnaryExprOrTypeTraitExpr",
+        "kind": "UnaryExprOrTypeTraitExpr"
+      },
+      {
+        "tdName": "ArraySubscriptExpr",
+        "kind": "ArraySubscriptExpr"
+      },
+      {
+        "tdName": "MatrixSingleSubscriptExpr",
+        "kind": "MatrixSingleSubscriptExpr"
+      },
+      {
+        "tdName": "MatrixSubscriptExpr",
+        "kind": "MatrixSubscriptExpr"
+      },
+      {
+        "tdName": "ArraySectionExpr",
+        "kind": "ArraySectionExpr"
+      },
+      {
+        "tdName": "OMPIteratorExpr",
+        "kind": "OMPIteratorExpr"
+      },
+      {
+        "tdName": "CallExpr",
+        "kind": "CallExpr"
+      },
+      {
+        "tdName": "MemberExpr",
+        "kind": "MemberExpr"
+      },
+      {
+        "tdName": "CastExpr",
+        "kind": "CastExpr",
+        "abstract": true
+      },
+      {
+        "tdName": "BinaryOperator",
+        "kind": "BinaryOperator"
+      },
+      {
+        "tdName": "CompoundAssignOperator",
+        "kind": "CompoundAssignOperator",
+        "parent": "BinaryOperator"
+      },
+      {
+        "tdName": "AbstractConditionalOperator",
+        "kind": "AbstractConditionalOperator",
+        "abstract": true
+      },
+      {
+        "tdName": "ConditionalOperator",
+        "kind": "ConditionalOperator",
+        "parent": "AbstractConditionalOperator"
+      },
+      {
+        "tdName": "BinaryConditionalOperator",
+        "kind": "BinaryConditionalOperator",
+        "parent": "AbstractConditionalOperator"
+      },
+      {
+        "tdName": "ImplicitCastExpr",
+        "kind": "ImplicitCastExpr",
+        "parent": "CastExpr"
+      },
+      {
+        "tdName": "ExplicitCastExpr",
+        "kind": "ExplicitCastExpr",
+        "parent": "CastExpr",
+        "abstract": true
+      },
+      {
+        "tdName": "CStyleCastExpr",
+        "kind": "CStyleCastExpr",
+        "parent": "ExplicitCastExpr"
+      },
+      {
+        "tdName": "OMPArrayShapingExpr",
+        "kind": "OMPArrayShapingExpr"
+      },
+      {
+        "tdName": "CompoundLiteralExpr",
+        "kind": "CompoundLiteralExpr"
+      },
+      {
+        "tdName": "ExtVectorElementExpr",
+        "kind": "ExtVectorElementExpr"
+      },
+      {
+        "tdName": "InitListExpr",
+        "kind": "InitListExpr"
+      },
+      {
+        "tdName": "DesignatedInitExpr",
+        "kind": "DesignatedInitExpr"
+      },
+      {
+        "tdName": "DesignatedInitUpdateExpr",
+        "kind": "DesignatedInitUpdateExpr"
+      },
+      {
+        "tdName": "ImplicitValueInitExpr",
+        "kind": "ImplicitValueInitExpr"
+      },
+      {
+        "tdName": "NoInitExpr",
+        "kind": "NoInitExpr"
+      },
+      {
+        "tdName": "ArrayInitLoopExpr",
+        "kind": "ArrayInitLoopExpr"
+      },
+      {
+        "tdName": "ArrayInitIndexExpr",
+        "kind": "ArrayInitIndexExpr"
+      },
+      {
+        "tdName": "ParenListExpr",
+        "kind": "ParenListExpr"
+      },
+      {
+        "tdName": "VAArgExpr",
+        "kind": "VAArgExpr"
+      },
+      {
+        "tdName": "GenericSelectionExpr",
+        "kind": "GenericSelectionExpr"
+      },
+      {
+        "tdName": "PseudoObjectExpr",
+        "kind": "PseudoObjectExpr"
+      },
+      {
+        "tdName": "SourceLocExpr",
+        "kind": "SourceLocExpr"
+      },
+      {
+        "tdName": "FullExpr",
+        "kind": "FullExpr",
+        "abstract": true
+      },
+      {
+        "tdName": "ConstantExpr",
+        "kind": "ConstantExpr",
+        "parent": "FullExpr"
+      },
+      {
+        "tdName": "AtomicExpr",
+        "kind": "AtomicExpr"
+      },
+      {
+        "tdName": "AddrLabelExpr",
+        "kind": "AddrLabelExpr"
+      },
+      {
+        "tdName": "StmtExpr",
+        "kind": "StmtExpr"
+      },
+      {
+        "tdName": "ChooseExpr",
+        "kind": "ChooseExpr"
+      },
+      {
+        "tdName": "GNUNullExpr",
+        "kind": "GNUNullExpr"
+      },
+      {
+        "tdName": "CXXOperatorCallExpr",
+        "kind": "CXXOperatorCallExpr",
+        "parent": "CallExpr"
+      },
+      {
+        "tdName": "CXXMemberCallExpr",
+        "kind": "CXXMemberCallExpr",
+        "parent": "CallExpr"
+      },
+      {
+        "tdName": "CXXRewrittenBinaryOperator",
+        "kind": "CXXRewrittenBinaryOperator"
+      },
+      {
+        "tdName": "CXXNamedCastExpr",
+        "kind": "CXXNamedCastExpr",
+        "parent": "ExplicitCastExpr",
+        "abstract": true
+      },
+      {
+        "tdName": "CXXStaticCastExpr",
+        "kind": "CXXStaticCastExpr",
+        "parent": "CXXNamedCastExpr"
+      },
+      {
+        "tdName": "CXXDynamicCastExpr",
+        "kind": "CXXDynamicCastExpr",
+        "parent": "CXXNamedCastExpr"
+      },
+      {
+        "tdName": "CXXReinterpretCastExpr",
+        "kind": "CXXReinterpretCastExpr",
+        "parent": "CXXNamedCastExpr"
+      },
+      {
+        "tdName": "CXXConstCastExpr",
+        "kind": "CXXConstCastExpr",
+        "parent": "CXXNamedCastExpr"
+      },
+      {
+        "tdName": "CXXAddrspaceCastExpr",
+        "kind": "CXXAddrspaceCastExpr",
+        "parent": "CXXNamedCastExpr"
+      },
+      {
+        "tdName": "CXXFunctionalCastExpr",
+        "kind": "CXXFunctionalCastExpr",
+        "parent": "ExplicitCastExpr"
+      },
+      {
+        "tdName": "CXXTypeidExpr",
+        "kind": "CXXTypeidExpr"
+      },
+      {
+        "tdName": "UserDefinedLiteral",
+        "kind": "UserDefinedLiteral",
+        "parent": "CallExpr"
+      },
+      {
+        "tdName": "CXXBoolLiteralExpr",
+        "kind": "CXXBoolLiteralExpr"
+      },
+      {
+        "tdName": "CXXNullPtrLiteralExpr",
+        "kind": "CXXNullPtrLiteralExpr"
+      },
+      {
+        "tdName": "CXXThisExpr",
+        "kind": "CXXThisExpr"
+      },
+      {
+        "tdName": "CXXThrowExpr",
+        "kind": "CXXThrowExpr"
+      },
+      {
+        "tdName": "CXXDefaultArgExpr",
+        "kind": "CXXDefaultArgExpr"
+      },
+      {
+        "tdName": "CXXDefaultInitExpr",
+        "kind": "CXXDefaultInitExpr"
+      },
+      {
+        "tdName": "CXXScalarValueInitExpr",
+        "kind": "CXXScalarValueInitExpr"
+      },
+      {
+        "tdName": "CXXStdInitializerListExpr",
+        "kind": "CXXStdInitializerListExpr"
+      },
+      {
+        "tdName": "CXXNewExpr",
+        "kind": "CXXNewExpr"
+      },
+      {
+        "tdName": "CXXDeleteExpr",
+        "kind": "CXXDeleteExpr"
+      },
+      {
+        "tdName": "CXXPseudoDestructorExpr",
+        "kind": "CXXPseudoDestructorExpr"
+      },
+      {
+        "tdName": "TypeTraitExpr",
+        "kind": "TypeTraitExpr"
+      },
+      {
+        "tdName": "ArrayTypeTraitExpr",
+        "kind": "ArrayTypeTraitExpr"
+      },
+      {
+        "tdName": "ExpressionTraitExpr",
+        "kind": "ExpressionTraitExpr"
+      },
+      {
+        "tdName": "DependentScopeDeclRefExpr",
+        "kind": "DependentScopeDeclRefExpr"
+      },
+      {
+        "tdName": "CXXConstructExpr",
+        "kind": "CXXConstructExpr"
+      },
+      {
+        "tdName": "CXXInheritedCtorInitExpr",
+        "kind": "CXXInheritedCtorInitExpr"
+      },
+      {
+        "tdName": "CXXBindTemporaryExpr",
+        "kind": "CXXBindTemporaryExpr"
+      },
+      {
+        "tdName": "ExprWithCleanups",
+        "kind": "ExprWithCleanups",
+        "parent": "FullExpr"
+      },
+      {
+        "tdName": "CXXTemporaryObjectExpr",
+        "kind": "CXXTemporaryObjectExpr",
+        "parent": "CXXConstructExpr"
+      },
+      {
+        "tdName": "CXXUnresolvedConstructExpr",
+        "kind": "CXXUnresolvedConstructExpr"
+      },
+      {
+        "tdName": "CXXDependentScopeMemberExpr",
+        "kind": "CXXDependentScopeMemberExpr"
+      },
+      {
+        "tdName": "OverloadExpr",
+        "kind": "OverloadExpr",
+        "abstract": true
+      },
+      {
+        "tdName": "UnresolvedLookupExpr",
+        "kind": "UnresolvedLookupExpr",
+        "parent": "OverloadExpr"
+      },
+      {
+        "tdName": "UnresolvedMemberExpr",
+        "kind": "UnresolvedMemberExpr",
+        "parent": "OverloadExpr"
+      },
+      {
+        "tdName": "CXXNoexceptExpr",
+        "kind": "CXXNoexceptExpr"
+      },
+      {
+        "tdName": "PackExpansionExpr",
+        "kind": "PackExpansionExpr"
+      },
+      {
+        "tdName": "SizeOfPackExpr",
+        "kind": "SizeOfPackExpr"
+      },
+      {
+        "tdName": "PackIndexingExpr",
+        "kind": "PackIndexingExpr"
+      },
+      {
+        "tdName": "SubstNonTypeTemplateParmExpr",
+        "kind": "SubstNonTypeTemplateParmExpr"
+      },
+      {
+        "tdName": "SubstNonTypeTemplateParmPackExpr",
+        "kind": "SubstNonTypeTemplateParmPackExpr"
+      },
+      {
+        "tdName": "FunctionParmPackExpr",
+        "kind": "FunctionParmPackExpr"
+      },
+      {
+        "tdName": "MaterializeTemporaryExpr",
+        "kind": "MaterializeTemporaryExpr"
+      },
+      {
+        "tdName": "LambdaExpr",
+        "kind": "LambdaExpr"
+      },
+      {
+        "tdName": "CXXFoldExpr",
+        "kind": "CXXFoldExpr"
+      },
+      {
+        "tdName": "CXXParenListInitExpr",
+        "kind": "CXXParenListInitExpr"
+      },
+      {
+        "tdName": "CoroutineSuspendExpr",
+        "kind": "CoroutineSuspendExpr",
+        "abstract": true
+      },
+      {
+        "tdName": "CoawaitExpr",
+        "kind": "CoawaitExpr",
+        "parent": "CoroutineSuspendExpr"
+      },
+      {
+        "tdName": "DependentCoawaitExpr",
+        "kind": "DependentCoawaitExpr"
+      },
+      {
+        "tdName": "CoyieldExpr",
+        "kind": "CoyieldExpr",
+        "parent": "CoroutineSuspendExpr"
+      },
+      {
+        "tdName": "ConceptSpecializationExpr",
+        "kind": "ConceptSpecializationExpr"
+      },
+      {
+        "tdName": "RequiresExpr",
+        "kind": "RequiresExpr"
+      },
+      {
+        "tdName": "ObjCStringLiteral",
+        "kind": "ObjCStringLiteral"
+      },
+      {
+        "tdName": "ObjCBoxedExpr",
+        "kind": "ObjCBoxedExpr"
+      },
+      {
+        "tdName": "ObjCArrayLiteral",
+        "kind": "ObjCArrayLiteral"
+      },
+      {
+        "tdName": "ObjCDictionaryLiteral",
+        "kind": "ObjCDictionaryLiteral"
+      },
+      {
+        "tdName": "ObjCEncodeExpr",
+        "kind": "ObjCEncodeExpr"
+      },
+      {
+        "tdName": "ObjCMessageExpr",
+        "kind": "ObjCMessageExpr"
+      },
+      {
+        "tdName": "ObjCSelectorExpr",
+        "kind": "ObjCSelectorExpr"
+      },
+      {
+        "tdName": "ObjCProtocolExpr",
+        "kind": "ObjCProtocolExpr"
+      },
+      {
+        "tdName": "ObjCIvarRefExpr",
+        "kind": "ObjCIvarRefExpr"
+      },
+      {
+        "tdName": "ObjCPropertyRefExpr",
+        "kind": "ObjCPropertyRefExpr"
+      },
+      {
+        "tdName": "ObjCIsaExpr",
+        "kind": "ObjCIsaExpr"
+      },
+      {
+        "tdName": "ObjCIndirectCopyRestoreExpr",
+        "kind": "ObjCIndirectCopyRestoreExpr"
+      },
+      {
+        "tdName": "ObjCBoolLiteralExpr",
+        "kind": "ObjCBoolLiteralExpr"
+      },
+      {
+        "tdName": "ObjCSubscriptRefExpr",
+        "kind": "ObjCSubscriptRefExpr"
+      },
+      {
+        "tdName": "ObjCAvailabilityCheckExpr",
+        "kind": "ObjCAvailabilityCheckExpr"
+      },
+      {
+        "tdName": "ObjCBridgedCastExpr",
+        "kind": "ObjCBridgedCastExpr",
+        "parent": "ExplicitCastExpr"
+      },
+      {
+        "tdName": "CUDAKernelCallExpr",
+        "kind": "CUDAKernelCallExpr",
+        "parent": "CallExpr"
+      },
+      {
+        "tdName": "ShuffleVectorExpr",
+        "kind": "ShuffleVectorExpr"
+      },
+      {
+        "tdName": "ConvertVectorExpr",
+        "kind": "ConvertVectorExpr"
+      },
+      {
+        "tdName": "BlockExpr",
+        "kind": "BlockExpr"
+      },
+      {
+        "tdName": "OpaqueValueExpr",
+        "kind": "OpaqueValueExpr"
+      },
+      {
+        "tdName": "RecoveryExpr",
+        "kind": "RecoveryExpr"
+      },
+      {
+        "tdName": "BuiltinBitCastExpr",
+        "kind": "BuiltinBitCastExpr",
+        "parent": "ExplicitCastExpr"
+      },
+      {
+        "tdName": "EmbedExpr",
+        "kind": "EmbedExpr"
+      },
+      {
+        "tdName": "MSPropertyRefExpr",
+        "kind": "MSPropertyRefExpr"
+      },
+      {
+        "tdName": "MSPropertySubscriptExpr",
+        "kind": "MSPropertySubscriptExpr"
+      },
+      {
+        "tdName": "CXXUuidofExpr",
+        "kind": "CXXUuidofExpr"
+      },
+      {
+        "tdName": "AsTypeExpr",
+        "kind": "AsTypeExpr"
+      },
+      {
+        "tdName": "OpenACCAsteriskSizeExpr",
+        "kind": "OpenACCAsteriskSizeExpr"
+      },
+      {
+        "tdName": "HLSLOutArgExpr",
+        "kind": "HLSLOutArgExpr"
+      }
+    ],
+    "type": [
+      {
+        "tdName": "BuiltinType",
+        "kind": "BuiltinType"
+      },
+      {
+        "tdName": "ComplexType",
+        "kind": "ComplexType"
+      },
+      {
+        "tdName": "PointerType",
+        "kind": "PointerType"
+      },
+      {
+        "tdName": "BlockPointerType",
+        "kind": "BlockPointerType"
+      },
+      {
+        "tdName": "ReferenceType",
+        "kind": "ReferenceType",
+        "abstract": true
+      },
+      {
+        "tdName": "LValueReferenceType",
+        "kind": "LValueReferenceType",
+        "parent": "ReferenceType"
+      },
+      {
+        "tdName": "RValueReferenceType",
+        "kind": "RValueReferenceType",
+        "parent": "ReferenceType"
+      },
+      {
+        "tdName": "MemberPointerType",
+        "kind": "MemberPointerType"
+      },
+      {
+        "tdName": "ArrayType",
+        "kind": "ArrayType",
+        "abstract": true
+      },
+      {
+        "tdName": "ConstantArrayType",
+        "kind": "ConstantArrayType",
+        "parent": "ArrayType"
+      },
+      {
+        "tdName": "IncompleteArrayType",
+        "kind": "IncompleteArrayType",
+        "parent": "ArrayType"
+      },
+      {
+        "tdName": "VariableArrayType",
+        "kind": "VariableArrayType",
+        "parent": "ArrayType"
+      },
+      {
+        "tdName": "DependentSizedArrayType",
+        "kind": "DependentSizedArrayType",
+        "parent": "ArrayType"
+      },
+      {
+        "tdName": "ArrayParameterType",
+        "kind": "ArrayParameterType",
+        "parent": "ConstantArrayType"
+      },
+      {
+        "tdName": "DependentSizedExtVectorType",
+        "kind": "DependentSizedExtVectorType"
+      },
+      {
+        "tdName": "DependentAddressSpaceType",
+        "kind": "DependentAddressSpaceType"
+      },
+      {
+        "tdName": "VectorType",
+        "kind": "VectorType"
+      },
+      {
+        "tdName": "DependentVectorType",
+        "kind": "DependentVectorType"
+      },
+      {
+        "tdName": "ExtVectorType",
+        "kind": "ExtVectorType",
+        "parent": "VectorType"
+      },
+      {
+        "tdName": "MatrixType",
+        "kind": "MatrixType",
+        "abstract": true
+      },
+      {
+        "tdName": "ConstantMatrixType",
+        "kind": "ConstantMatrixType",
+        "parent": "MatrixType"
+      },
+      {
+        "tdName": "DependentSizedMatrixType",
+        "kind": "DependentSizedMatrixType",
+        "parent": "MatrixType"
+      },
+      {
+        "tdName": "FunctionType",
+        "kind": "FunctionType",
+        "abstract": true
+      },
+      {
+        "tdName": "FunctionProtoType",
+        "kind": "FunctionProtoType",
+        "parent": "FunctionType"
+      },
+      {
+        "tdName": "FunctionNoProtoType",
+        "kind": "FunctionNoProtoType",
+        "parent": "FunctionType"
+      },
+      {
+        "tdName": "UsingType",
+        "kind": "UsingType"
+      },
+      {
+        "tdName": "UnresolvedUsingType",
+        "kind": "UnresolvedUsingType"
+      },
+      {
+        "tdName": "ParenType",
+        "kind": "ParenType"
+      },
+      {
+        "tdName": "TypedefType",
+        "kind": "TypedefType"
+      },
+      {
+        "tdName": "MacroQualifiedType",
+        "kind": "MacroQualifiedType"
+      },
+      {
+        "tdName": "AdjustedType",
+        "kind": "AdjustedType"
+      },
+      {
+        "tdName": "DecayedType",
+        "kind": "DecayedType",
+        "parent": "AdjustedType"
+      },
+      {
+        "tdName": "TypeOfExprType",
+        "kind": "TypeOfExprType"
+      },
+      {
+        "tdName": "TypeOfType",
+        "kind": "TypeOfType"
+      },
+      {
+        "tdName": "DecltypeType",
+        "kind": "DecltypeType"
+      },
+      {
+        "tdName": "UnaryTransformType",
+        "kind": "UnaryTransformType"
+      },
+      {
+        "tdName": "TagType",
+        "kind": "TagType",
+        "abstract": true
+      },
+      {
+        "tdName": "RecordType",
+        "kind": "RecordType",
+        "parent": "TagType"
+      },
+      {
+        "tdName": "EnumType",
+        "kind": "EnumType",
+        "parent": "TagType"
+      },
+      {
+        "tdName": "InjectedClassNameType",
+        "kind": "InjectedClassNameType",
+        "parent": "TagType"
+      },
+      {
+        "tdName": "AttributedType",
+        "kind": "AttributedType"
+      },
+      {
+        "tdName": "BTFTagAttributedType",
+        "kind": "BTFTagAttributedType"
+      },
+      {
+        "tdName": "HLSLAttributedResourceType",
+        "kind": "HLSLAttributedResourceType"
+      },
+      {
+        "tdName": "HLSLInlineSpirvType",
+        "kind": "HLSLInlineSpirvType"
+      },
+      {
+        "tdName": "TemplateTypeParmType",
+        "kind": "TemplateTypeParmType"
+      },
+      {
+        "tdName": "SubstTemplateTypeParmType",
+        "kind": "SubstTemplateTypeParmType"
+      },
+      {
+        "tdName": "SubstPackType",
+        "kind": "SubstPackType",
+        "abstract": true
+      },
+      {
+        "tdName": "SubstTemplateTypeParmPackType",
+        "kind": "SubstTemplateTypeParmPackType",
+        "parent": "SubstPackType"
+      },
+      {
+        "tdName": "SubstBuiltinTemplatePackType",
+        "kind": "SubstBuiltinTemplatePackType",
+        "parent": "SubstPackType"
+      },
+      {
+        "tdName": "TemplateSpecializationType",
+        "kind": "TemplateSpecializationType"
+      },
+      {
+        "tdName": "DeducedType",
+        "kind": "DeducedType",
+        "abstract": true
+      },
+      {
+        "tdName": "AutoType",
+        "kind": "AutoType",
+        "parent": "DeducedType"
+      },
+      {
+        "tdName": "DeducedTemplateSpecializationType",
+        "kind": "DeducedTemplateSpecializationType",
+        "parent": "DeducedType"
+      },
+      {
+        "tdName": "DependentNameType",
+        "kind": "DependentNameType"
+      },
+      {
+        "tdName": "PackExpansionType",
+        "kind": "PackExpansionType"
+      },
+      {
+        "tdName": "PackIndexingType",
+        "kind": "PackIndexingType"
+      },
+      {
+        "tdName": "ObjCTypeParamType",
+        "kind": "ObjCTypeParamType"
+      },
+      {
+        "tdName": "ObjCObjectType",
+        "kind": "ObjCObjectType"
+      },
+      {
+        "tdName": "ObjCInterfaceType",
+        "kind": "ObjCInterfaceType",
+        "parent": "ObjCObjectType"
+      },
+      {
+        "tdName": "ObjCObjectPointerType",
+        "kind": "ObjCObjectPointerType"
+      },
+      {
+        "tdName": "BoundsAttributedType",
+        "kind": "BoundsAttributedType",
+        "abstract": true
+      },
+      {
+        "tdName": "CountAttributedType",
+        "kind": "CountAttributedType",
+        "parent": "BoundsAttributedType"
+      },
+      {
+        "tdName": "PipeType",
+        "kind": "PipeType"
+      },
+      {
+        "tdName": "AtomicType",
+        "kind": "AtomicType"
+      },
+      {
+        "tdName": "BitIntType",
+        "kind": "BitIntType"
+      },
+      {
+        "tdName": "DependentBitIntType",
+        "kind": "DependentBitIntType"
+      },
+      {
+        "tdName": "PredefinedSugarType",
+        "kind": "PredefinedSugarType"
+      }
+    ],
+    "attr": [
+      {
+        "tdName": "TypeAttr",
+        "kind": "TypeAttr",
+        "abstract": true
+      },
+      {
+        "tdName": "StmtAttr",
+        "kind": "StmtAttr",
+        "abstract": true
+      },
+      {
+        "tdName": "InheritableAttr",
+        "kind": "InheritableAttr",
+        "abstract": true
+      },
+      {
+        "tdName": "DeclOrTypeAttr",
+        "kind": "DeclOrTypeAttr",
+        "parent": "InheritableAttr",
+        "abstract": true
+      },
+      {
+        "tdName": "DeclOrStmtAttr",
+        "kind": "DeclOrStmtAttr",
+        "parent": "InheritableAttr",
+        "abstract": true
+      },
+      {
+        "tdName": "HLSLAnnotationAttr",
+        "kind": "HLSLAnnotationAttr",
+        "parent": "InheritableAttr",
+        "abstract": true
+      },
+      {
+        "tdName": "InheritableParamAttr",
+        "kind": "InheritableParamAttr",
+        "parent": "InheritableAttr",
+        "abstract": true
+      },
+      {
+        "tdName": "InheritableParamOrStmtAttr",
+        "kind": "InheritableParamOrStmtAttr",
+        "parent": "InheritableParamAttr",
+        "abstract": true
+      },
+      {
+        "tdName": "ParameterABIAttr",
+        "kind": "ParameterABIAttr",
+        "parent": "InheritableParamAttr",
+        "abstract": true
+      },
+      {
+        "tdName": "HLSLSemanticBaseAttr",
+        "kind": "HLSLSemanticBaseAttr",
+        "parent": "HLSLAnnotationAttr",
+        "abstract": true,
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "AbiTag",
+        "kind": "AbiTagAttr"
+      },
+      {
+        "tdName": "AddressSpace",
+        "kind": "AddressSpaceAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "Alias",
+        "kind": "AliasAttr"
+      },
+      {
+        "tdName": "BuiltinAlias",
+        "kind": "BuiltinAliasAttr"
+      },
+      {
+        "tdName": "ArmBuiltinAlias",
+        "kind": "ArmBuiltinAliasAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Aligned",
+        "kind": "AlignedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AlignValue",
+        "kind": "AlignValueAttr"
+      },
+      {
+        "tdName": "AlignMac68k",
+        "kind": "AlignMac68kAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AlignNatural",
+        "kind": "AlignNaturalAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AlwaysInline",
+        "kind": "AlwaysInlineAttr",
+        "parent": "DeclOrStmtAttr"
+      },
+      {
+        "tdName": "Artificial",
+        "kind": "ArtificialAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "XRayInstrument",
+        "kind": "XRayInstrumentAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "XRayLogArgs",
+        "kind": "XRayLogArgsAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "PatchableFunctionEntry",
+        "kind": "PatchableFunctionEntryAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "TLSModel",
+        "kind": "TLSModelAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AnalyzerNoReturn",
+        "kind": "AnalyzerNoReturnAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "InferredNoReturn",
+        "kind": "InferredNoReturnAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Annotate",
+        "kind": "AnnotateAttr",
+        "parent": "InheritableParamOrStmtAttr"
+      },
+      {
+        "tdName": "AnnotateType",
+        "kind": "AnnotateTypeAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "ARMInterrupt",
+        "kind": "ARMInterruptAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ARMInterruptSaveFP",
+        "kind": "ARMInterruptSaveFPAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ARMSaveFP",
+        "kind": "ARMSaveFPAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AVRInterrupt",
+        "kind": "AVRInterruptAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AVRSignal",
+        "kind": "AVRSignalAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AsmLabel",
+        "kind": "AsmLabelAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Availability",
+        "kind": "AvailabilityAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ExternalSourceSymbol",
+        "kind": "ExternalSourceSymbolAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Blocks",
+        "kind": "BlocksAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CarriesDependency",
+        "kind": "CarriesDependencyAttr",
+        "parent": "InheritableParamAttr"
+      },
+      {
+        "tdName": "CDecl",
+        "kind": "CDeclAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "CFAuditedTransfer",
+        "kind": "CFAuditedTransferAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CFUnknownTransfer",
+        "kind": "CFUnknownTransferAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CFReturnsRetained",
+        "kind": "CFReturnsRetainedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CFReturnsNotRetained",
+        "kind": "CFReturnsNotRetainedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CFConsumed",
+        "kind": "CFConsumedAttr",
+        "parent": "InheritableParamAttr"
+      },
+      {
+        "tdName": "CoroOnlyDestroyWhenComplete",
+        "kind": "CoroOnlyDestroyWhenCompleteAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CPlusPlus"
+        ]
+      },
+      {
+        "tdName": "CoroReturnType",
+        "kind": "CoroReturnTypeAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CPlusPlus"
+        ]
+      },
+      {
+        "tdName": "CoroWrapper",
+        "kind": "CoroWrapperAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CPlusPlus"
+        ]
+      },
+      {
+        "tdName": "CoroLifetimeBound",
+        "kind": "CoroLifetimeBoundAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CPlusPlus"
+        ]
+      },
+      {
+        "tdName": "CoroDisableLifetimeBound",
+        "kind": "CoroDisableLifetimeBoundAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CPlusPlus"
+        ]
+      },
+      {
+        "tdName": "CoroAwaitElidable",
+        "kind": "CoroAwaitElidableAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CPlusPlus"
+        ]
+      },
+      {
+        "tdName": "CoroAwaitElidableArgument",
+        "kind": "CoroAwaitElidableArgumentAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CPlusPlus"
+        ]
+      },
+      {
+        "tdName": "OSConsumed",
+        "kind": "OSConsumedAttr",
+        "parent": "InheritableParamAttr"
+      },
+      {
+        "tdName": "OSReturnsRetained",
+        "kind": "OSReturnsRetainedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "OSReturnsNotRetained",
+        "kind": "OSReturnsNotRetainedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "OSReturnsRetainedOnZero",
+        "kind": "OSReturnsRetainedOnZeroAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "OSReturnsRetainedOnNonZero",
+        "kind": "OSReturnsRetainedOnNonZeroAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "OSConsumesThis",
+        "kind": "OSConsumesThisAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Cleanup",
+        "kind": "CleanupAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CmseNSEntry",
+        "kind": "CmseNSEntryAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "Cmse"
+        ]
+      },
+      {
+        "tdName": "CmseNSCall",
+        "kind": "CmseNSCallAttr",
+        "parent": "TypeAttr",
+        "langOpts": [
+          "Cmse"
+        ]
+      },
+      {
+        "tdName": "Cold",
+        "kind": "ColdAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Common",
+        "kind": "CommonAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Const",
+        "kind": "ConstAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ConstInit",
+        "kind": "ConstInitAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CPlusPlus"
+        ]
+      },
+      {
+        "tdName": "Constructor",
+        "kind": "ConstructorAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CPUSpecific",
+        "kind": "CPUSpecificAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CPUDispatch",
+        "kind": "CPUDispatchAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CUDAConstant",
+        "kind": "CUDAConstantAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CUDA"
+        ]
+      },
+      {
+        "tdName": "CUDADevice",
+        "kind": "CUDADeviceAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CUDA"
+        ]
+      },
+      {
+        "tdName": "CUDADeviceBuiltinSurfaceType",
+        "kind": "CUDADeviceBuiltinSurfaceTypeAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CUDA"
+        ]
+      },
+      {
+        "tdName": "CUDADeviceBuiltinTextureType",
+        "kind": "CUDADeviceBuiltinTextureTypeAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CUDA"
+        ]
+      },
+      {
+        "tdName": "CUDAGlobal",
+        "kind": "CUDAGlobalAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CUDA"
+        ]
+      },
+      {
+        "tdName": "CUDAHost",
+        "kind": "CUDAHostAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CUDA"
+        ]
+      },
+      {
+        "tdName": "CUDAGridConstant",
+        "kind": "CUDAGridConstantAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CUDA"
+        ]
+      },
+      {
+        "tdName": "HIPManaged",
+        "kind": "HIPManagedAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "HIP"
+        ]
+      },
+      {
+        "tdName": "CUDAClusterDims",
+        "kind": "CUDAClusterDimsAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CUDA"
+        ]
+      },
+      {
+        "tdName": "CUDANoCluster",
+        "kind": "CUDANoClusterAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CUDA"
+        ]
+      },
+      {
+        "tdName": "CUDAInvalidTarget",
+        "kind": "CUDAInvalidTargetAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CUDA"
+        ]
+      },
+      {
+        "tdName": "CUDALaunchBounds",
+        "kind": "CUDALaunchBoundsAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CUDA"
+        ]
+      },
+      {
+        "tdName": "CUDAShared",
+        "kind": "CUDASharedAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CUDA"
+        ]
+      },
+      {
+        "tdName": "SYCLKernel",
+        "kind": "SYCLKernelAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "SYCLDevice"
+        ]
+      },
+      {
+        "tdName": "DeviceKernel",
+        "kind": "DeviceKernelAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SYCLExternal",
+        "kind": "SYCLExternalAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "SYCLHost",
+          "SYCLDevice"
+        ]
+      },
+      {
+        "tdName": "SYCLKernelEntryPoint",
+        "kind": "SYCLKernelEntryPointAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "SYCLHost",
+          "SYCLDevice"
+        ]
+      },
+      {
+        "tdName": "SYCLSpecialClass",
+        "kind": "SYCLSpecialClassAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "SYCLDevice"
+        ]
+      },
+      {
+        "tdName": "C11NoReturn",
+        "kind": "C11NoReturnAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CXX11NoReturn",
+        "kind": "CXX11NoReturnAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NonBlocking",
+        "kind": "NonBlockingAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "NonAllocating",
+        "kind": "NonAllocatingAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "Blocking",
+        "kind": "BlockingAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "Allocating",
+        "kind": "AllocatingAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "OpenCLUnrollHint",
+        "kind": "OpenCLUnrollHintAttr",
+        "parent": "StmtAttr"
+      },
+      {
+        "tdName": "OpenCLIntelReqdSubGroupSize",
+        "kind": "OpenCLIntelReqdSubGroupSizeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "OpenCLAccess",
+        "kind": "OpenCLAccessAttr"
+      },
+      {
+        "tdName": "OpenCLPrivateAddressSpace",
+        "kind": "OpenCLPrivateAddressSpaceAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "OpenCLGlobalAddressSpace",
+        "kind": "OpenCLGlobalAddressSpaceAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "OpenCLGlobalDeviceAddressSpace",
+        "kind": "OpenCLGlobalDeviceAddressSpaceAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "OpenCLGlobalHostAddressSpace",
+        "kind": "OpenCLGlobalHostAddressSpaceAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "OpenCLLocalAddressSpace",
+        "kind": "OpenCLLocalAddressSpaceAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "OpenCLConstantAddressSpace",
+        "kind": "OpenCLConstantAddressSpaceAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "OpenCLGenericAddressSpace",
+        "kind": "OpenCLGenericAddressSpaceAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "Deprecated",
+        "kind": "DeprecatedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Destructor",
+        "kind": "DestructorAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "EmptyBases",
+        "kind": "EmptyBasesAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AllocSize",
+        "kind": "AllocSizeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "EnableIf",
+        "kind": "EnableIfAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ExtVectorType",
+        "kind": "ExtVectorTypeAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "FallThrough",
+        "kind": "FallThroughAttr",
+        "parent": "StmtAttr"
+      },
+      {
+        "tdName": "Likely",
+        "kind": "LikelyAttr",
+        "parent": "StmtAttr"
+      },
+      {
+        "tdName": "Unlikely",
+        "kind": "UnlikelyAttr",
+        "parent": "StmtAttr"
+      },
+      {
+        "tdName": "CXXAssume",
+        "kind": "CXXAssumeAttr",
+        "parent": "StmtAttr"
+      },
+      {
+        "tdName": "NoMerge",
+        "kind": "NoMergeAttr",
+        "parent": "DeclOrStmtAttr"
+      },
+      {
+        "tdName": "MustTail",
+        "kind": "MustTailAttr",
+        "parent": "StmtAttr"
+      },
+      {
+        "tdName": "FastCall",
+        "kind": "FastCallAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "RegCall",
+        "kind": "RegCallAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "Final",
+        "kind": "FinalAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "MinSize",
+        "kind": "MinSizeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "FlagEnum",
+        "kind": "FlagEnumAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "EnumExtensibility",
+        "kind": "EnumExtensibilityAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Flatten",
+        "kind": "FlattenAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Format",
+        "kind": "FormatAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "FormatMatches",
+        "kind": "FormatMatchesAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "FormatArg",
+        "kind": "FormatArgAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Callback",
+        "kind": "CallbackAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "GNUInline",
+        "kind": "GNUInlineAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Hot",
+        "kind": "HotAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "IBAction",
+        "kind": "IBActionAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "IBOutlet",
+        "kind": "IBOutletAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "IBOutletCollection",
+        "kind": "IBOutletCollectionAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "IFunc",
+        "kind": "IFuncAttr"
+      },
+      {
+        "tdName": "Restrict",
+        "kind": "RestrictAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "MallocSpan",
+        "kind": "MallocSpanAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "LayoutVersion",
+        "kind": "LayoutVersionAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Leaf",
+        "kind": "LeafAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ExplicitInit",
+        "kind": "ExplicitInitAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "LifetimeBound",
+        "kind": "LifetimeBoundAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "LifetimeCaptureBy",
+        "kind": "LifetimeCaptureByAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "TrivialABI",
+        "kind": "TrivialABIAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CPlusPlus"
+        ]
+      },
+      {
+        "tdName": "MaxFieldAlignment",
+        "kind": "MaxFieldAlignmentAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "MayAlias",
+        "kind": "MayAliasAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "MIGServerRoutine",
+        "kind": "MIGServerRoutineAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "MSABI",
+        "kind": "MSABIAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "MSP430Interrupt",
+        "kind": "MSP430InterruptAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Mips16",
+        "kind": "Mips16Attr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "MipsInterrupt",
+        "kind": "MipsInterruptAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "MicroMips",
+        "kind": "MicroMipsAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "MipsLongCall",
+        "kind": "MipsLongCallAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "MipsShortCall",
+        "kind": "MipsShortCallAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "M68kInterrupt",
+        "kind": "M68kInterruptAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Mode",
+        "kind": "ModeAttr"
+      },
+      {
+        "tdName": "Naked",
+        "kind": "NakedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ArmMveStrictPolymorphism",
+        "kind": "ArmMveStrictPolymorphismAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "NoUniqueAddress",
+        "kind": "NoUniqueAddressAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ReturnsTwice",
+        "kind": "ReturnsTwiceAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "DisableTailCalls",
+        "kind": "DisableTailCallsAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoAlias",
+        "kind": "NoAliasAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoCommon",
+        "kind": "NoCommonAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoDebug",
+        "kind": "NoDebugAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "StandaloneDebug",
+        "kind": "StandaloneDebugAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CPlusPlus"
+        ]
+      },
+      {
+        "tdName": "NoDuplicate",
+        "kind": "NoDuplicateAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Convergent",
+        "kind": "ConvergentAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoConvergent",
+        "kind": "NoConvergentAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "CUDA"
+        ]
+      },
+      {
+        "tdName": "NoInline",
+        "kind": "NoInlineAttr",
+        "parent": "DeclOrStmtAttr"
+      },
+      {
+        "tdName": "NoMips16",
+        "kind": "NoMips16Attr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoMicroMips",
+        "kind": "NoMicroMipsAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "RISCVInterrupt",
+        "kind": "RISCVInterruptAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AMDGPUFlatWorkGroupSize",
+        "kind": "AMDGPUFlatWorkGroupSizeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AMDGPUWavesPerEU",
+        "kind": "AMDGPUWavesPerEUAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AMDGPUNumSGPR",
+        "kind": "AMDGPUNumSGPRAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AMDGPUNumVGPR",
+        "kind": "AMDGPUNumVGPRAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AMDGPUMaxNumWorkGroups",
+        "kind": "AMDGPUMaxNumWorkGroupsAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "BPFPreserveAccessIndex",
+        "kind": "BPFPreserveAccessIndexAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "COnly"
+        ]
+      },
+      {
+        "tdName": "BPFPreserveStaticOffset",
+        "kind": "BPFPreserveStaticOffsetAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "COnly"
+        ]
+      },
+      {
+        "tdName": "BTFDeclTag",
+        "kind": "BTFDeclTagAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "COnly"
+        ]
+      },
+      {
+        "tdName": "BTFTypeTag",
+        "kind": "BTFTypeTagAttr",
+        "parent": "TypeAttr",
+        "langOpts": [
+          "COnly"
+        ]
+      },
+      {
+        "tdName": "BPFFastCall",
+        "kind": "BPFFastCallAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "COnly"
+        ]
+      },
+      {
+        "tdName": "WebAssemblyExportName",
+        "kind": "WebAssemblyExportNameAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "WebAssemblyImportModule",
+        "kind": "WebAssemblyImportModuleAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "WebAssemblyImportName",
+        "kind": "WebAssemblyImportNameAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoSplitStack",
+        "kind": "NoSplitStackAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NonNull",
+        "kind": "NonNullAttr",
+        "parent": "InheritableParamAttr"
+      },
+      {
+        "tdName": "ReturnsNonNull",
+        "kind": "ReturnsNonNullAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CalledOnce",
+        "kind": "CalledOnceAttr",
+        "langOpts": [
+          "ObjC"
+        ]
+      },
+      {
+        "tdName": "PassObjectSize",
+        "kind": "PassObjectSizeAttr",
+        "parent": "InheritableParamAttr"
+      },
+      {
+        "tdName": "TypeNonNull",
+        "kind": "TypeNonNullAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "TypeNullable",
+        "kind": "TypeNullableAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "TypeNullableResult",
+        "kind": "TypeNullableResultAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "TypeNullUnspecified",
+        "kind": "TypeNullUnspecifiedAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "CountedBy",
+        "kind": "CountedByAttr",
+        "parent": "DeclOrTypeAttr",
+        "langOpts": [
+          "COnly"
+        ]
+      },
+      {
+        "tdName": "CountedByOrNull",
+        "kind": "CountedByOrNullAttr",
+        "parent": "DeclOrTypeAttr",
+        "langOpts": [
+          "COnly"
+        ]
+      },
+      {
+        "tdName": "SizedBy",
+        "kind": "SizedByAttr",
+        "parent": "DeclOrTypeAttr",
+        "langOpts": [
+          "COnly"
+        ]
+      },
+      {
+        "tdName": "SizedByOrNull",
+        "kind": "SizedByOrNullAttr",
+        "parent": "DeclOrTypeAttr",
+        "langOpts": [
+          "COnly"
+        ]
+      },
+      {
+        "tdName": "ObjCInertUnsafeUnretained",
+        "kind": "ObjCInertUnsafeUnretainedAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "ObjCKindOf",
+        "kind": "ObjCKindOfAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "NoEscape",
+        "kind": "NoEscapeAttr"
+      },
+      {
+        "tdName": "MaybeUndef",
+        "kind": "MaybeUndefAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AssumeAligned",
+        "kind": "AssumeAlignedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AllocAlign",
+        "kind": "AllocAlignAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoReturn",
+        "kind": "NoReturnAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoInstrumentFunction",
+        "kind": "NoInstrumentFunctionAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoProfileFunction",
+        "kind": "NoProfileFunctionAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NotTailCalled",
+        "kind": "NotTailCalledAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoStackProtector",
+        "kind": "NoStackProtectorAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "StrictGuardStackCheck",
+        "kind": "StrictGuardStackCheckAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoThrow",
+        "kind": "NoThrowAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoUwtable",
+        "kind": "NoUwtableAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCBridge",
+        "kind": "ObjCBridgeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCBridgeMutable",
+        "kind": "ObjCBridgeMutableAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCBridgeRelated",
+        "kind": "ObjCBridgeRelatedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NSErrorDomain",
+        "kind": "NSErrorDomainAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NSReturnsRetained",
+        "kind": "NSReturnsRetainedAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "NSReturnsNotRetained",
+        "kind": "NSReturnsNotRetainedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NSReturnsAutoreleased",
+        "kind": "NSReturnsAutoreleasedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NSConsumesSelf",
+        "kind": "NSConsumesSelfAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NSConsumed",
+        "kind": "NSConsumedAttr",
+        "parent": "InheritableParamAttr"
+      },
+      {
+        "tdName": "ObjCException",
+        "kind": "ObjCExceptionAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCMethodFamily",
+        "kind": "ObjCMethodFamilyAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCNSObject",
+        "kind": "ObjCNSObjectAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCIndependentClass",
+        "kind": "ObjCIndependentClassAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCPreciseLifetime",
+        "kind": "ObjCPreciseLifetimeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCReturnsInnerPointer",
+        "kind": "ObjCReturnsInnerPointerAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCRequiresSuper",
+        "kind": "ObjCRequiresSuperAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCRootClass",
+        "kind": "ObjCRootClassAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCNonLazyClass",
+        "kind": "ObjCNonLazyClassAttr",
+        "langOpts": [
+          "ObjC"
+        ]
+      },
+      {
+        "tdName": "ObjCSubclassingRestricted",
+        "kind": "ObjCSubclassingRestrictedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCExplicitProtocolImpl",
+        "kind": "ObjCExplicitProtocolImplAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCDesignatedInitializer",
+        "kind": "ObjCDesignatedInitializerAttr"
+      },
+      {
+        "tdName": "ObjCDirect",
+        "kind": "ObjCDirectAttr",
+        "langOpts": [
+          "ObjC"
+        ]
+      },
+      {
+        "tdName": "ObjCDirectMembers",
+        "kind": "ObjCDirectMembersAttr",
+        "langOpts": [
+          "ObjC"
+        ]
+      },
+      {
+        "tdName": "ObjCNonRuntimeProtocol",
+        "kind": "ObjCNonRuntimeProtocolAttr",
+        "langOpts": [
+          "ObjC"
+        ]
+      },
+      {
+        "tdName": "ObjCRuntimeName",
+        "kind": "ObjCRuntimeNameAttr"
+      },
+      {
+        "tdName": "ObjCRuntimeVisible",
+        "kind": "ObjCRuntimeVisibleAttr"
+      },
+      {
+        "tdName": "ObjCClassStub",
+        "kind": "ObjCClassStubAttr",
+        "langOpts": [
+          "ObjCNonFragileRuntime"
+        ]
+      },
+      {
+        "tdName": "ObjCBoxable",
+        "kind": "ObjCBoxableAttr"
+      },
+      {
+        "tdName": "OptimizeNone",
+        "kind": "OptimizeNoneAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Overloadable",
+        "kind": "OverloadableAttr"
+      },
+      {
+        "tdName": "Override",
+        "kind": "OverrideAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Ownership",
+        "kind": "OwnershipAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Packed",
+        "kind": "PackedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "IntelOclBicc",
+        "kind": "IntelOclBiccAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "Pcs",
+        "kind": "PcsAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "AArch64VectorPcs",
+        "kind": "AArch64VectorPcsAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "AArch64SVEPcs",
+        "kind": "AArch64SVEPcsAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "ArmStreaming",
+        "kind": "ArmStreamingAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "ArmStreamingCompatible",
+        "kind": "ArmStreamingCompatibleAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "ArmNew",
+        "kind": "ArmNewAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ArmIn",
+        "kind": "ArmInAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "ArmOut",
+        "kind": "ArmOutAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "ArmInOut",
+        "kind": "ArmInOutAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "ArmPreserves",
+        "kind": "ArmPreservesAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "ArmAgnostic",
+        "kind": "ArmAgnosticAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "ArmLocallyStreaming",
+        "kind": "ArmLocallyStreamingAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Pure",
+        "kind": "PureAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SwiftType",
+        "kind": "SwiftTypeAttr"
+      },
+      {
+        "tdName": "SwiftNullability",
+        "kind": "SwiftNullabilityAttr"
+      },
+      {
+        "tdName": "SwiftAsyncName",
+        "kind": "SwiftAsyncNameAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SwiftAttr",
+        "kind": "SwiftAttrAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "SwiftBridge",
+        "kind": "SwiftBridgeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SwiftBridgedTypedef",
+        "kind": "SwiftBridgedTypedefAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SwiftObjCMembers",
+        "kind": "SwiftObjCMembersAttr"
+      },
+      {
+        "tdName": "SwiftError",
+        "kind": "SwiftErrorAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SwiftImportAsNonGeneric",
+        "kind": "SwiftImportAsNonGenericAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SwiftImportPropertyAsAccessors",
+        "kind": "SwiftImportPropertyAsAccessorsAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SwiftName",
+        "kind": "SwiftNameAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SwiftNewType",
+        "kind": "SwiftNewTypeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SwiftPrivate",
+        "kind": "SwiftPrivateAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SwiftVersionedAddition",
+        "kind": "SwiftVersionedAdditionAttr"
+      },
+      {
+        "tdName": "SwiftVersionedRemoval",
+        "kind": "SwiftVersionedRemovalAttr"
+      },
+      {
+        "tdName": "NoDeref",
+        "kind": "NoDerefAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "CFIUncheckedCallee",
+        "kind": "CFIUncheckedCalleeAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "ReqdWorkGroupSize",
+        "kind": "ReqdWorkGroupSizeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "WorkGroupSizeHint",
+        "kind": "WorkGroupSizeHintAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "InitPriority",
+        "kind": "InitPriorityAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Section",
+        "kind": "SectionAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CodeSeg",
+        "kind": "CodeSegAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "PragmaClangBSSSection",
+        "kind": "PragmaClangBSSSectionAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "PragmaClangDataSection",
+        "kind": "PragmaClangDataSectionAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "PragmaClangRodataSection",
+        "kind": "PragmaClangRodataSectionAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "PragmaClangRelroSection",
+        "kind": "PragmaClangRelroSectionAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "StrictFP",
+        "kind": "StrictFPAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "PragmaClangTextSection",
+        "kind": "PragmaClangTextSectionAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CodeModel",
+        "kind": "CodeModelAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Sentinel",
+        "kind": "SentinelAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "StdCall",
+        "kind": "StdCallAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "SwiftCall",
+        "kind": "SwiftCallAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "SwiftAsyncCall",
+        "kind": "SwiftAsyncCallAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "SwiftContext",
+        "kind": "SwiftContextAttr",
+        "parent": "ParameterABIAttr"
+      },
+      {
+        "tdName": "SwiftAsyncContext",
+        "kind": "SwiftAsyncContextAttr",
+        "parent": "ParameterABIAttr"
+      },
+      {
+        "tdName": "SwiftErrorResult",
+        "kind": "SwiftErrorResultAttr",
+        "parent": "ParameterABIAttr"
+      },
+      {
+        "tdName": "SwiftIndirectResult",
+        "kind": "SwiftIndirectResultAttr",
+        "parent": "ParameterABIAttr"
+      },
+      {
+        "tdName": "SwiftAsync",
+        "kind": "SwiftAsyncAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SwiftAsyncError",
+        "kind": "SwiftAsyncErrorAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Suppress",
+        "kind": "SuppressAttr",
+        "parent": "DeclOrStmtAttr"
+      },
+      {
+        "tdName": "SysVABI",
+        "kind": "SysVABIAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "ThisCall",
+        "kind": "ThisCallAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "VectorCall",
+        "kind": "VectorCallAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "ZeroCallUsedRegs",
+        "kind": "ZeroCallUsedRegsAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Pascal",
+        "kind": "PascalAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "PreferredName",
+        "kind": "PreferredNameAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "PreserveMost",
+        "kind": "PreserveMostAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "PreserveAll",
+        "kind": "PreserveAllAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "M68kRTD",
+        "kind": "M68kRTDAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "PreserveNone",
+        "kind": "PreserveNoneAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "RISCVVectorCC",
+        "kind": "RISCVVectorCCAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "RISCVVLSCC",
+        "kind": "RISCVVLSCCAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "Target",
+        "kind": "TargetAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "TargetVersion",
+        "kind": "TargetVersionAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "TargetClones",
+        "kind": "TargetClonesAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "MinVectorWidth",
+        "kind": "MinVectorWidthAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "TransparentUnion",
+        "kind": "TransparentUnionAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "COnly"
+        ]
+      },
+      {
+        "tdName": "Unavailable",
+        "kind": "UnavailableAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "DiagnoseIf",
+        "kind": "DiagnoseIfAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoSpecializations",
+        "kind": "NoSpecializationsAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ArcWeakrefUnavailable",
+        "kind": "ArcWeakrefUnavailableAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ObjCGC",
+        "kind": "ObjCGCAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "ObjCOwnership",
+        "kind": "ObjCOwnershipAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "ObjCRequiresPropertyDefs",
+        "kind": "ObjCRequiresPropertyDefsAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "PointerAuth",
+        "kind": "PointerAuthAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "Unused",
+        "kind": "UnusedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Used",
+        "kind": "UsedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Retain",
+        "kind": "RetainAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Uuid",
+        "kind": "UuidAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "MicrosoftExt",
+          "Borland"
+        ]
+      },
+      {
+        "tdName": "VecTypeHint",
+        "kind": "VecTypeHintAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Visibility",
+        "kind": "VisibilityAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "TypeVisibility",
+        "kind": "TypeVisibilityAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "VecReturn",
+        "kind": "VecReturnAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "WarnUnused",
+        "kind": "WarnUnusedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "WarnUnusedResult",
+        "kind": "WarnUnusedResultAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Weak",
+        "kind": "WeakAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "WeakImport",
+        "kind": "WeakImportAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "WeakRef",
+        "kind": "WeakRefAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "LTOVisibilityPublic",
+        "kind": "LTOVisibilityPublicAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AnyX86Interrupt",
+        "kind": "AnyX86InterruptAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AnyX86NoCallerSavedRegisters",
+        "kind": "AnyX86NoCallerSavedRegistersAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AnyX86NoCfCheck",
+        "kind": "AnyX86NoCfCheckAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "X86ForceAlignArgPointer",
+        "kind": "X86ForceAlignArgPointerAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoSanitize",
+        "kind": "NoSanitizeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "DisableSanitizerInstrumentation",
+        "kind": "DisableSanitizerInstrumentationAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CFICanonicalJumpTable",
+        "kind": "CFICanonicalJumpTableAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CFISalt",
+        "kind": "CFISaltAttr",
+        "parent": "TypeAttr",
+        "langOpts": [
+          "COnly"
+        ]
+      },
+      {
+        "tdName": "GuardedVar",
+        "kind": "GuardedVarAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "PtGuardedVar",
+        "kind": "PtGuardedVarAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ScopedLockable",
+        "kind": "ScopedLockableAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Capability",
+        "kind": "CapabilityAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AssertCapability",
+        "kind": "AssertCapabilityAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AcquireCapability",
+        "kind": "AcquireCapabilityAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "TryAcquireCapability",
+        "kind": "TryAcquireCapabilityAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ReleaseCapability",
+        "kind": "ReleaseCapabilityAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "RequiresCapability",
+        "kind": "RequiresCapabilityAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoThreadSafetyAnalysis",
+        "kind": "NoThreadSafetyAnalysisAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "GuardedBy",
+        "kind": "GuardedByAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "PtGuardedBy",
+        "kind": "PtGuardedByAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AcquiredAfter",
+        "kind": "AcquiredAfterAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AcquiredBefore",
+        "kind": "AcquiredBeforeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "LockReturned",
+        "kind": "LockReturnedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "LocksExcluded",
+        "kind": "LocksExcludedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ReentrantCapability",
+        "kind": "ReentrantCapabilityAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Consumable",
+        "kind": "ConsumableAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ConsumableAutoCast",
+        "kind": "ConsumableAutoCastAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ConsumableSetOnRead",
+        "kind": "ConsumableSetOnReadAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CallableWhen",
+        "kind": "CallableWhenAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ParamTypestate",
+        "kind": "ParamTypestateAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ReturnTypestate",
+        "kind": "ReturnTypestateAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SetTypestate",
+        "kind": "SetTypestateAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "TestTypestate",
+        "kind": "TestTypestateAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ArgumentWithTypeTag",
+        "kind": "ArgumentWithTypeTagAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "TypeTagForDatatype",
+        "kind": "TypeTagForDatatypeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Owner",
+        "kind": "OwnerAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Pointer",
+        "kind": "PointerAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "MSConstexpr",
+        "kind": "MSConstexprAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "MicrosoftExt"
+        ]
+      },
+      {
+        "tdName": "MSNoVTable",
+        "kind": "MSNoVTableAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "MSAllocator",
+        "kind": "MSAllocatorAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CFGuard",
+        "kind": "CFGuardAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "MSStruct",
+        "kind": "MSStructAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "GCCStruct",
+        "kind": "GCCStructAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "DLLExport",
+        "kind": "DLLExportAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "DLLExportOnDecl",
+        "kind": "DLLExportOnDeclAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "DLLExportStaticLocal",
+        "kind": "DLLExportStaticLocalAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "DLLImport",
+        "kind": "DLLImportAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "DLLImportStaticLocal",
+        "kind": "DLLImportStaticLocalAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SelectAny",
+        "kind": "SelectAnyAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "HybridPatchable",
+        "kind": "HybridPatchableAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Thread",
+        "kind": "ThreadAttr",
+        "langOpts": [
+          "MicrosoftExt"
+        ]
+      },
+      {
+        "tdName": "Ptr32",
+        "kind": "Ptr32Attr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "Ptr64",
+        "kind": "Ptr64Attr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "SPtr",
+        "kind": "SPtrAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "UPtr",
+        "kind": "UPtrAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "MSInheritance",
+        "kind": "MSInheritanceAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "MicrosoftExt"
+        ]
+      },
+      {
+        "tdName": "MSVtorDisp",
+        "kind": "MSVtorDispAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "InitSeg",
+        "kind": "InitSegAttr"
+      },
+      {
+        "tdName": "LoopHint",
+        "kind": "LoopHintAttr"
+      },
+      {
+        "tdName": "HLSLLoopHint",
+        "kind": "HLSLLoopHintAttr",
+        "parent": "StmtAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLControlFlowHint",
+        "kind": "HLSLControlFlowHintAttr",
+        "parent": "StmtAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "CapturedRecord",
+        "kind": "CapturedRecordAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "OMPThreadPrivateDecl",
+        "kind": "OMPThreadPrivateDeclAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "OMPGroupPrivateDecl",
+        "kind": "OMPGroupPrivateDeclAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "OMPCaptureNoInit",
+        "kind": "OMPCaptureNoInitAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "OMPCaptureKind",
+        "kind": "OMPCaptureKindAttr"
+      },
+      {
+        "tdName": "OMPReferencedVar",
+        "kind": "OMPReferencedVarAttr"
+      },
+      {
+        "tdName": "OMPDeclareSimdDecl",
+        "kind": "OMPDeclareSimdDeclAttr"
+      },
+      {
+        "tdName": "OMPDeclareTargetDecl",
+        "kind": "OMPDeclareTargetDeclAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "OMPAllocateDecl",
+        "kind": "OMPAllocateDeclAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "OMPDeclareVariant",
+        "kind": "OMPDeclareVariantAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "OMPAssume",
+        "kind": "OMPAssumeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "InternalLinkage",
+        "kind": "InternalLinkageAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ExcludeFromExplicitInstantiation",
+        "kind": "ExcludeFromExplicitInstantiationAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Reinitializes",
+        "kind": "ReinitializesAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoDestroy",
+        "kind": "NoDestroyAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AlwaysDestroy",
+        "kind": "AlwaysDestroyAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "SpeculativeLoadHardening",
+        "kind": "SpeculativeLoadHardeningAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoSpeculativeLoadHardening",
+        "kind": "NoSpeculativeLoadHardeningAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Uninitialized",
+        "kind": "UninitializedAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "LoaderUninitialized",
+        "kind": "LoaderUninitializedAttr"
+      },
+      {
+        "tdName": "ObjCExternallyRetained",
+        "kind": "ObjCExternallyRetainedAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "ObjCAutoRefCount"
+        ]
+      },
+      {
+        "tdName": "NoBuiltin",
+        "kind": "NoBuiltinAttr"
+      },
+      {
+        "tdName": "UsingIfExists",
+        "kind": "UsingIfExistsAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AcquireHandle",
+        "kind": "AcquireHandleAttr",
+        "parent": "DeclOrTypeAttr"
+      },
+      {
+        "tdName": "UseHandle",
+        "kind": "UseHandleAttr",
+        "parent": "InheritableParamAttr"
+      },
+      {
+        "tdName": "ReleaseHandle",
+        "kind": "ReleaseHandleAttr",
+        "parent": "InheritableParamAttr"
+      },
+      {
+        "tdName": "UnsafeBufferUsage",
+        "kind": "UnsafeBufferUsageAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "DiagnoseAsBuiltin",
+        "kind": "DiagnoseAsBuiltinAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Builtin",
+        "kind": "BuiltinAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "EnforceTCB",
+        "kind": "EnforceTCBAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "EnforceTCBLeaf",
+        "kind": "EnforceTCBLeafAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Error",
+        "kind": "ErrorAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "RootSignature",
+        "kind": "RootSignatureAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLNumThreads",
+        "kind": "HLSLNumThreadsAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLVkBinding",
+        "kind": "HLSLVkBindingAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLResourceBinding",
+        "kind": "HLSLResourceBindingAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLUnparsedSemantic",
+        "kind": "HLSLUnparsedSemanticAttr",
+        "parent": "HLSLAnnotationAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLParsedSemantic",
+        "kind": "HLSLParsedSemanticAttr",
+        "parent": "HLSLSemanticBaseAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLAppliedSemantic",
+        "kind": "HLSLAppliedSemanticAttr",
+        "parent": "HLSLSemanticBaseAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLPackOffset",
+        "kind": "HLSLPackOffsetAttr",
+        "parent": "HLSLAnnotationAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLShader",
+        "kind": "HLSLShaderAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLROV",
+        "kind": "HLSLROVAttr",
+        "parent": "TypeAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLResourceClass",
+        "kind": "HLSLResourceClassAttr",
+        "parent": "TypeAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLContainedType",
+        "kind": "HLSLContainedTypeAttr",
+        "parent": "TypeAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLRawBuffer",
+        "kind": "HLSLRawBufferAttr",
+        "parent": "TypeAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLIsCounter",
+        "kind": "HLSLIsCounterAttr",
+        "parent": "TypeAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLGroupSharedAddressSpace",
+        "kind": "HLSLGroupSharedAddressSpaceAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "HLSLParamModifier",
+        "kind": "HLSLParamModifierAttr",
+        "parent": "ParameterABIAttr"
+      },
+      {
+        "tdName": "HLSLWaveSize",
+        "kind": "HLSLWaveSizeAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLVkExtBuiltinInput",
+        "kind": "HLSLVkExtBuiltinInputAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLVkPushConstant",
+        "kind": "HLSLVkPushConstantAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLVkConstantId",
+        "kind": "HLSLVkConstantIdAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "HLSLVkLocation",
+        "kind": "HLSLVkLocationAttr",
+        "parent": "HLSLAnnotationAttr",
+        "langOpts": [
+          "HLSL"
+        ]
+      },
+      {
+        "tdName": "RandomizeLayout",
+        "kind": "RandomizeLayoutAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "COnly"
+        ]
+      },
+      {
+        "tdName": "NoRandomizeLayout",
+        "kind": "NoRandomizeLayoutAttr",
+        "parent": "InheritableAttr",
+        "langOpts": [
+          "COnly"
+        ]
+      },
+      {
+        "tdName": "VTablePointerAuthentication",
+        "kind": "VTablePointerAuthenticationAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "FunctionReturnThunks",
+        "kind": "FunctionReturnThunksAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "WebAssemblyFuncref",
+        "kind": "WebAssemblyFuncrefAttr",
+        "parent": "TypeAttr"
+      },
+      {
+        "tdName": "ReadOnlyPlacement",
+        "kind": "ReadOnlyPlacementAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "AvailableOnlyInDefaultEvalMethod",
+        "kind": "AvailableOnlyInDefaultEvalMethodAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "PreferredType",
+        "kind": "PreferredTypeAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "CodeAlign",
+        "kind": "CodeAlignAttr",
+        "parent": "StmtAttr"
+      },
+      {
+        "tdName": "ClspvLibclcBuiltin",
+        "kind": "ClspvLibclcBuiltinAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NoTrivialAutoVarInit",
+        "kind": "NoTrivialAutoVarInitAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "Atomic",
+        "kind": "AtomicAttr",
+        "parent": "StmtAttr"
+      },
+      {
+        "tdName": "OpenACCRoutineAnnot",
+        "kind": "OpenACCRoutineAnnotAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "OpenACCRoutineDecl",
+        "kind": "OpenACCRoutineDeclAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "NonString",
+        "kind": "NonStringAttr",
+        "parent": "InheritableAttr"
+      },
+      {
+        "tdName": "ModularFormat",
+        "kind": "ModularFormatAttr",
+        "parent": "InheritableAttr"
+      }
+    ],
+    "comment": [
+      {
+        "tdName": "InlineContentComment",
+        "kind": "InlineContentComment",
+        "abstract": true
+      },
+      {
+        "tdName": "TextComment",
+        "kind": "TextComment",
+        "parent": "InlineContentComment"
+      },
+      {
+        "tdName": "InlineCommandComment",
+        "kind": "InlineCommandComment",
+        "parent": "InlineContentComment"
+      },
+      {
+        "tdName": "HTMLTagComment",
+        "kind": "HTMLTagComment",
+        "parent": "InlineContentComment",
+        "abstract": true
+      },
+      {
+        "tdName": "HTMLStartTagComment",
+        "kind": "HTMLStartTagComment",
+        "parent": "HTMLTagComment"
+      },
+      {
+        "tdName": "HTMLEndTagComment",
+        "kind": "HTMLEndTagComment",
+        "parent": "HTMLTagComment"
+      },
+      {
+        "tdName": "BlockContentComment",
+        "kind": "BlockContentComment",
+        "abstract": true
+      },
+      {
+        "tdName": "ParagraphComment",
+        "kind": "ParagraphComment",
+        "parent": "BlockContentComment"
+      },
+      {
+        "tdName": "BlockCommandComment",
+        "kind": "BlockCommandComment",
+        "parent": "BlockContentComment"
+      },
+      {
+        "tdName": "ParamCommandComment",
+        "kind": "ParamCommandComment",
+        "parent": "BlockCommandComment"
+      },
+      {
+        "tdName": "TParamCommandComment",
+        "kind": "TParamCommandComment",
+        "parent": "BlockCommandComment"
+      },
+      {
+        "tdName": "VerbatimBlockComment",
+        "kind": "VerbatimBlockComment",
+        "parent": "BlockCommandComment"
+      },
+      {
+        "tdName": "VerbatimLineComment",
+        "kind": "VerbatimLineComment",
+        "parent": "BlockCommandComment"
+      },
+      {
+        "tdName": "VerbatimBlockLineComment",
+        "kind": "VerbatimBlockLineComment"
+      },
+      {
+        "tdName": "FullComment",
+        "kind": "FullComment"
+      }
+    ]
+  },
+  "dumperKeys": {
+    "Visit(APValue)": [
+      "value"
+    ],
+    "Visit(Attr)": [
+      "id",
+      "implicit",
+      "inherited",
+      "kind",
+      "range"
+    ],
+    "Visit(CXXCtorInitializer)": [
+      "anyInit",
+      "baseInit",
+      "delegatingInit",
+      "kind"
+    ],
+    "Visit(Capture)": [
+      "byref",
+      "kind",
+      "nested",
+      "var"
+    ],
+    "Visit(Comment)": [
+      "id",
+      "kind",
+      "loc",
+      "range"
+    ],
+    "Visit(ConceptReference)": [
+      "id",
+      "kind",
+      "loc",
+      "range",
+      "templateArgsAsWritten"
+    ],
+    "Visit(ConstAssociation)": [
+      "associationKind",
+      "selected"
+    ],
+    "Visit(Decl)": [
+      "id",
+      "isHidden",
+      "isImplicit",
+      "isInvalid",
+      "isReferenced",
+      "isUsed",
+      "kind",
+      "loc",
+      "parentDeclContextId",
+      "range"
+    ],
+    "Visit(OMPClause)": [],
+    "Visit(OpenACCClause)": [],
+    "Visit(QualType)": [
+      "id",
+      "kind",
+      "qualifiers",
+      "type"
+    ],
+    "Visit(Requirement)": [
+      "containsUnexpandedPack",
+      "isDependent",
+      "kind",
+      "noexcept",
+      "satisfied"
+    ],
+    "Visit(Stmt)": [
+      "id",
+      "kind",
+      "range",
+      "type",
+      "valueCategory"
+    ],
+    "Visit(TemplateArgument)": [
+      "kind",
+      "range"
+    ],
+    "Visit(Type)": [
+      "containsErrors",
+      "containsUnexpandedPack",
+      "id",
+      "isDependent",
+      "isImported",
+      "isInstantiationDependent",
+      "isVariablyModified",
+      "kind",
+      "type"
+    ],
+    "Visit(TypeLoc)": [
+      "kind",
+      "range",
+      "type"
+    ],
+    "VisitAccessSpecDecl": [
+      "access"
+    ],
+    "VisitAddrLabelExpr": [
+      "labelDeclId",
+      "name"
+    ],
+    "VisitAliasAttr": [
+      "aliasee"
+    ],
+    "VisitArrayType": [
+      "indexTypeQualifiers",
+      "sizeModifier"
+    ],
+    "VisitAtomicExpr": [
+      "name"
+    ],
+    "VisitAutoType": [
+      "typeKeyword",
+      "undeduced"
+    ],
+    "VisitBinaryOperator": [
+      "opcode"
+    ],
+    "VisitBlockDecl": [
+      "capturesThis",
+      "variadic"
+    ],
+    "VisitCXXBindTemporaryExpr": [
+      "dtor",
+      "temp"
+    ],
+    "VisitCXXBoolLiteralExpr": [
+      "value"
+    ],
+    "VisitCXXConstructExpr": [
+      "constructionKind",
+      "ctorType",
+      "elidable",
+      "hadMultipleCandidates",
+      "initializer_list",
+      "isImmediateEscalating",
+      "list",
+      "zeroing"
+    ],
+    "VisitCXXDefaultArgExpr": [
+      "hasRewrittenInit"
+    ],
+    "VisitCXXDefaultInitExpr": [
+      "hasRewrittenInit"
+    ],
+    "VisitCXXDeleteExpr": [
+      "isArray",
+      "isArrayAsWritten",
+      "isGlobal",
+      "operatorDeleteDecl"
+    ],
+    "VisitCXXDependentScopeMemberExpr": [
+      "explicitTemplateArgs",
+      "hasExplicitTemplateArgs",
+      "hasTemplateKeyword",
+      "isArrow",
+      "member"
+    ],
+    "VisitCXXNewExpr": [
+      "initStyle",
+      "isArray",
+      "isGlobal",
+      "isPlacement",
+      "operatorDeleteDecl",
+      "operatorNewDecl"
+    ],
+    "VisitCXXRecordDecl": [
+      "TemplateInstantiationPattern",
+      "bases",
+      "definitionData",
+      "strict-pack-match"
+    ],
+    "VisitCXXThisExpr": [
+      "implicit"
+    ],
+    "VisitCXXTypeidExpr": [
+      "adjustedTypeArg",
+      "typeArg"
+    ],
+    "VisitCXXUnresolvedConstructExpr": [
+      "list",
+      "typeAsWritten"
+    ],
+    "VisitCallExpr": [
+      "adl"
+    ],
+    "VisitCaseStmt": [
+      "isGNURange"
+    ],
+    "VisitCastExpr": [
+      "castKind",
+      "conversionFunc",
+      "path"
+    ],
+    "VisitCharacterLiteral": [
+      "value"
+    ],
+    "VisitCleanupAttr": [
+      "cleanup_function"
+    ],
+    "VisitCompoundAssignOperator": [
+      "computeLHSType",
+      "computeResultType"
+    ],
+    "VisitCompoundStmt": [
+      "fpoptions"
+    ],
+    "VisitConstantArrayType": [
+      "size"
+    ],
+    "VisitConstantExpr": [],
+    "VisitDeclRefExpr": [
+      "foundReferencedDecl",
+      "isImmediateEscalating",
+      "nonOdrUseReason",
+      "referencedDecl"
+    ],
+    "VisitDeclarationTemplateArgument": [
+      "decl"
+    ],
+    "VisitDependentSizedExtVectorType": [
+      "attrLoc"
+    ],
+    "VisitDeprecatedAttr": [
+      "message",
+      "replacement"
+    ],
+    "VisitEnumConstantDecl": [
+      "type"
+    ],
+    "VisitEnumDecl": [
+      "TemplateInstantiationPattern",
+      "fixedUnderlyingType",
+      "scopedEnumTag"
+    ],
+    "VisitExprWithCleanups": [
+      "cleanups",
+      "cleanupsHaveSideEffects"
+    ],
+    "VisitExpressionTemplateArgument": [
+      "isCanonical",
+      "isExpr"
+    ],
+    "VisitFieldDecl": [
+      "hasInClassInitializer",
+      "isBitfield",
+      "modulePrivate",
+      "mutable",
+      "type"
+    ],
+    "VisitFixedPointLiteral": [
+      "value"
+    ],
+    "VisitFloatingLiteral": [
+      "value"
+    ],
+    "VisitFriendDecl": [
+      "isPackExpansion",
+      "type"
+    ],
+    "VisitFunctionDecl": [
+      "TemplateInstantiationPattern",
+      "constexpr",
+      "deletedMessage",
+      "explicitlyDefaulted",
+      "explicitlyDeleted",
+      "immediate",
+      "inline",
+      "pure",
+      "storageClass",
+      "type",
+      "variadic",
+      "virtual"
+    ],
+    "VisitFunctionProtoType": [
+      "conditionEvaluatesTo",
+      "const",
+      "exceptionSpec",
+      "exceptionTypes",
+      "refQualifier",
+      "restrict",
+      "throwsAny",
+      "trailingReturn",
+      "variadic",
+      "volatile"
+    ],
+    "VisitFunctionType": [
+      "cc",
+      "noreturn",
+      "producesResult",
+      "regParm"
+    ],
+    "VisitGenericSelectionExpr": [
+      "resultDependent"
+    ],
+    "VisitGotoStmt": [
+      "targetLabelDeclId"
+    ],
+    "VisitHLSLBufferDecl": [
+      "bufferKind"
+    ],
+    "VisitIfStmt": [
+      "constevalIsNegated",
+      "hasElse",
+      "hasInit",
+      "hasVar",
+      "isConsteval",
+      "isConstexpr"
+    ],
+    "VisitImplicitCastExpr": [
+      "isPartOfExplicitCast"
+    ],
+    "VisitInitListExpr": [
+      "field"
+    ],
+    "VisitInjectedClassNameType": [
+      "decl"
+    ],
+    "VisitIntegerLiteral": [
+      "value"
+    ],
+    "VisitIntegralTemplateArgument": [
+      "value"
+    ],
+    "VisitLabelStmt": [
+      "declId",
+      "name",
+      "sideEntry"
+    ],
+    "VisitLambdaExpr": [
+      "hasExplicitParameters"
+    ],
+    "VisitLinkageSpecDecl": [
+      "hasBraces",
+      "language"
+    ],
+    "VisitLoopControlStmt": [
+      "targetLabelDeclId"
+    ],
+    "VisitMacroQualifiedType": [
+      "macroName"
+    ],
+    "VisitMaterializeTemporaryExpr": [
+      "boundToLValueRef",
+      "extendingDecl",
+      "storageDuration"
+    ],
+    "VisitMemberExpr": [
+      "isArrow",
+      "name",
+      "nonOdrUseReason",
+      "referencedMemberDecl"
+    ],
+    "VisitMemberPointerType": [
+      "isData",
+      "isFunction"
+    ],
+    "VisitNamedDecl": [
+      "mangledName",
+      "name"
+    ],
+    "VisitNamespaceAliasDecl": [
+      "aliasedNamespace"
+    ],
+    "VisitNamespaceDecl": [
+      "isInline",
+      "isNested",
+      "originalNamespace"
+    ],
+    "VisitNonTypeTemplateParmDecl": [
+      "defaultArg",
+      "depth",
+      "index",
+      "isParameterPack",
+      "type"
+    ],
+    "VisitNullPtrTemplateArgument": [
+      "isNullptr"
+    ],
+    "VisitNullTemplateArgument": [
+      "isNull"
+    ],
+    "VisitObjCAtCatchStmt": [
+      "isCatchAll"
+    ],
+    "VisitObjCBoolLiteralExpr": [
+      "value"
+    ],
+    "VisitObjCBoxedExpr": [
+      "selector"
+    ],
+    "VisitObjCCategoryDecl": [
+      "implementation",
+      "interface",
+      "protocols"
+    ],
+    "VisitObjCCategoryImplDecl": [
+      "categoryDecl",
+      "interface"
+    ],
+    "VisitObjCCompatibleAliasDecl": [
+      "interface"
+    ],
+    "VisitObjCEncodeExpr": [
+      "encodedType"
+    ],
+    "VisitObjCImplementationDecl": [
+      "interface",
+      "super"
+    ],
+    "VisitObjCInterfaceDecl": [
+      "implementation",
+      "protocols",
+      "super"
+    ],
+    "VisitObjCInterfaceType": [
+      "decl"
+    ],
+    "VisitObjCIvarDecl": [
+      "access",
+      "synthesized",
+      "type"
+    ],
+    "VisitObjCIvarRefExpr": [
+      "decl",
+      "isArrow",
+      "isFreeIvar"
+    ],
+    "VisitObjCMessageExpr": [
+      "callReturnType",
+      "classType",
+      "receiverKind",
+      "selector",
+      "superType"
+    ],
+    "VisitObjCMethodDecl": [
+      "instance",
+      "returnType",
+      "variadic"
+    ],
+    "VisitObjCPropertyDecl": [
+      "assign",
+      "atomic",
+      "class",
+      "control",
+      "copy",
+      "direct",
+      "getter",
+      "nonatomic",
+      "null_resettable",
+      "nullability",
+      "readonly",
+      "readwrite",
+      "retain",
+      "setter",
+      "strong",
+      "type",
+      "unsafe_unretained",
+      "weak"
+    ],
+    "VisitObjCPropertyImplDecl": [
+      "implKind",
+      "ivarDecl",
+      "propertyDecl"
+    ],
+    "VisitObjCPropertyRefExpr": [
+      "getter",
+      "isMessagingGetter",
+      "isMessagingSetter",
+      "isSuperReceiver",
+      "property",
+      "propertyKind",
+      "setter"
+    ],
+    "VisitObjCProtocolDecl": [
+      "protocols"
+    ],
+    "VisitObjCProtocolExpr": [
+      "protocol"
+    ],
+    "VisitObjCSelectorExpr": [
+      "selector"
+    ],
+    "VisitObjCSubscriptRefExpr": [
+      "getter",
+      "setter",
+      "subscriptKind"
+    ],
+    "VisitObjCTypeParamDecl": [
+      "bounded",
+      "type",
+      "variance"
+    ],
+    "VisitOpenACCAsteriskSizeExpr": [],
+    "VisitOpenACCDeclareDecl": [],
+    "VisitOpenACCRoutineDecl": [],
+    "VisitPackExpansionType": [
+      "numExpansions"
+    ],
+    "VisitPackTemplateArgument": [
+      "isPack"
+    ],
+    "VisitPredefinedExpr": [
+      "name"
+    ],
+    "VisitRValueReferenceType": [
+      "spelledAsLValue"
+    ],
+    "VisitRecordDecl": [
+      "completeDefinition",
+      "tagUsed"
+    ],
+    "VisitRequiresExpr": [
+      "satisfied"
+    ],
+    "VisitSYCLUniqueStableNameExpr": [
+      "typeSourceInfo"
+    ],
+    "VisitSectionAttr": [
+      "section_name"
+    ],
+    "VisitSizeOfPackExpr": [],
+    "VisitStringLiteral": [
+      "value"
+    ],
+    "VisitStructuralValueTemplateArgument": [],
+    "VisitSubstTemplateTypeParmPackType": [
+      "index"
+    ],
+    "VisitSubstTemplateTypeParmType": [
+      "index",
+      "pack_index"
+    ],
+    "VisitSwitchStmt": [
+      "hasInit",
+      "hasVar"
+    ],
+    "VisitTLSModelAttr": [
+      "tls_model"
+    ],
+    "VisitTagType": [
+      "decl",
+      "isTagOwned",
+      "qualifier"
+    ],
+    "VisitTemplateExpansionTemplateArgument": [],
+    "VisitTemplateSpecializationType": [
+      "isAlias",
+      "templateName"
+    ],
+    "VisitTemplateTemplateArgument": [],
+    "VisitTemplateTemplateParmDecl": [
+      "defaultArg",
+      "depth",
+      "index",
+      "isParameterPack"
+    ],
+    "VisitTemplateTypeParmDecl": [
+      "defaultArg",
+      "depth",
+      "index",
+      "isParameterPack",
+      "tagUsed"
+    ],
+    "VisitTemplateTypeParmType": [
+      "decl",
+      "depth",
+      "index",
+      "isPack"
+    ],
+    "VisitTypeAliasDecl": [
+      "type"
+    ],
+    "VisitTypeTemplateArgument": [
+      "type"
+    ],
+    "VisitTypedefDecl": [
+      "type"
+    ],
+    "VisitTypedefType": [
+      "decl",
+      "type"
+    ],
+    "VisitUnaryExprOrTypeTraitExpr": [
+      "argType",
+      "name"
+    ],
+    "VisitUnaryOperator": [
+      "canOverflow",
+      "isPostfix",
+      "opcode"
+    ],
+    "VisitUnaryTransformType": [
+      "transformKind"
+    ],
+    "VisitUnavailableAttr": [
+      "message"
+    ],
+    "VisitUnresolvedLookupExpr": [
+      "lookups",
+      "name",
+      "usesADL"
+    ],
+    "VisitUnresolvedUsingType": [
+      "decl"
+    ],
+    "VisitUsingDecl": [
+      "name"
+    ],
+    "VisitUsingDirectiveDecl": [
+      "nominatedNamespace"
+    ],
+    "VisitUsingEnumDecl": [
+      "target"
+    ],
+    "VisitUsingShadowDecl": [
+      "target"
+    ],
+    "VisitUsingType": [
+      "decl",
+      "type"
+    ],
+    "VisitVarDecl": [
+      "TemplateInstantiationPattern",
+      "constexpr",
+      "explicitObjectParameter",
+      "init",
+      "inline",
+      "isParameterPack",
+      "modulePrivate",
+      "nrvo",
+      "storageClass",
+      "tls",
+      "type"
+    ],
+    "VisitVectorType": [
+      "numElements",
+      "vectorKind"
+    ],
+    "VisitVisibilityAttr": [
+      "visibility"
+    ],
+    "VisitWhileStmt": [
+      "hasVar"
+    ],
+    "visitBlockCommandComment": [
+      "args",
+      "name"
+    ],
+    "visitHTMLEndTagComment": [
+      "name"
+    ],
+    "visitHTMLStartTagComment": [
+      "attrs",
+      "malformed",
+      "name",
+      "selfClosing"
+    ],
+    "visitInlineCommandComment": [
+      "args",
+      "name",
+      "renderKind"
+    ],
+    "visitParamCommandComment": [
+      "direction",
+      "explicit",
+      "param",
+      "paramIdx"
+    ],
+    "visitTParamCommandComment": [
+      "param",
+      "positions"
+    ],
+    "visitTextComment": [
+      "text"
+    ],
+    "visitVerbatimBlockComment": [
+      "closeName",
+      "name"
+    ],
+    "visitVerbatimBlockLineComment": [
+      "text"
+    ],
+    "visitVerbatimLineComment": [
+      "text"
+    ]
+  },
+  "locationContainerKeys": [
+    "attrLoc",
+    "defaultArg",
+    "explicitTemplateArgs",
+    "templateArgsAsWritten"
+  ]
+}

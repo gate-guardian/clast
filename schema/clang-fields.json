@@ -1,0 +1,566 @@
+{
+  "excludedPrefixes": [
+    "ObjC",
+    "OMP",
+    "OpenCL",
+    "CUDA",
+    "HIP",
+    "SYCL",
+    "HLSL",
+    "RenderScript",
+    "OpenACC",
+    "Swift"
+  ],
+  "excludedLangOpts": [
+    "ObjC",
+    "ObjCNonFragileRuntime",
+    "ObjCAutoRefCount",
+    "CUDA",
+    "HIP",
+    "OpenCL",
+    "SYCLDevice",
+    "SYCLHost",
+    "HLSL",
+    "RenderScript",
+    "OpenACC",
+    "Swift"
+  ],
+  "excludedKinds": [
+    "AsTypeExpr",
+    "PipeType"
+  ],
+  "ignoredDumperKeys": [
+    "path",
+    "fpoptions",
+    "attrs",
+    "explicitTemplateArgs",
+    "defaultArg",
+    "definitionData"
+  ],
+  "ignoredAuxiliaryVisitors": [
+    "APValue",
+    "CXXCtorInitializer",
+    "Capture",
+    "ConceptReference",
+    "ConstAssociation",
+    "Requirement",
+    "TypeLoc"
+  ],
+  "syntheticNodes": {
+    "type": [
+      {
+        "kind": "QualType",
+        "javaName": "QualTypeNode",
+        "abstract": false
+      },
+      {
+        "kind": "ElaboratedType",
+        "javaName": "ElaboratedType",
+        "abstract": false
+      }
+    ]
+  },
+  "categoryBaseFields": {
+    "decl": [
+      { "name": "name", "type": "STRING", "interfaceDefaultOnly": true },
+      { "name": "previousDeclId", "type": "HEX_ID", "jsonKey": "previousDecl", "defaultExpr": "0L", "interfaceDefaultOnly": true },
+      { "name": "parentDeclContextId", "type": "HEX_ID" },
+      { "name": "isUsed", "type": "BOOLEAN", "doc": "Whether Clang emitted {@code isUsed: true} for this declaration." },
+      { "name": "isReferenced", "type": "BOOLEAN", "doc": "Whether Clang emitted {@code isReferenced: true}. Clang emits {@code isUsed} and {@code isReferenced} mutually exclusively ({@code else if}), so callers checking whether a declaration is referenced at all should test {@code isUsed() || isReferenced()}." }
+    ],
+    "expr": [
+      { "name": "type", "type": "QUAL_TYPE" },
+      { "name": "valueCategory", "type": "STRING", "intern": true }
+    ],
+    "type": [
+      { "name": "type", "type": "QUAL_TYPE" },
+      { "name": "containsErrors", "type": "BOOLEAN" },
+      { "name": "isDependent", "type": "BOOLEAN" },
+      { "name": "isInstantiationDependent", "type": "BOOLEAN" },
+      { "name": "isVariablyModified", "type": "BOOLEAN" },
+      { "name": "containsUnexpandedPack", "type": "BOOLEAN" },
+      { "name": "isImported", "type": "BOOLEAN" }
+    ],
+    "attr": [
+      { "name": "isInherited", "type": "BOOLEAN", "jsonKey": "inherited" }
+    ]
+  },
+  "nodeFields": {
+    "NamedDecl": [
+      { "name": "name", "type": "STRING" },
+      { "name": "mangledName", "type": "STRING" },
+      { "name": "isHidden", "type": "BOOLEAN" }
+    ],
+    "NamespaceBaseDecl": [
+      { "name": "previousDeclId", "type": "HEX_ID", "jsonKey": "previousDecl" }
+    ],
+    "NamespaceDecl": [
+      { "name": "isInline", "type": "BOOLEAN" },
+      { "name": "isNested", "type": "BOOLEAN" },
+      { "name": "originalNamespace", "type": "NODE_REF" }
+    ],
+    "NamespaceAliasDecl": [
+      { "name": "aliasedNamespace", "type": "NODE_REF" }
+    ],
+    "UsingDirectiveDecl": [
+      { "name": "nominatedNamespace", "type": "NODE_REF" }
+    ],
+    "TypedefNameDecl": [
+      { "name": "type", "type": "QUAL_TYPE", "defaultExpr": "EMPTY_TYPE" },
+      { "name": "previousDeclId", "type": "HEX_ID", "jsonKey": "previousDecl" }
+    ],
+    "TypedefDecl": [
+      { "name": "name", "type": "STRING", "defaultExpr": "\"\"" }
+    ],
+    "TypeAliasDecl": [
+      { "name": "name", "type": "STRING", "defaultExpr": "\"\"" }
+    ],
+    "TagDecl": [
+      { "name": "previousDeclId", "type": "HEX_ID", "jsonKey": "previousDecl" }
+    ],
+    "EnumDecl": [
+      { "name": "scopedEnumTag", "type": "STRING", "intern": true },
+      { "name": "fixedUnderlyingType", "type": "QUAL_TYPE" },
+      { "name": "templateInstantiationPatternId", "type": "HEX_ID", "jsonKey": "TemplateInstantiationPattern" }
+    ],
+    "RecordDecl": [
+      { "name": "tagUsed", "type": "STRING", "intern": true, "defaultExpr": "\"struct\"" },
+      { "name": "completeDefinition", "type": "BOOLEAN" },
+      { "name": "bases", "type": "BASE_SPECIFIER_LIST", "interfaceDefaultOnly": true }
+    ],
+    "CXXRecordDecl": [
+      { "name": "bases", "type": "BASE_SPECIFIER_LIST" },
+      { "name": "templateInstantiationPatternId", "type": "HEX_ID", "jsonKey": "TemplateInstantiationPattern" }
+    ],
+    "ClassTemplateSpecializationDecl": [
+      { "name": "strictPackMatch", "type": "BOOLEAN", "jsonKey": "strict-pack-match" }
+    ],
+    "TemplateTypeParmDecl": [
+      { "name": "tagUsed", "type": "STRING", "intern": true },
+      { "name": "depth", "type": "INT", "nullable": true },
+      { "name": "index", "type": "INT", "nullable": true },
+      { "name": "isParameterPack", "type": "BOOLEAN" }
+    ],
+    "EnumConstantDecl": [
+      { "name": "name", "type": "STRING", "defaultExpr": "\"\"" },
+      { "name": "type", "type": "QUAL_TYPE", "defaultExpr": "EMPTY_TYPE" }
+    ],
+    "IndirectFieldDecl": [
+      { "name": "type", "type": "QUAL_TYPE" }
+    ],
+    "FieldDecl": [
+      { "name": "type", "type": "QUAL_TYPE", "defaultExpr": "EMPTY_TYPE" },
+      { "name": "isMutable", "type": "BOOLEAN", "jsonKey": "mutable" },
+      { "name": "modulePrivate", "type": "BOOLEAN" },
+      { "name": "isBitfield", "type": "BOOLEAN" },
+      { "name": "hasInClassInitializer", "type": "BOOLEAN" }
+    ],
+    "FunctionDecl": [
+      { "name": "name", "type": "STRING", "defaultExpr": "\"\"" },
+      { "name": "type", "type": "QUAL_TYPE", "defaultExpr": "EMPTY_TYPE" },
+      { "name": "storageClass", "type": "STORAGE_CLASS" },
+      { "name": "isInline", "type": "BOOLEAN", "jsonKey": "inline" },
+      { "name": "isVirtual", "type": "BOOLEAN", "jsonKey": "virtual" },
+      { "name": "isPure", "type": "BOOLEAN", "jsonKey": "pure" },
+      { "name": "isExplicitlyDeleted", "type": "BOOLEAN", "jsonKey": "explicitlyDeleted" },
+      { "name": "isConstexpr", "type": "BOOLEAN", "jsonKey": "constexpr" },
+      { "name": "variadic", "type": "BOOLEAN" },
+      { "name": "isImmediate", "type": "BOOLEAN", "jsonKey": "immediate" },
+      { "name": "explicitlyDefaulted", "type": "STRING", "intern": true },
+      { "name": "deletedMessage", "type": "STRING" },
+      { "name": "templateInstantiationPatternId", "type": "HEX_ID", "jsonKey": "TemplateInstantiationPattern" },
+      { "name": "previousDeclId", "type": "HEX_ID", "jsonKey": "previousDecl" }
+    ],
+    "VarDecl": [
+      { "name": "type", "type": "QUAL_TYPE", "defaultExpr": "EMPTY_TYPE" },
+      { "name": "storageClass", "type": "STORAGE_CLASS" },
+      { "name": "tls", "type": "STRING", "intern": true },
+      { "name": "nrvo", "type": "BOOLEAN" },
+      { "name": "isInline", "type": "BOOLEAN", "jsonKey": "inline" },
+      { "name": "isConstexpr", "type": "BOOLEAN", "jsonKey": "constexpr" },
+      { "name": "modulePrivate", "type": "BOOLEAN" },
+      { "name": "initStyle", "type": "STRING", "jsonKey": "init", "intern": true },
+      { "name": "isParameterPack", "type": "BOOLEAN" },
+      { "name": "templateInstantiationPatternId", "type": "HEX_ID", "jsonKey": "TemplateInstantiationPattern" },
+      { "name": "previousDeclId", "type": "HEX_ID", "jsonKey": "previousDecl" }
+    ],
+    "ParmVarDecl": [
+      { "name": "explicitObjectParameter", "type": "BOOLEAN" }
+    ],
+    "NonTypeTemplateParmDecl": [
+      { "name": "type", "type": "QUAL_TYPE" },
+      { "name": "depth", "type": "INT", "nullable": true },
+      { "name": "index", "type": "INT", "nullable": true },
+      { "name": "isParameterPack", "type": "BOOLEAN" }
+    ],
+    "RedeclarableTemplateDecl": [
+      { "name": "name", "type": "STRING", "defaultExpr": "\"\"" },
+      { "name": "previousDeclId", "type": "HEX_ID", "jsonKey": "previousDecl" }
+    ],
+    "TemplateTemplateParmDecl": [
+      { "name": "depth", "type": "INT", "nullable": true },
+      { "name": "index", "type": "INT", "nullable": true },
+      { "name": "isParameterPack", "type": "BOOLEAN" }
+    ],
+    "ConceptDecl": [
+      { "name": "name", "type": "STRING", "defaultExpr": "\"\"" }
+    ],
+    "UsingEnumDecl": [
+      { "name": "target", "type": "NODE_REF" }
+    ],
+    "UsingShadowDecl": [
+      { "name": "target", "type": "NODE_REF" },
+      { "name": "previousDeclId", "type": "HEX_ID", "jsonKey": "previousDecl" }
+    ],
+    "LinkageSpecDecl": [
+      { "name": "language", "type": "STRING", "intern": true, "defaultExpr": "\"C\"" },
+      { "name": "hasBraces", "type": "BOOLEAN" }
+    ],
+    "AccessSpecDecl": [
+      { "name": "access", "type": "ACCESS_SPECIFIER" }
+    ],
+    "FriendDecl": [
+      { "name": "type", "type": "QUAL_TYPE" },
+      { "name": "isPackExpansion", "type": "BOOLEAN" }
+    ],
+    "BlockDecl": [
+      { "name": "variadic", "type": "BOOLEAN" },
+      { "name": "capturesThis", "type": "BOOLEAN" }
+    ],
+
+    "IfStmt": [
+      { "name": "hasInit", "type": "BOOLEAN" },
+      { "name": "hasVar", "type": "BOOLEAN" },
+      { "name": "hasElse", "type": "BOOLEAN" },
+      { "name": "isConstexpr", "type": "BOOLEAN" },
+      { "name": "isConsteval", "type": "BOOLEAN" },
+      { "name": "constevalIsNegated", "type": "BOOLEAN" }
+    ],
+    "SwitchStmt": [
+      { "name": "hasInit", "type": "BOOLEAN" },
+      { "name": "hasVar", "type": "BOOLEAN" }
+    ],
+    "WhileStmt": [
+      { "name": "hasVar", "type": "BOOLEAN" }
+    ],
+    "CaseStmt": [
+      { "name": "isGNURange", "type": "BOOLEAN" }
+    ],
+    "LoopControlStmt": [
+      { "name": "targetLabelDeclId", "type": "HEX_ID" }
+    ],
+    "GotoStmt": [
+      { "name": "targetLabelDeclId", "type": "HEX_ID" }
+    ],
+    "LabelStmt": [
+      { "name": "name", "type": "STRING" },
+      { "name": "declId", "type": "HEX_ID" },
+      { "name": "sideEntry", "type": "BOOLEAN" }
+    ],
+
+    "PredefinedExpr": [
+      { "name": "name", "type": "STRING" }
+    ],
+    "DeclRefExpr": [
+      { "name": "referencedDecl", "type": "NODE_REF" },
+      { "name": "foundReferencedDecl", "type": "NODE_REF" },
+      { "name": "nonOdrUseReason", "type": "STRING", "intern": true },
+      { "name": "isImmediateEscalating", "type": "BOOLEAN" }
+    ],
+    "IntegerLiteral": [
+      { "name": "value", "type": "STRING" }
+    ],
+    "FixedPointLiteral": [
+      { "name": "value", "type": "STRING" }
+    ],
+    "FloatingLiteral": [
+      { "name": "value", "type": "STRING" }
+    ],
+    "StringLiteral": [
+      { "name": "value", "type": "STRING" }
+    ],
+    "CharacterLiteral": [
+      { "name": "value", "type": "LONG", "nullable": true }
+    ],
+    "UnaryOperator": [
+      { "name": "opcode", "type": "STRING", "intern": true },
+      { "name": "isPostfix", "type": "BOOLEAN" },
+      { "name": "canOverflow", "type": "BOOLEAN", "defaultExpr": "true" }
+    ],
+    "UnaryExprOrTypeTraitExpr": [
+      { "name": "name", "type": "STRING" },
+      { "name": "argType", "type": "QUAL_TYPE" }
+    ],
+    "SizeOfPackExpr": [
+      { "name": "name", "type": "STRING" },
+      { "name": "mangledName", "type": "STRING" }
+    ],
+    "CallExpr": [
+      { "name": "adl", "type": "BOOLEAN" }
+    ],
+    "MemberExpr": [
+      { "name": "memberName", "type": "STRING", "jsonKey": "name" },
+      { "name": "isArrow", "type": "BOOLEAN" },
+      { "name": "referencedMemberDeclId", "type": "HEX_ID", "jsonKey": "referencedMemberDecl" },
+      { "name": "nonOdrUseReason", "type": "STRING", "intern": true }
+    ],
+    "CastExpr": [
+      { "name": "castKind", "type": "STRING", "intern": true },
+      { "name": "conversionFunc", "type": "NODE_REF" }
+    ],
+    "ImplicitCastExpr": [
+      { "name": "isPartOfExplicitCast", "type": "BOOLEAN" }
+    ],
+    "BinaryOperator": [
+      { "name": "opcode", "type": "STRING", "intern": true }
+    ],
+    "CompoundAssignOperator": [
+      { "name": "computeLHSType", "type": "QUAL_TYPE" },
+      { "name": "computeResultType", "type": "QUAL_TYPE" }
+    ],
+    "InitListExpr": [
+      { "name": "field", "type": "NODE_REF" }
+    ],
+    "GenericSelectionExpr": [
+      { "name": "resultDependent", "type": "BOOLEAN" }
+    ],
+    "ConstantExpr": [
+      { "name": "value", "type": "STRING" }
+    ],
+    "AtomicExpr": [
+      { "name": "name", "type": "STRING" }
+    ],
+    "AddrLabelExpr": [
+      { "name": "name", "type": "STRING" },
+      { "name": "labelDeclId", "type": "HEX_ID" }
+    ],
+    "CXXTypeidExpr": [
+      { "name": "typeArg", "type": "QUAL_TYPE" },
+      { "name": "adjustedTypeArg", "type": "QUAL_TYPE" }
+    ],
+    "CXXBoolLiteralExpr": [
+      { "name": "value", "type": "BOOLEAN" }
+    ],
+    "CXXNewExpr": [
+      { "name": "isGlobal", "type": "BOOLEAN" },
+      { "name": "isArray", "type": "BOOLEAN" },
+      { "name": "isPlacement", "type": "BOOLEAN" },
+      { "name": "initStyle", "type": "STRING", "intern": true },
+      { "name": "operatorNewDecl", "type": "NODE_REF" },
+      { "name": "operatorDeleteDecl", "type": "NODE_REF" }
+    ],
+    "CXXDeleteExpr": [
+      { "name": "isGlobal", "type": "BOOLEAN" },
+      { "name": "isArray", "type": "BOOLEAN" },
+      { "name": "isArrayAsWritten", "type": "BOOLEAN" },
+      { "name": "operatorDeleteDecl", "type": "NODE_REF" }
+    ],
+    "CXXConstructExpr": [
+      { "name": "ctorType", "type": "QUAL_TYPE" },
+      { "name": "elidable", "type": "BOOLEAN" },
+      { "name": "list", "type": "BOOLEAN" },
+      { "name": "initializerList", "type": "BOOLEAN", "jsonKey": "initializer_list" },
+      { "name": "zeroing", "type": "BOOLEAN" },
+      { "name": "hadMultipleCandidates", "type": "BOOLEAN" },
+      { "name": "isImmediateEscalating", "type": "BOOLEAN" },
+      { "name": "constructionKind", "type": "STRING", "intern": true }
+    ],
+    "ExprWithCleanups": [
+      { "name": "cleanupsHaveSideEffects", "type": "BOOLEAN" },
+      { "name": "cleanups", "type": "NODE_REF_LIST" }
+    ],
+    "CXXBindTemporaryExpr": [
+      { "name": "tempId", "type": "HEX_ID", "jsonKey": "temp" },
+      { "name": "dtor", "type": "NODE_REF" }
+    ],
+    "MaterializeTemporaryExpr": [
+      { "name": "extendingDecl", "type": "NODE_REF" },
+      { "name": "storageDuration", "type": "STRING", "intern": true },
+      { "name": "boundToLValueRef", "type": "BOOLEAN" }
+    ],
+    "CXXUnresolvedConstructExpr": [
+      { "name": "typeAsWritten", "type": "QUAL_TYPE" },
+      { "name": "list", "type": "BOOLEAN" }
+    ],
+    "CXXDependentScopeMemberExpr": [
+      { "name": "isArrow", "type": "BOOLEAN" },
+      { "name": "member", "type": "STRING" },
+      { "name": "hasTemplateKeyword", "type": "BOOLEAN" },
+      { "name": "hasExplicitTemplateArgs", "type": "BOOLEAN" }
+    ],
+    "UnresolvedLookupExpr": [
+      { "name": "usesADL", "type": "BOOLEAN" },
+      { "name": "name", "type": "STRING" },
+      { "name": "lookups", "type": "NODE_REF_LIST" }
+    ],
+    "CXXDefaultArgExpr": [
+      { "name": "hasRewrittenInit", "type": "BOOLEAN" }
+    ],
+    "CXXDefaultInitExpr": [
+      { "name": "hasRewrittenInit", "type": "BOOLEAN" }
+    ],
+    "LambdaExpr": [
+      { "name": "hasExplicitParameters", "type": "BOOLEAN" }
+    ],
+    "RequiresExpr": [
+      { "name": "satisfied", "type": "BOOLEAN", "nullable": true }
+    ],
+
+    "QualTypeNode": [
+      { "name": "qualifiers", "type": "STRING", "intern": true }
+    ],
+    "RValueReferenceType": [
+      { "name": "spelledAsLValue", "type": "BOOLEAN" }
+    ],
+    "ArrayType": [
+      { "name": "sizeModifier", "type": "STRING", "intern": true },
+      { "name": "indexTypeQualifiers", "type": "STRING", "intern": true }
+    ],
+    "ConstantArrayType": [
+      { "name": "size", "type": "LONG", "nullable": true }
+    ],
+    "DependentSizedExtVectorType": [
+      { "name": "attrLoc", "type": "SOURCE_LOCATION" }
+    ],
+    "VectorType": [
+      { "name": "numElements", "type": "INT", "nullable": true },
+      { "name": "vectorKind", "type": "STRING", "intern": true }
+    ],
+    "FunctionType": [
+      { "name": "noreturn", "type": "BOOLEAN" },
+      { "name": "producesResult", "type": "BOOLEAN" },
+      { "name": "regParm", "type": "INT", "nullable": true },
+      { "name": "cc", "type": "STRING", "intern": true }
+    ],
+    "FunctionProtoType": [
+      { "name": "trailingReturn", "type": "BOOLEAN" },
+      { "name": "isConst", "type": "BOOLEAN", "jsonKey": "const" },
+      { "name": "isVolatile", "type": "BOOLEAN", "jsonKey": "volatile" },
+      { "name": "isRestrict", "type": "BOOLEAN", "jsonKey": "restrict" },
+      { "name": "variadic", "type": "BOOLEAN" },
+      { "name": "refQualifier", "type": "STRING", "intern": true },
+      { "name": "exceptionSpec", "type": "STRING", "intern": true },
+      { "name": "exceptionTypes", "type": "QUAL_TYPE_LIST" },
+      { "name": "throwsAny", "type": "BOOLEAN" },
+      { "name": "conditionEvaluatesTo", "type": "BOOLEAN", "nullable": true }
+    ],
+    "UsingType": [
+      { "name": "decl", "type": "NODE_REF" }
+    ],
+    "UnresolvedUsingType": [
+      { "name": "decl", "type": "NODE_REF" }
+    ],
+    "TypedefType": [
+      { "name": "decl", "type": "NODE_REF" }
+    ],
+    "MacroQualifiedType": [
+      { "name": "macroName", "type": "STRING" }
+    ],
+    "UnaryTransformType": [
+      { "name": "transformKind", "type": "STRING", "intern": true }
+    ],
+    "TagType": [
+      { "name": "qualifier", "type": "STRING" },
+      { "name": "decl", "type": "NODE_REF" },
+      { "name": "isTagOwned", "type": "BOOLEAN" }
+    ],
+    "InjectedClassNameType": [
+      { "name": "decl", "type": "NODE_REF" }
+    ],
+    "TemplateTypeParmType": [
+      { "name": "depth", "type": "INT", "nullable": true },
+      { "name": "index", "type": "INT", "nullable": true },
+      { "name": "isPack", "type": "BOOLEAN" },
+      { "name": "decl", "type": "NODE_REF" }
+    ],
+    "SubstTemplateTypeParmType": [
+      { "name": "index", "type": "INT", "nullable": true },
+      { "name": "packIndex", "type": "INT", "jsonKey": "pack_index", "nullable": true }
+    ],
+    "SubstTemplateTypeParmPackType": [
+      { "name": "index", "type": "INT", "nullable": true }
+    ],
+    "TemplateSpecializationType": [
+      { "name": "isAlias", "type": "BOOLEAN" },
+      { "name": "templateName", "type": "STRING" }
+    ],
+    "AutoType": [
+      { "name": "undeduced", "type": "BOOLEAN" },
+      { "name": "typeKeyword", "type": "STRING", "intern": true }
+    ],
+    "PackExpansionType": [
+      { "name": "numExpansions", "type": "INT", "nullable": true }
+    ],
+    "MemberPointerType": [
+      { "name": "isData", "type": "BOOLEAN" },
+      { "name": "isFunction", "type": "BOOLEAN" }
+    ],
+
+    "AliasAttr": [
+      { "name": "aliasee", "type": "STRING" }
+    ],
+    "AlignedAttr": [
+      { "name": "explicitAlignment", "type": "INT", "jsonKey": "alignment" }
+    ],
+    "CleanupAttr": [
+      { "name": "cleanupFunction", "type": "NODE_REF", "jsonKey": "cleanup_function" }
+    ],
+    "DeprecatedAttr": [
+      { "name": "message", "type": "STRING" },
+      { "name": "replacement", "type": "STRING" }
+    ],
+    "UnavailableAttr": [
+      { "name": "message", "type": "STRING" }
+    ],
+    "SectionAttr": [
+      { "name": "sectionName", "type": "STRING", "jsonKey": "section_name" }
+    ],
+    "VisibilityAttr": [
+      { "name": "visibility", "type": "STRING", "intern": true }
+    ],
+    "TLSModelAttr": [
+      { "name": "tlsModel", "type": "STRING", "jsonKey": "tls_model", "intern": true }
+    ],
+
+    "TextComment": [
+      { "name": "text", "type": "STRING", "defaultExpr": "\"\"" }
+    ],
+    "InlineCommandComment": [
+      { "name": "name", "type": "STRING" },
+      { "name": "renderKind", "type": "STRING", "intern": true },
+      { "name": "args", "type": "STRING_LIST" }
+    ],
+    "HTMLStartTagComment": [
+      { "name": "name", "type": "STRING" },
+      { "name": "selfClosing", "type": "BOOLEAN" },
+      { "name": "malformed", "type": "BOOLEAN" }
+    ],
+    "HTMLEndTagComment": [
+      { "name": "name", "type": "STRING" }
+    ],
+    "BlockCommandComment": [
+      { "name": "name", "type": "STRING", "inherited": false },
+      { "name": "args", "type": "STRING_LIST", "inherited": false }
+    ],
+    "ParamCommandComment": [
+      { "name": "direction", "type": "STRING", "intern": true },
+      { "name": "isExplicit", "type": "BOOLEAN", "jsonKey": "explicit" },
+      { "name": "param", "type": "STRING" },
+      { "name": "paramIdx", "type": "INT", "nullable": true }
+    ],
+    "TParamCommandComment": [
+      { "name": "param", "type": "STRING" },
+      { "name": "positions", "type": "INT_LIST" }
+    ],
+    "VerbatimBlockComment": [
+      { "name": "name", "type": "STRING" },
+      { "name": "closeName", "type": "STRING" }
+    ],
+    "VerbatimBlockLineComment": [
+      { "name": "text", "type": "STRING", "defaultExpr": "\"\"" }
+    ],
+    "VerbatimLineComment": [
+      { "name": "text", "type": "STRING", "defaultExpr": "\"\"" }
+    ]
+  }
+}

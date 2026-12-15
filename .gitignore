@@ -1,0 +1,22 @@
+# Build
+.kotlin/
+.gradle/
+build/
+bin/
+out/
+
+# IDEs & Tools
+.idea/
+.vscode/
+.direnv/
+*.iml
+*.ipr
+*.iws
+*.code-workspace
+
+# Logs & OS
+hs_err_pid*
+replay_pid*
+*.log
+.DS_Store
+Thumbs.db

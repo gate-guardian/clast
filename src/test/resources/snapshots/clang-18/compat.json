@@ -1,0 +1,42 @@
+{
+  "id": "0x1",
+  "kind": "TranslationUnitDecl",
+  "loc": {},
+  "inner": [
+    {
+      "id": "0x100",
+      "kind": "RecordDecl",
+      "loc": { "presumedFile": "/tmp/clang18/types.h", "line": 2, "col": 8 },
+      "name": "Handle_s",
+      "tagUsed": "struct"
+    },
+    {
+      "id": "0x101",
+      "kind": "TypedefDecl",
+      "loc": { "line": 2, "col": 25 },
+      "name": "Handle",
+      "type": { "qualType": "struct Handle_s" },
+      "inner": [
+        {
+          "id": "0x102",
+          "kind": "RecordType",
+          "type": { "qualType": "struct Handle_s" },
+          "decl": { "id": "0x100", "kind": "RecordDecl", "name": "Handle_s" }
+        }
+      ]
+    },
+    {
+      "id": "0x103",
+      "kind": "RecordDecl",
+      "loc": { "line": 5, "col": 8 },
+      "previousDecl": "0x100",
+      "name": "Handle_s",
+      "tagUsed": "struct",
+      "completeDefinition": true,
+      "inner": [
+        { "id": "0x104", "kind": "PackedAttr" },
+        { "id": "0x105", "kind": "FieldDecl", "name": "fd", "type": { "qualType": "int" } }
+      ]
+    }
+  ]
+}
